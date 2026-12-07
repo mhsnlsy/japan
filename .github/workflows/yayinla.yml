@@ -35,12 +35,15 @@ jobs:
           python-version: "3.12"
 
       - name: Bağımlılıklar
+        if: vars.SESLENDIRME == 'acik'
         run: pip install edge-tts==7.*
 
       - name: Site verisini üret
         run: python scripts/build.py
 
+      # Seslendirme şimdilik kapalı. Açmak için repo Variables altına SESLENDIRME = acik ekleyin.
       - name: Seslendir
+        if: vars.SESLENDIRME == 'acik'
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}

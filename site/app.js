@@ -45,8 +45,8 @@
     app.innerHTML = `
       <section class="intro">
         <h1>Yedi günde Japonya</h1>
-        <p>${stops.length} durak, her biri tarih, bugünkü hayat ve pratik bilgilerle. Bir durağa dokunun, metni okuyun ya da dinleyin.</p>
-        ${ready < stops.length ? `<p class="notice">${ready} / ${stops.length} durağın sesi hazır. Diğerleri hazırlanıyor.</p>` : ""}
+        <p>${stops.length} durak, her biri tarih, bugünkü hayat ve pratik bilgilerle. Bir durağa dokunun ve okuyun${ready ? " ya da dinleyin" : ""}.</p>
+        ${ready > 0 && ready < stops.length ? `<p class="notice">${ready} / ${stops.length} durağın sesi hazır. Diğerleri hazırlanıyor.</p>` : ""}
       </section>
       <nav class="days" aria-label="Günler">
         ${days.map((d) => `<button class="day-tab" type="button" data-day="${d}" aria-pressed="false">${d}. Gün</button>`).join("")}
@@ -61,7 +61,7 @@
                 <span class="stop-title">${esc(s.title)}</span>
                 <span class="stop-sub">${esc(s.city)} · ${esc(s.subtitle)}</span>
               </span>
-              <span class="stop-meta">${minutes(s)} dk<span class="dot${hasAudio(s) ? " ok" : ""}" title="${hasAudio(s) ? "Ses hazır" : "Ses hazırlanıyor"}"></span></span>
+              <span class="stop-meta">${hasAudio(s) ? `${minutes(s)} dk ▶` : ""}</span>
             </a>`).join("")}
         </section>`).join("")}
     `;
@@ -101,7 +101,7 @@
         <h1>${esc(s.title)}</h1>
         <p class="subtitle">${esc(s.subtitle)}</p>
         <div class="actions">
-          <button class="btn" type="button" id="play" ${hasAudio(s) ? "" : "disabled"}>${hasAudio(s) ? "▶ Dinle" : "Ses hazırlanıyor"} · ${minutes(s)} dk</button>
+          ${hasAudio(s) ? `<button class="btn" type="button" id="play">▶ Dinle · ${minutes(s)} dk</button>` : ""}
           <a class="btn ghost" href="${maps}" target="_blank" rel="noopener">Haritada aç</a>
         </div>
         ${s.sections.map((sec) => `

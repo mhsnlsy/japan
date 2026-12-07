@@ -12,6 +12,9 @@ Tokyo, Fuji çevresi, Kyoto, Nara, Kobe ve Osaka'daki 32 durak için Türkçe se
 
 ## Seslendirme
 
+**Şu an kapalı.** Açmak için **Settings → Secrets and variables → Actions → Variables** altına `SESLENDIRME` adında, değeri `acik` olan bir değişken ekleyin ve iş akışını yeniden çalıştırın.
+
+
 | Sağlayıcı | Gerekli ayar | Not |
 | --- | --- | --- |
 | ElevenLabs | `ELEVENLABS_API_KEY` (Secret) | En doğal Türkçe. 32 durak ≈ 65 bin karakter. |
