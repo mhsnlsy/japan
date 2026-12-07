@@ -109,6 +109,11 @@
             ${sec.heading ? `<h2>${esc(sec.heading)}</h2>` : ""}
             ${sec.paragraphs.map((p) => `<p>${esc(p)}</p>`).join("")}
           </section>`).join("")}
+        ${s.sources && s.sources.length ? `
+          <section class="section sources">
+            <h2>Kaynaklar</h2>
+            <ul>${s.sources.map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></li>`).join("")}</ul>
+          </section>` : ""}
         <nav class="pager">
           ${prev ? `<a href="#/durak/${prev.id}"><span>← Önceki</span>${esc(prev.title)}</a>` : "<span></span>"}
           ${next ? `<a class="next" href="#/durak/${next.id}"><span>Sonraki →</span>${esc(next.title)}</a>` : "<span></span>"}

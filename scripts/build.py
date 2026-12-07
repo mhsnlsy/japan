@@ -33,6 +33,13 @@ def parse(path: Path) -> dict:
             meta[k.strip()] = v.strip()
     body = m.group(2).strip()
 
+    sources = []
+    if "\n## Kaynaklar" in "\n" + body:
+        body, src = re.split(r"(?m)^## Kaynaklar\s*$", body, maxsplit=1)
+        for title, url in re.findall(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", src):
+            sources.append({"title": title, "url": url})
+        body = body.strip()
+
     sections = []
     current = None
     for block in re.split(r"\n\s*\n", body):
@@ -64,6 +71,7 @@ def parse(path: Path) -> dict:
         "lat": float(meta["lat"]),
         "lng": float(meta["lng"]),
         "sections": sections,
+        "sources": sources,
         "spoken": spoken,
         "hash": hashlib.sha256(spoken.encode("utf-8")).hexdigest()[:16],
         "words": len(spoken.split()),

@@ -10,22 +10,34 @@ lng: 139.7650
 
 ## Tarih
 
-Ginza'ya hoş geldiniz. Bu semtin adı Japoncada "gümüş loncası" demektir. 1612 yılında Tokugawa yönetimi gümüş para basan darphanesini buraya kurdu. Darphane zamanla başka bir yere taşındı ama isim kaldı. Yani bugün dünyanın en pahalı alışveriş caddelerinden birinde yürürken, aslında dört yüz yıl önceki bir para atölyesinin adını anıyoruz.
+Ginza'ya hoş geldiniz. Bu semtin hikâyesi bir bataklıkla başlar. On altıncı yüzyılda burası denize yakın, sulak bir araziydi. Tokugawa yönetimi Edo'yu büyütürken bu araziyi doldurdu ve üzerine yeni mahalleler kurdu.
 
-Ginza'nın asıl dönüşümü 1872 yılındaki büyük yangınla başladı. Semt neredeyse tamamen yanınca Meiji hükümeti burayı yeni Japonya'nın vitrini yapmaya karar verdi. Ahşap evlerin yerine tuğla, iki katlı, Batı tarzı binalar yapıldı. Kaldırımlar döşendi, gaz lambaları dikildi. Japonya'nın ilk modern caddelerinden biri böylece doğdu. Halk bu yeni caddeye akın etti, Batı tarzı kıyafetler, saatler, şemsiyeler ilk kez burada satıldı.
+Semtin adı bir para atölyesinden gelir. 1612 yılında şogunluk, gümüş para basan darphanesini Sunpu'dan, yani bugünkü Shizuoka'dan buraya taşıdı. Darphanenin resmî adı "Ginza Yakusho" idi; "gin" gümüş, "za" ise lonca ya da büro demektir. Mahallenin resmî adı aslında "Shin-ryogae-cho", yani "yeni sarraflar mahallesi"ydi. Ama halk buraya darphanenin adıyla "Ginza" dedi ve bu isim kaldı. Darphane 1800 yılında Nihonbashi'ye taşındı; Ginza ise iki yüz yıldır taşıdığı ismi bırakmadı.
 
-Ginza dört yol ağzındaki saat kuleli Wako binası 1932 yapımıdır ve semtin simgesidir. 1923 Büyük Kanto Depremi'nde ve İkinci Dünya Savaşı'ndaki bombardımanlarda Ginza ağır hasar gördü ama her seferinde yeniden ayağa kalktı. Saat kulesi bu dayanıklılığın sembolü gibidir.
+Ginza'nın bugünkü kimliğini veren olay 1872 yılındaki büyük yangındır. Semt, üç yıl içinde ikinci kez neredeyse tamamen yandı. Yeni kurulan Meiji hükümeti bunu bir fırsat olarak gördü. Ahşap evlerin yerine yanmaz tuğla binalardan oluşan Batı tarzı bir "Tuğla Kent" kurulmasına karar verildi. Tasarımı İngiliz mimar Thomas James Waters yaptı. Caddeler genişletildi, kaldırımlar döşendi, ağaçlar ve gaz lambaları dikildi. Bu proje için devlet bütçesinin yaklaşık yirmi yedide biri kadar büyük bir para harcandı. Çalışmalar 1877'de tamamlandı.
+
+İlginç olan şu: Tuğla evler başta hiç sevilmedi. Japonların nemli iklimine uygun değildi, içleri rutubetliydi ve yabancı görünüyordu. 1872'deki bir rapora göre planlanan 324 binanın yalnızca 84'ü için kiracı bulunabilmişti. Ama zamanla bu caddeler Japonya'nın modernleşmesinin vitrini oldu. Batı tarzı kıyafetler, saatler, şemsiyeler, ekmek ve bira burada satıldı; insanlar sadece vitrinlere bakmak için Ginza'ya geldi.
+
+Ginza 4-chome kavşağındaki saat kulesi semtin simgesidir. Bu köşede bir saat kulesini ilk kez, Seiko şirketinin kurucusu Kintaro Hattori yaptırdı. Hattori on üç yaşında bir saat dükkânında çırak olarak başlamış, sonra Japonya'nın en büyük saat şirketini kurmuştu. Bugünkü Wako binası ve saat kulesi 1930'larda yapıldı. Bu kule Japon kültüründe o kadar tanınır ki 1954 yapımı ilk Godzilla filminde canavar, kulenin çanının sesine sinirlenip kuleyi yıkar.
 
 ## Bugün
 
-Bugün Ginza, Tokyo'nun en değerli arazilerine sahip semttir. Ana cadde Chuo-dori boyunca dünyanın büyük moda markalarının ana mağazaları, Mitsukoshi ve Matsuya gibi köklü büyük mağazalar ve GINZA SIX alışveriş merkezi sıralanır. Uniqlo'nun on iki katlı dünya ana mağazası da buradadır.
+Bugün Ginza, Tokyo'nun ve dünyanın en pahalı arazilerine sahip semtlerinden biridir. Ana cadde Chuo-dori boyunca büyük moda markalarının ana mağazaları, Mitsukoshi ve Matsuya gibi köklü büyük mağazalar ve GINZA SIX alışveriş merkezi sıralanır. Uniqlo'nun çok katlı dünya ana mağazası da buradadır.
 
-Japonların Ginza için özel bir kelimesi var: "gin-bura", yani Ginza'da amaçsızca dolaşmak. Hafta sonu öğleden sonraları Chuo-dori araç trafiğine kapanır ve insanlar caddenin tam ortasında yürür. Bu, Tokyo'da bir caddenin ortasında rahatça yürüyebileceğiniz nadir anlardan biridir.
+Japonların Ginza'ya özel bir kelimesi var: "gin-bura". Ginza'da amaçsızca dolaşmak, vitrinlere bakarak yürümek anlamına gelir. Bu alışkanlık Tuğla Kent döneminde başladı ve bugün de sürüyor. Hafta sonları öğleden sonra Chuo-dori trafiğe kapanır ve insanlar caddenin tam ortasında yürür.
 
-Ginza aynı zamanda iyi işçiliğin semtidir. Kırtasiye mağazası Itoya, geleneksel kâğıt ve tütsü satan Kyukyodo ve 1948'den beri yalnızca kahve yapan Café de L'ambre gibi yerler, Japonların bir işi kuşaklar boyunca mükemmelleştirme anlayışını gösterir.
+Ginza aynı zamanda ustalığın semtidir. Kırtasiye mağazası Itoya, 1663'ten beri tütsü ve geleneksel kâğıt satan Kyukyodo ve 1948'den beri yalnızca kahve yapan Café de L'ambre, bir işi kuşaklar boyunca mükemmelleştirme anlayışının örnekleridir.
 
 ## Pratik
 
-Öğle yemeği için Uniqlo'nun arkasındaki sokaklara bakın; ana caddeye göre çok daha uygun fiyatlı yemek yerleri vardır. Büyük mağazaların bodrum katındaki yiyecek çarşılarına, Japonların deyişiyle "depachika"ya mutlaka uğrayın. Hediye kutusunda tatlılar, bento yemek kutuları ve mükemmel görünümlü meyveler burada satılır; kapanışa yakın indirim olur.
+Öğle yemeği için Uniqlo'nun arkasındaki ara sokaklara bakın; ana caddeye göre çok daha uygun fiyatlı yerler vardır. Büyük mağazaların bodrum katındaki yiyecek çarşılarına, yani "depachika"ya mutlaka uğrayın. Hediye kutusunda tatlılar, bento yemek kutuları ve kusursuz görünümlü meyveler burada satılır; kapanışa yakın indirim olur.
 
-Mağaza açılış saatinde personelin kapıda eğilerek müşterileri karşıladığını görebilirsiniz. Bu, Japon misafirperverliğinin, "omotenashi"nin güzel bir örneğidir. Alışverişte pasaportunuzu yanınızda taşıyın; vergi iadesi için gerekir.
+Mağazaların açılış saatinde personelin kapıda eğilerek müşterileri karşıladığını görebilirsiniz. Bu, Japon misafirperverliğinin, "omotenashi"nin güzel bir örneğidir. Alışverişte pasaportunuzu yanınızda taşıyın; vergi iadesi için gerekir.
+
+## Kaynaklar
+
+- [Ginza resmî sitesi: History](https://www.ginza.jp/en/history)
+- [japan-guide.com: Ginza](https://www.japan-guide.com/e/e3005.html)
+- [Tokyo Metropolitan Government: Ginza Tuğla Kent projesi (PDF)](https://www.toshiseibi.metro.tokyo.lg.jp/keikaku_chousa_singikai/pdf/tokyotoshizukuri/en_1_03.pdf)
+- [Old Photos of Japan: Ginza 4-chome, Meiji dönemi](https://www.oldphotosjapan.com/photos/875/tokyo-ginza-4-chome-meiji)
+- [nippon.com: Ginza ve Wako saat kulesi](https://www.nippon.com/en/articles/-/19459)

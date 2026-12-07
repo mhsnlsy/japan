@@ -10,22 +10,35 @@ lng: 139.7967
 
 ## Tarih
 
-Sensoji'nin hikâyesi 628 yılında Sumida Nehri'nde başlar. İki balıkçı kardeş ağlarını çektiklerinde içinde küçük, altın bir heykel buldular. Bu, merhametin bodhisattvası Kannon'un heykeliydi. Kardeşler heykeli nehre geri attılar ama ağlarını her çektiklerinde heykel yine çıktı. Köyün ileri gelenlerinden biri bunun bir işaret olduğuna inandı ve evini heykel için bir tapınağa çevirdi. Sensoji böyle doğdu. Heykelin kendisi hiçbir zaman halka gösterilmez.
+Asakusa'nın tarihi, Edo şehri kurulmadan çok önceye, yaklaşık bin dört yüz yıl geriye gider. Tapınağın kayıtlarına göre 628 yılının 18 Mart sabahı, Hinokuma Hamanari ve Hinokuma Takenari adlı iki balıkçı kardeş, Sumida Nehri'nde balık tutarken ağlarında küçük, altın renkli bir heykel buldu. Kardeşler heykeli nehre geri attılar ama ağlarını her çektiklerinde heykel yeniden çıktı.
 
-Sensoji, Tokyo'nun en eski tapınağıdır. Asakusa da çevresinde büyüyen köyden doğmuştur. Edo döneminde burası şehrin eğlence merkeziydi: kabuki tiyatroları, kukla gösterileri, sokak sanatçıları ve çay evleri buradaydı. Tapınak ziyareti ile eğlence iç içeydi.
+Heykeli köye götürüp köyün bilge kişisi Hajino Nakatomo'ya gösterdiler. Nakatomo bunun Budizm'deki merhamet bodhisattvası Kannon'un heykeli olduğunu anladı. Heykelin kutsallığından etkilenen Nakatomo, kendi evini bu heykel için bir tapınağa dönüştürdü. Sensoji'nin mütevazı başlangıcı böyle oldu. Heykelin kendisi hiçbir zaman halka gösterilmez. Tapınağın hemen doğusundaki Asakusa Mabedi ise heykeli bulan iki kardeşe ve Nakatomo'ya adanmıştır; yani Budist tapınak ile Şinto mabedi yan yana durur.
 
-Kapıdaki dev kırmızı fener Kaminarimon'a, yani "Gök Gürültüsü Kapısı"na aittir. Kapının iki yanında rüzgâr tanrısı Fujin ile gök gürültüsü tanrısı Raijin durur. Kapıdan tapınağa uzanan Nakamise caddesi, Edo döneminde tapınağı temizleyen yerel halka dükkân açma izni verilmesiyle doğdu; Japonya'nın en eski alışveriş sokaklarından biri sayılır.
+Sensoji'nin resmî adı "Kinryuzan", yani "Altın Ejderha Dağı"dır. Tapınak tarihi boyunca yangınlar, depremler ve savaşlar yüzünden yaklaşık yirmi kez yeniden yapıldı.
 
-10 Mart 1945'teki büyük hava saldırısında ana salon yandı. Bugünkü salon 1958'de betonarme olarak yeniden yapıldı.
+Tapınağın simgesi olan Kaminarimon, yani "Gök Gürültüsü Kapısı", ilk kez 941 yılında bir komutan tarafından yaptırıldı. Kapı 1635'te bugünkü yerine taşındı. 1865'te bir yangında yandı ve uzun süre yeniden yapılmadı. Bugünkü kapı 1960'ta, Panasonic şirketinin kurucusu Konosuke Matsushita'nın bağışıyla yapıldı. Kapının ortasındaki dev kırmızı fener yaklaşık 3,9 metre yüksekliğinde, 3,3 metre genişliğinde ve yaklaşık 700 kilogram ağırlığındadır. Fenerin altına bakarsanız ahşaptan oyulmuş bir ejderha görürsünüz. Kapının iki yanında rüzgâr tanrısı Fujin ile gök gürültüsü tanrısı Raijin'in heykelleri durur.
+
+Kapıdan tapınağa uzanan, yaklaşık 250 metrelik Nakamise caddesi, Japonya'nın en eski alışveriş sokaklarından biridir. Edo döneminde tapınağın çevresini temizleyen yerel halka, karşılığında burada dükkân açma izni verilmesiyle doğdu.
+
+Edo döneminde Asakusa, şehrin eğlence merkeziydi. Kabuki tiyatroları, kukla gösterileri, sokak sanatçıları ve çay evleri tapınağın çevresindeydi. 10 Mart 1945'teki büyük hava saldırısında ana salon ve beş katlı pagoda yandı. Bugünkü ana salon 1958'de, pagoda ise 1973'te betonarme olarak yeniden yapıldı.
 
 ## Bugün
 
-Asakusa, Tokyo'nun "aşağı şehir" ruhunu, Japonca "shitamachi" denen esnaf mahallesi havasını hâlâ taşır. Kimono kiralayan gençler, çekçek arabası, yani "jinrikisha" çeken genç adamlar ve geleneksel tatlı dükkânları bu havanın parçasıdır. Tapınak her yıl milyonlarca ziyaretçi alır; yeni yılın ilk günlerinde avlu tıklım tıklım dolar.
+Sensoji bugün dünyanın en çok ziyaret edilen dini mekânlarından biridir. Asakusa, Tokyo'nun "aşağı şehir" ruhunu, Japonca "shitamachi" denen esnaf mahallesi havasını hâlâ taşır. Kimono kiralayan gençler, çekçek arabası çeken genç adamlar ve geleneksel tatlı dükkânları bu havanın parçasıdır.
+
+Her yıl mayıs ayında yapılan Sanja Matsuri, Tokyo'nun en coşkulu festivallerinden biridir. Bu festivalde yüzlerce taşınabilir mabet sokaklarda omuzlarda taşınır.
 
 ## Pratik
 
-Buluşma noktamız ana salonun önündeki büyük tütsü kazanıdır. Kazandan çıkan dumanın iyileştirici olduğuna inanılır; insanlar dumanı elleriyle ağrıyan yerlerine doğru savurur.
+Buluşma noktamız, ana salonun önündeki büyük tütsü kazanıdır. Kazandan çıkan dumanın iyileştirici olduğuna inanılır; insanlar dumanı elleriyle ağrıyan yerlerine doğru savurur.
 
-Fal kâğıdı, yani "omikuji" denemek isterseniz yüz yen atıp altıgen kutuyu sallayın, çıkan çubuktaki numaranın çekmecesinden kâğıdınızı alın. Kötü fal çıkarsa kâğıdı oradaki tellere bağlayıp bırakırsınız, kötü şans orada kalır.
+Fal kâğıdı, yani "omikuji" denemek isterseniz yüz yen atıp altıgen kutuyu sallayın ve çıkan çubuktaki numaranın çekmecesinden kâğıdınızı alın. Kötü fal çıkarsa kâğıdı oradaki tellere bağlayıp bırakırsınız; kötü şans orada kalır.
 
-Hediyelik eşya için Nakamise ve yan sokaklar en iyi yerdir; yan sokaklar genelde daha ucuzdur. Tapınakta dua eden insanların fotoğrafını çekerken saygılı olun.
+Hediyelik eşya için Nakamise ve yan sokaklar en iyi yerdir; yan sokaklar genelde daha ucuzdur. Dua eden insanların fotoğrafını çekerken saygılı olun.
+
+## Kaynaklar
+
+- [Japonya Turizm Ajansı (MLIT): The History of Asakusa](https://www.mlit.go.jp/tagengo-db/en/R1-01371.html)
+- [Japonya Turizm Ajansı (MLIT): Kaminarimon Gate (PDF)](https://www.mlit.go.jp/tagengo-db/common/001561844.pdf)
+- [Japan National Tourism Organization: Sensoji Temple](https://www.japan.travel/en/spot/1691/)
+- [Tokyo Metropolitan Government: Asakusa Heritage Map](https://www.syougai.metro.tokyo.lg.jp/bunkazai/heritagemap/asakusa/)

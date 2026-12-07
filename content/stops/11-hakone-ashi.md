@@ -10,18 +10,31 @@ lng: 139.0250
 
 ## Tarih
 
-Aşi Gölü, Japonca adıyla Ashinoko, bir kaldera gölüdür. Yüz binlerce yıl önce Hakone yanardağı büyük patlamalar geçirdi ve yanardağın merkezi çökerek dev bir çukur oluşturdu. Yaklaşık üç bin yıl önceki son büyük patlama bir vadiyi kapatınca, suyun dolmasıyla bu göl oluştu. En derin yeri yaklaşık 40 metredir.
+Hakone bir yanardağın içinde kurulmuş bir bölgedir. Hakone yanardağı yaklaşık beş yüz bin yıl önce faaliyete başladı. Yaklaşık yüz seksen bin ve elli altmış bin yıl önceki iki büyük patlama, yanardağın merkezinin çökmesine ve dev bir çanak, yani bir kaldera oluşmasına yol açtı. Bugün Hakone'nin kasabaları, kaplıcaları ve gölü bu kalderanın içindedir.
 
-Edo döneminde Japonya'nın en önemli yolu Tokaido buradan geçerdi. Bu yol, şogunun şehri Edo ile imparatorun şehri Kyoto'yu bağlıyordu. Şogunluk, gölün kıyısına 1619'da Hakone Kontrol Noktası'nı kurdu. Buradaki görevlilerin iki önemli işi vardı: Edo'ya silah sokulmasını engellemek ve Edo'da rehin tutulan derebeyi ailelerinin kadınlarının şehirden kaçmasını önlemek. Bu yüzden kadın yolcular erkeklerden çok daha sıkı aranırdı. Kontrol noktası bugün aslına uygun olarak yeniden yapılmış bir müzedir.
+Aşi Gölü'nün, Japonca adıyla Ashinoko'nun oluşumu ise daha yenidir. Yaklaşık üç bin yıl önce kalderanın ortasındaki Kami Dağı'nın kuzey yamacı çöktü. Çöken kaya ve topraklar Haya Nehri'nin yolunu kapattı ve arkada biriken sular bugünkü gölü oluşturdu. Aynı çöküş, bugün kükürt buharlarının yükseldiği Owakudani vadisini de yarattı. Bu vadinin eski adı "Cehennem Vadisi"ydi; 1873'te imparatorun ziyareti sırasında daha uygun bir ad olan "Büyük Kaynayan Vadi", yani Owakudani adı verildi.
+
+Edo döneminde Japonya'nın en önemli yolu Tokaido buradan geçerdi. Bu yol, şogunun şehri Edo ile imparatorun şehri Kyoto'yu bağlıyordu. Yolcular dik Hakone dağlarını yürüyerek aşmak zorundaydı ve bu, yolun en zorlu bölümüydü. Şogunluk 1619'da gölün kıyısına Hakone Kontrol Noktası'nı, Japonca adıyla "Sekisho"yu kurdu. Burası iki yüz elli yılı aşkın süre boyunca ülkenin en önemli kontrol noktalarından biri oldu.
+
+Kontrol noktasının mantığı bir Japonca deyimle özetlenir: "İçeri giren silah, dışarı çıkan kadın." Görevliler bir yandan Edo'ya silah sokulmasını, yani bir isyan hazırlığını engellemeye çalışıyordu. Öbür yandan, Edo'da rehin tutulan derebeyi ailelerinin kadınlarının şehirden kaçmasını önlüyorlardı. Bu yüzden kadın yolcular, özel kadın görevliler tarafından erkeklerden çok daha sıkı aranırdı. Kontrol noktasını izinsiz atlatmaya çalışmanın cezası ölümdü.
+
+Meiji hükümeti 1869'da bütün kontrol noktalarını kaldırdı. Hakone Sekisho, Edo dönemi belgeleri ve kazılardan elde edilen bilgilerle aslına uygun olarak yeniden yapıldı ve 2007'de ziyarete açıldı. Kapıları, muhafız evleri, gözetleme kulesi ve küçük hapishanesiyle Japonya'da tamamen restore edilmiş tek kontrol noktasıdır.
 
 Gölün kıyısında sudan yükselen kırmızı torii kapısı Hakone Mabedi'ne aittir. Mabet, yolcuların ve samurayların güvenli yolculuk için dua ettiği bir yerdi.
 
 ## Bugün
 
-Hakone bugün Tokyo'luların en sevdiği hafta sonu kaçamaklarından biridir. Kaplıcalı geleneksel oteller, yani "ryokan"lar, sanat müzeleri ve teleferikler bölgeyi doldurur. Gölde eski korsan gemilerine benzetilmiş tur tekneleri çalışır.
+Hakone bugün Fuji-Hakone-Izu Ulusal Parkı'nın içindedir ve Tokyo'luların en sevdiği hafta sonu kaçamaklarından biridir. Kaplıcalı geleneksel oteller, yani "ryokan"lar, sanat müzeleri, dağ treni ve teleferikler bölgeyi doldurur. Gölde, eski korsan gemilerine benzetilmiş renkli tur tekneleri çalışır.
 
-Yakındaki Owakudani volkanik vadisinde yerden hâlâ kükürt buharı çıkar. Burada kükürtlü sıcak suda pişirilen ve kabuğu simsiyah olan yumurtalar satılır. Bir siyah yumurta yemenin ömre yedi yıl eklediğine inanılır.
+Owakudani'de yerden hâlâ kükürt buharı çıkar. Burada kükürtlü sıcak suda pişirilen ve kabuğu simsiyah olan yumurtalar satılır. Bir siyah yumurta yemenin ömre yedi yıl eklediğine inanılır.
 
 ## Pratik
 
-Kaplıca, yani "onsen" kurallarını bilmek önemlidir. Havuza girmeden önce duş alanında oturarak iyice yıkanılır. Havuza mayoyla girilmez; kadın ve erkek bölümleri ayrıdır. Küçük havlu suya sokulmaz, genellikle başın üstüne konur. Dövmesi olanların girişi birçok yerde yasaktır ya da dövmenin bantla kapatılması istenir. Göl kıyısı açık havada bile serindir, kışın bere ve eldiven önerilir.
+Kaplıca, yani "onsen" kurallarını bilmek önemlidir. Havuza girmeden önce duş alanında oturarak iyice yıkanılır. Havuza mayoyla girilmez; kadın ve erkek bölümleri ayrıdır. Küçük havlu suya sokulmaz, genellikle başın üstüne konur. Dövmesi olanların girişi birçok yerde yasaktır ya da dövmenin bantla kapatılması istenir. Göl kıyısı açık havada bile serindir; kışın bere ve eldiven önerilir.
+
+## Kaynaklar
+
+- [Hakone Geopark: Hakone'nin jeolojisi (PDF)](https://www.hakone-geopark.jp/global-image/units/upfiles/12757-1-20140604163051_b538ecb2ba1547.pdf)
+- [Tokyo Metropolitan Government, Edo Legacy Travel: Hakone Sekisho](https://edolegacytravel.metro.tokyo.lg.jp/?p=675)
+- [Japonya Turizm Ajansı (MLIT): Hakone and Old Tokaido Highway Travel](https://www.mlit.go.jp/tagengo-db/en/R1-01105.html)
+- [japan-guide.com: Old Tokaido ve Hakone Checkpoint](https://japan-guide.com/e/e5205.html)
