@@ -1,0 +1,134 @@
+:root {
+  --paper: #f5efe4;
+  --paper-2: #ece3d3;
+  --ink: #1f1b16;
+  --ink-2: #5b5348;
+  --line: #d8ccb8;
+  --vermilion: #c8402a;
+  --vermilion-soft: #f3d9d2;
+  --indigo: #2c3e57;
+  --radius: 14px;
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.6 var(--sans);
+  padding-bottom: 170px;
+}
+a { color: inherit; }
+button { font: inherit; }
+
+.masthead {
+  position: sticky; top: 0; z-index: 5;
+  background: rgba(245, 239, 228, .92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+  padding: 12px 18px;
+}
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; max-width: 760px; margin: 0 auto; }
+.sun { width: 28px; height: 28px; border-radius: 50%; background: var(--vermilion); flex: none; }
+.brand-title { display: block; font: 650 19px/1.2 var(--serif); }
+.brand-sub { display: block; font-size: 12.5px; color: var(--ink-2); letter-spacing: .02em; }
+
+main { max-width: 760px; margin: 0 auto; padding: 18px 18px 8px; outline: none; }
+
+/* Ana sayfa */
+.intro h1 { font: 650 30px/1.15 var(--serif); margin: 10px 0 8px; }
+.intro p { color: var(--ink-2); margin: 0 0 18px; }
+
+.days {
+  display: flex; gap: 8px; overflow-x: auto; padding: 4px 0 14px;
+  scrollbar-width: none; position: sticky; top: 61px; background: var(--paper); z-index: 4;
+}
+.days::-webkit-scrollbar { display: none; }
+.day-tab {
+  flex: none; border: 1px solid var(--line); background: #fff8ee; color: var(--ink);
+  padding: 7px 14px; border-radius: 999px; cursor: pointer; font-size: 14px; font-weight: 500;
+}
+.day-tab[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+.day-block { margin: 6px 0 26px; scroll-margin-top: 120px; }
+.day-head { display: flex; align-items: baseline; gap: 10px; margin: 8px 0 10px; }
+.day-head h2 { font: 650 21px/1.2 var(--serif); margin: 0; }
+.day-head span { color: var(--ink-2); font-size: 14px; }
+
+.stop {
+  display: grid; grid-template-columns: 44px 1fr auto; gap: 12px; align-items: center;
+  background: #fffaf2; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 13px 14px; margin-bottom: 10px; text-decoration: none;
+  transition: border-color .15s, transform .15s;
+}
+.stop:hover { border-color: var(--ink-2); }
+.stop:active { transform: scale(.99); }
+.stop-num {
+  width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--paper-2); font: 650 16px var(--serif); color: var(--indigo);
+}
+.stop.playing .stop-num { background: var(--vermilion); color: #fff; }
+.stop-title { display: block; font-weight: 600; font-size: 16.5px; line-height: 1.3; }
+.stop-sub { display: block; color: var(--ink-2); font-size: 14px; line-height: 1.35; margin-top: 2px; }
+.stop-meta { color: var(--ink-2); font-size: 12.5px; text-align: right; white-space: nowrap; }
+.dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--line); margin-left: 6px; vertical-align: middle; }
+.dot.ok { background: #5b8c5a; }
+
+/* Durak sayfası */
+.back { display: inline-flex; gap: 6px; align-items: center; color: var(--ink-2); text-decoration: none; font-size: 14px; margin: 4px 0 12px; }
+.kicker { color: var(--vermilion); font-weight: 600; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; }
+.detail h1 { font: 650 32px/1.12 var(--serif); margin: 6px 0 6px; }
+.detail .subtitle { font: 500 18px/1.4 var(--serif); color: var(--ink-2); margin: 0 0 16px; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px;
+  border: 1px solid var(--ink); background: var(--ink); color: var(--paper); text-decoration: none;
+  font-weight: 600; font-size: 15px; cursor: pointer;
+}
+.btn.ghost { background: transparent; color: var(--ink); }
+.btn[disabled] { opacity: .45; cursor: default; }
+
+.section { border-top: 1px solid var(--line); padding-top: 14px; margin-top: 18px; }
+.section h2 { font: 650 13px var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--indigo); margin: 0 0 8px; }
+.section.pratik { background: #fff8ee; border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+.section.pratik h2 { color: var(--vermilion); }
+.section p { margin: 0 0 12px; font-size: 17px; line-height: 1.68; }
+
+.pager { display: flex; justify-content: space-between; gap: 10px; margin: 28px 0 10px; }
+.pager a {
+  flex: 1; text-decoration: none; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 10px 12px; background: #fffaf2; font-size: 14px;
+}
+.pager a span { display: block; color: var(--ink-2); font-size: 12px; }
+.pager a.next { text-align: right; }
+
+/* Alt oynatıcı */
+.player {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+  background: var(--ink); color: var(--paper);
+  padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+  box-shadow: 0 -6px 24px rgba(0,0,0,.18);
+}
+.player > * { max-width: 760px; margin-left: auto; margin-right: auto; }
+.player-info { display: flex; gap: 8px; align-items: baseline; margin-bottom: 6px; }
+.player-kicker { color: #e6a597; font-size: 12px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; flex: none; }
+.player-title { color: var(--paper); text-decoration: none; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.player audio { display: block; width: 100%; height: 40px; }
+.player-tools { display: flex; gap: 8px; margin-top: 6px; }
+.chip {
+  border: 1px solid #5c554c; background: transparent; color: var(--paper); border-radius: 999px;
+  padding: 4px 12px; font-size: 13px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+}
+.chip input { accent-color: var(--vermilion); margin: 0; }
+
+.notice { background: var(--vermilion-soft); border-radius: var(--radius); padding: 10px 14px; font-size: 14px; margin: 0 0 16px; }
+
+.foot { max-width: 760px; margin: 10px auto 0; padding: 0 18px 20px; color: var(--ink-2); font-size: 12.5px; }
+
+@media (min-width: 700px) {
+  .intro h1 { font-size: 38px; }
+  .detail h1 { font-size: 40px; }
+}

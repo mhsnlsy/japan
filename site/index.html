@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5efe4">
+<title>Japonya Sesli Rehber</title>
+<meta name="description" content="Tokyo, Fuji, Kyoto, Nara, Kobe ve Osaka için Türkçe sesli tur rehberi.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='22' fill='%23c8402a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <a class="brand" href="#/">
+    <span class="sun" aria-hidden="true"></span>
+    <span>
+      <span class="brand-title">Japonya Sesli Rehber</span>
+      <span class="brand-sub">Tokyo · Fuji · Kyoto · Nara · Kobe · Osaka</span>
+    </span>
+  </a>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<div class="player" id="player" hidden>
+  <div class="player-info">
+    <span class="player-kicker" id="player-kicker"></span>
+    <a class="player-title" id="player-title" href="#/"></a>
+  </div>
+  <audio id="audio" controls preload="metadata"></audio>
+  <div class="player-tools">
+    <button type="button" class="chip" id="speed" aria-label="Oynatma hızı">1×</button>
+    <label class="chip toggle"><input type="checkbox" id="autonext"> Sıradakine geç</label>
+  </div>
+</div>
+
+<footer class="foot">
+  Metinler tur rehberi notlarından hazırlanmıştır. Saat ve fiyatlar değişebilir; gitmeden önce kontrol edin.
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

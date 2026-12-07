@@ -1,0 +1,93 @@
+name: Seslendir ve yayınla
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "scripts/**"
+      - "site/**"
+      - ".github/workflows/**"
+  workflow_dispatch:
+    inputs:
+      duraklar:
+        description: "Yalnızca bu durakları yeniden seslendir (boşluklu kimlik listesi, boş = gerekenler)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: yayinla
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Bağımlılıklar
+        run: pip install edge-tts==7.*
+
+      - name: Site verisini üret
+        run: python scripts/build.py
+
+      - name: Seslendir
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+          ELEVENLABS_MODEL: ${{ vars.ELEVENLABS_MODEL }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_VOICE: ${{ vars.OPENAI_VOICE }}
+          EDGE_VOICE: ${{ vars.EDGE_VOICE }}
+          SEC: ${{ github.event.inputs.duraklar }}
+        shell: bash
+        run: |
+          if [ -n "$SEC" ]; then
+            # Seçilen durakları zorla yeniden üretmek için kayıtlarını sil
+            python - <<'EOF'
+          import json, os, pathlib
+          p = pathlib.Path("site/audio/manifest.json")
+          m = json.loads(p.read_text()) if p.exists() else {}
+          for i in os.environ["SEC"].split():
+              m.pop(i, None)
+          p.write_text(json.dumps(m, indent=1, sort_keys=True))
+          EOF
+          fi
+          python scripts/tts.py || echo "::warning::Bazı duraklar seslendirilemedi, ayrıntılar yukarıda."
+
+      - name: Ses dosyalarını depoya kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/audio site/data
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok."
+          else
+            git commit -m "Ses dosyalarını güncelle"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
