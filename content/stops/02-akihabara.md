@@ -28,6 +28,14 @@ Bugün Akihabara'da iki dünya iç içedir. Bir yanda dev elektronik mağazalar�
 
 Pazar günleri ana cadde Chuo-dori trafiğe kapanır. Dükkânların bazıları hâlâ adında "radyo" ya da "kablosuz" kelimesini taşır; bu, semtin savaş sonrası köklerinin canlı bir hatırasıdır.
 
+## Yakından bakış
+
+Akihabara'nın adı aslında bir yanlış anlamanın ürünüdür. Edo döneminde burası alt rütbeli samurayların yaşadığı bir mahalleydi. 1869'daki büyük yangından sonra Tokyo yönetimi burada yaklaşık otuz bin metrekarelik bir alanı boşalttı ve yangın kuşağı olarak ayırdı. Ortasına da yangınları önlesin diye "Chinkasha", yani "ateş söndüren mabet" kuruldu. Halk ise bu mabedin, yangına karşı koruyan ünlü tanrı Akiba'ya ait olduğunu sandı ve boş araziye "Akiba'nın tarlası" demeye başladı. Mabet daha sonra taşındı ama isim kaldı: Akihabara. Gençlerin bugün kullandığı "Akiba" kısaltması da bu eski isme bir selamdır.
+
+Elektronik çarşının tohumları savaştan önce atıldı: İstasyonun önünde birkaç radyo parçası dükkânı açılmıştı. Savaştan sonra yakındaki karaborsada radyo parçası satan seyyar tezgâhlar çoğaldı. 1951'de işgal yönetimi seyyar tezgâhları kaldırma emri verince satıcılar demiryolu köprüsünün altına yerleşti. İstasyonun yanındaki "Radio Center" o günlerin mirasıdır; dükkânlar hâlâ onlarca yıl önceki gibi küçük bölmelerde transistör ve kablo satar.
+
+Japonya'nın hızlı büyüme yıllarında televizyon, buzdolabı ve çamaşır makinesi talebi patlayınca Akihabara ev elektroniğinin merkezi oldu. Ardından sırasıyla bilgisayarlar, oyunlar ve anime geldi. Yani Akihabara'nın kimliği her on yılda bir değişti, ama hep o dönemin "yeni teknolojisini" sattı.
+
 ## Pratik
 
 Elektronik alacaklar için en önemli uyarı voltajdır. Japonya'da şebeke 100 volt, Türkiye'de 230 volttur. Yalnızca Japon pazarı için üretilmiş bir cihaz Türkiye'de yanabilir. Cihazın etiketinde "100 ile 240 volt" yazıyor mu, mutlaka kontrol edin. Japonya'da prizler de farklıdır, iki düz uçlu tiptir; bir adaptör gerekebilir.
@@ -39,3 +47,5 @@ Oyun konsolları ve oyunlarda bölge kilidi, kameralarda menü dili sorun olabil
 - [Akihabara Electric Town Organization: Akihabara'nın kökeni](https://akiba.or.jp/wp_en/archives/history00)
 - [nippon.com: Yamanote hattı istasyon adlarının kökeni](https://www.nippon.com/en/articles/-/19433)
 - [Wikipedia: Akihabara](https://en.wikipedia.org/wiki/Akihabara)
+- [Akihabara Elektrik Kenti Birliği: Akihabara'nın kökeni](https://akiba.or.jp/wp_en/archives/history00)
+- [Nippon.com: Akihabara'nın hikâyesi](https://www.nippon.com/en/articles/-/19433)

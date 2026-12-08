@@ -26,6 +26,12 @@ Yalnızca Tokaido hattı, ilk elli yılında beş milyardan fazla yolcu taşıd�
 
 Temizlik ekiplerini de izleyin. Tokyo İstasyonu'nda tren peronda yalnızca birkaç dakika bekler. Bu sürede yolcular iner, temizlik ekibi vagonlara dağılır, çöpleri toplar, koltukları siler ve koltukları gidiş yönüne çevirir. Dünyada "yedi dakikalık mucize" olarak bilinen bu iş bitince ekip perona dizilip yolculara eğilerek selam verir.
 
+## Yakından bakış
+
+Japon tren yolculuğunun vazgeçilmez bir parçası "ekiben"dir: "eki" istasyon, "ben" ise bento, yani yemek kutusu demektir. En yaygın kabul gören anlatıya göre ilk ekiben 16 Temmuz 1885'te, Tokyo'nun kuzeyindeki Utsunomiya istasyonunda satıldı. O zaman Ueno'dan Utsunomiya'ya tren yolculuğu üç buçuk saat sürüyordu ve yolcuların karnını doyurmak gerekiyordu. İlk ekiben çok sadeydi: Bambu yaprağına sarılmış, susamla tatlandırılmış iki pirinç topu ve yanında birkaç dilim turşu. Bugün Japonya'da binlerce çeşit ekiben vardır ve her bölge kendi yemeğini kutulara koyar. Tokyo İstasyonu'nda bütün ülkeden ekiben satan büyük dükkânlar bulunur.
+
+Shinkansen'in bir de efsanevi treni vardır: "Doctor Yellow", yani "Sarı Doktor". Bu sarı renkli tren yolcu taşımaz; hızla giderken rayların, elektrik tellerinin ve sinyallerin ölçümünü yapan bir kontrol trenidir. Yaklaşık on günde bir sefere çıkar ama sefer saatleri açıklanmaz. Bu yüzden Japonya'da "Doctor Yellow'u gören mutlu olur" diye bir inanış doğdu. JR Central'ın Doctor Yellow'u 29 Ocak 2025'te, toplam 1,57 milyon kilometre yol yaptıktan sonra emekli oldu. JR West'e ait diğer Doctor Yellow'un da 2027'ye kadar emekliye ayrılması planlanıyor. Yolculuğumuzda sarı bir tren görürseniz, şanslı sayılırsınız.
+
 ## Pratik
 
 Biletleri turnikeye gelmeden hemen önce dağıtacağım, turnikeden geçince geri toplayacağım. Kyoto'da inmeden önce yeniden dağıtacağım, çünkü çıkış turnikesinde tekrar okutmamız gerekiyor. Kaybolan bilet yeniden ödeme demektir.
@@ -38,3 +44,6 @@ Kyoto ara duraktır ve tren çok kısa durur. Kyoto'ya yaklaşırken çantaları
 - [Nippon.com: Shinkansen'in 50 yıllık zaman çizelgesi](https://www.nippon.com/en/articles/print/17166)
 - [Japonya Hükümeti, Tomodachi: The Shinkansen, Japan's High-Speed Rail](https://japan.go.jp/tomodachi/2014/autumn2014/the_shinkansen_japans_high-speed_rail.html)
 - [The Japan Times: Shinkansen 50 yaşında](https://www.japantimes.co.jp/life/2014/09/27/lifestyle/shinkansen-50-fast-track-future)
+- [The Japan Times: Doctor Yellow emekli oldu](https://www.japantimes.co.jp/news/2025/01/29/japan/doctor-yellow-retires)
+- [JETRO: Ekiben yemek kutuları](https://japan-food.jetro.go.jp/en/feature/detail/707.html)
+- [Plenus Kome Akademisi: Ekiben'in tarihi](https://kome-academy.com/en/bento_library/column/column02.html)

@@ -26,6 +26,16 @@ Arabaların yanları eski halılar ve dokumalarla süslenir. Bunların bir kısm
 
 Mabet yeni yılda da çok kalabalıktır. Yılbaşı gecesi insanlar burada kutsal ateşten ip yakar ve ateşi evlerine götürür.
 
+## Yakından bakış
+
+Yasaka yılın son gecesinde Kyoto'nun en kalabalık yeridir. 31 Aralık gecesinden 1 Ocak sabahına kadar süren "Okera Mairi" töreninde, rahipler mabette birkaç gün önce yakılmış kutsal ateşten, "okera" adlı şifalı bir bitkinin kökleriyle beslenen fenerler yakar. Ziyaretçiler bu ateşten, ucu için için yanan ince iplere alev alır ve ipi yere değdirmeden, söndürmeden dairesel hareketlerle sallayarak evlerine götürür. İnanışa göre bu ateş eski yılın kötü enerjisini süpürür ve yeni yıla şans getirir. Geleneksel olarak bu ateşle yeni yılın ilk yemeği pişirilirdi.
+
+Mabedin avlusunda küçük ama çok ziyaret edilen bir mabet daha vardır: Utsukushi-gozensha, yani "Güzellik Mabedi". Burada güzellikleriyle bilinen üç tanrıça anılır. Maikolar, geikolar ve güzellik sektöründe çalışanlar burada dua eder. Mabedin önünden akan "güzellik suyu"ndan birkaç damla yüze sürüldüğünde yalnızca teni değil kalbi de arındırdığına inanılır.
+
+Mabedin hemen arkasındaki Maruyama Parkı, Kyoto'nun en eski parkıdır ve ülkenin ulusal doğal güzellik alanlarından biridir. Parkın simgesi, geceleri ışıklandırılan dev bir ağlayan kiraz ağacıdır. İlkbaharda Kyotolular bu ağacın altında piknik yapmak için yer kapmaya çalışır.
+
+Yasaka ayrıca Japonya'daki yaklaşık 2.300 Yasaka ve Gion mabedinin baş mabedidir. Yani ülkenin dört bir yanındaki benzer mabetlerin merkezi burasıdır.
+
 ## Pratik
 
 Mabedin ana kapısı, Shijo caddesinin bitiminde caddeye bakan parlak turuncu Batı Kapısı'dır; Kyoto'nun en tanınan manzaralarındandır. Mabet avlusundaki dans sahnesinde yüzlerce fener asılıdır. Bu fenerlerin üzerinde, mabede bağış yapan Kyoto esnafının ve şirketlerinin adları yazılıdır. Akşam yandıklarında çok güzel görünürler.
@@ -40,3 +50,7 @@ Dua ederken önce ipli zil çalınır. Bir bozuk para bırakın, iki kez derin e
 - [Japonya Ulusal Diyet Kütüphanesi: Gion Matsuri, bin yıllık kötü ruh kovma geleneği](https://www.ndl.go.jp/en/imagebank/column/gion)
 - [Wikipedia: Yasaka Shrine](https://en.wikipedia.org/wiki/Yasaka_Shrine)
 - [Wikipedia: Gion Matsuri](https://en.wikipedia.org/wiki/Gion_Matsuri)
+- [JNTO, Japan Travel: Okera Mairi](https://www.japan.travel/en/spot/80/)
+- [In Your Pocket: Okera Mairi 2026](https://www.inyourpocket.com/japan/kyoto/events/okera-mairi)
+- [LIVE JAPAN: Yasaka Mabedi, güzellik ve evlilik](https://livejapan.com/en/in-kansai/in-pref-kyoto/in-gion_kawaramachi_kiyomizu-dera-temple/spot-lj0009923)
+- [Kyoto Şehri Resmî Turizm Rehberi: Gion ve Kiyomizu](https://www.kyoto.travel/en/see-and-do/area_gion_kiyomizu.html)

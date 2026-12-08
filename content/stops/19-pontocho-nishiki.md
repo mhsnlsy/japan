@@ -24,6 +24,14 @@ Nishiki, doğudan batıya yaklaşık 390 metre uzanır ve iki yanında yaklaşı
 
 Akşam Pontocho'da sokak boyunca onlarca mekân sıralanır: sake barları, ızgara restoranları, deniz ürünleri lokantaları ve geleneksel Kyoto mutfağı sunan evler. Mayıstan eylüle kadar nehre bakan restoranlar Kamo Nehri'nin kıyısına ahşap teraslar kurar. Bu teraslara "noryo-yuka" ya da kısaca "yuka" denir. Yaz akşamı nehir esintisinde yemek yemek, Kyoto'nun en eski yaz geleneklerinden biridir.
 
+## Yakından bakış
+
+Pontocho'nun hemen yanından akan dar kanal, Takase Nehri, aslında bir nehir değil, insan eliyle kazılmış bir kanaldır. 1611'de Kyoto'nun en zengin tüccarlarından Suminokura Ryoi tarafından açıldı. Ryoi aynı zamanda Güneydoğu Asya ile ticaret yapan "kırmızı mühürlü gemilerin" sahiplerindendi. Kanal başlangıçta, Hideyoshi'nin oğlunun Kyoto'da yeniden yaptırdığı dev Buda heykeli için malzeme taşımak amacıyla kazıldı; ardından şehrin ana ticaret yolu oldu. Kanalın bütün masrafını Ryoi kendi cebinden karşıladı. Düz tabanlı "takase" tekneleri Fushimi limanından şehrin merkezine pirinç, odun kömürü, tuz ve kereste taşıdı. Kanalın başlangıç noktasındaki iskelede bugün bu teknelerden birinin kopyası durur.
+
+Bu çevre Japonya'nın modernleşme döneminin en kanlı olaylarından birine de sahne oldu. 8 Temmuz 1864'te, şogunluğun Kyoto'daki özel polis birliği Shinsengumi, Sanjo köprüsünün yakınındaki Ikedaya hanını bastı. Handa toplanan, imparator yanlısı samurayların Kyoto'yu ateşe verme planı yaptığı ihbar edilmişti. Baskında sekiz samuray öldü, yirmi üç kişi tutuklandı. Bu olay, birkaç hafta sonra Kyoto'nun büyük bölümünün yanmasına yol açan çatışmaları tetikledi. Han yıkıldı; yerinde bugün bir anma taşı ve Shinsengumi temalı bir meyhane bulunur.
+
+Shinsengumi, Japon filmlerinin, dizilerinin ve mangalarının en sevilen konularından biridir. Sanjo köprüsü civarındaki tahta korkuluklarda o dönemden kalma kılıç izleri olduğu da anlatılır.
+
 ## Pratik
 
 Pontocho otelden yürüyerek yaklaşık on beş dakikadır. Kapısında menü olmayan, yalnızca Japonca tabelalı mekânlar genellikle çok pahalı ya da tanıdık müşteriye özeldir; fiyatı önceden görmediğiniz yere girmeyin. Sokağın girişindeki küçük taş levhalarda Pontocho'nun simgesi olan küçük kıyı kuşu, Japonca "chidori" motifi vardır; fenerlerde de bu simgeyi arayın.
@@ -36,3 +44,7 @@ Nishiki Çarşısı'nda yürürken yemek yemek yasaktır. Aldığınız yiyeceğ
 - [JNTO, Japan Travel: Pontocho](https://www.japan.travel/en/spot/79/)
 - [Kyoto Şehri: Pontocho'nun gelişim tarihi (PDF, Japonca)](https://www.city.kyoto.lg.jp/tokei/cmsfiles/contents/0000281/281770/pontocho_d_2_1.pdf)
 - [GOOD LUCK TRIP: Nishiki Market](https://gltjp.com/en/directory/item/11922)
+- [Samurai Archives: Takase Kanalı](https://samurai-archives.com/wiki/Takase_Canal)
+- [Old Photos of Japan: Kiyamachi ve Takase Kanalı](https://www.oldphotosjapan.com/photos/160/kiyamachi)
+- [Wikipedia: Ikedaya olayı](https://en.wikipedia.org/wiki/Ikedaya_incident)
+- [Inside Kyoto: Kyoto'da samuray izleri](https://www.insidekyoto.com/kyoto-samurai)

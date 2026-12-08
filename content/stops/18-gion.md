@@ -26,6 +26,16 @@ Ancak turist kalabalığı mahalle sakinlerini zor durumda bıraktı. Maikoları
 
 Kyoto Valiliği'nin ziyaretçiler için hazırladığı kurallara göre bir kişinin yolunu kesmek ya da onu takip etmek, ayrı kanunlarla para cezası ve gözaltı gerektiren bir suçtur. Valilik broşürü bunu açık bir cümleyle anlatır: geiko ve maikolar maskot karakter değildir.
 
+## Yakından bakış
+
+Hanamikoji ile Shijo caddesinin köşesinde, kırmızı duvarlı bir çay evi durur: Ichiriki. Gion'un en ünlü ve en seçkin çay evidir ve Japonya'nın en bilinen intikam hikâyesinin sahnesidir: 47 ronin.
+
+1701'de Ako bölgesinin derebeyi Asano, şogunun sarayında kendisini aşağılayan bir saray görevlisine, Kira'ya kılıç çektiği için seppuku yapmaya mahkûm edildi. Efendisiz kalan samuraylar, yani "ronin"ler, intikam yemini etti. Ama gözetlendiklerini biliyorlardı. Liderleri Oishi Kuranosuke Kyoto'ya taşındı ve Ichiriki'nin müdavimi oldu. Burada içkiye, kumara ve eğlenceye kendini kaptırmış, intikamı çoktan unutmuş biri gibi davrandı. Casuslar onun artık tehlikeli olmadığına inandı ve Kira gardını indirdi. Aralık 1702'de 47 ronin, Edo'daki Kira'nın konağını basarak intikamlarını aldı.
+
+Bu hikâye sonradan "Chushingura" adlı ünlü kabuki ve bunraku oyununa dönüştü ve Ichiriki oyunun en bilinen sahnelerinden birinin mekânı oldu. Gion'un geyşa semti, Oishi'nin anısını bugün de her yıl 20 Mart'ta Ichiriki'de düzenlenen bir törenle anar.
+
+Ichiriki'nin bir başka mirası da Gion'un ünlü dans gösterisi "Miyako Odori"dir. 1872'de başlayan bu gösterinin danslarının yalnızca Inoue dans okulu tarafından hazırlanacağı kuralı, o yıl Ichiriki'nin dokuzuncu kuşak sahibi ile Inoue okulunun üçüncü ustası arasında yapılan bir anlaşmaya dayanır ve yüz elli yıldır değişmemiştir. Gösteri her ilkbaharda Gion'daki Kaburenjo tiyatrosunda sahnelenir.
+
 ## Pratik
 
 Geyşa ve maikoların izinsiz fotoğrafını çekmeyin, yollarını kesmeyin, dokunmayın. Onlar işlerine giden çalışanlardır, gösteri değildir. "Özel yol" yazan tabelalara ve yere çizilmiş sınırlara uyun. Kimonolu her kadının maiko olmadığını da unutmayın; birçoğu kimono kiralamış turisttir.
@@ -37,3 +47,7 @@ Geyşa sanatını görmek isteyenler için Gion Corner'da her akşam, genellikle
 - [Kyoto Valiliği: Ziyaretçiler için görgü kuralları broşürü (PDF)](https://www.pref.kyoto.jp/kanko/documents/messezi.pdf)
 - [SoraNews24: Gion'da özel sokaklara giriş yasağı yürürlükte](https://soranews24.com/2024/05/31/tourist-ban-now-in-effect-in-kyotos-gion-geisha-district-but-are-visitors-obeying-the-rules/)
 - [National Geographic: Geyşaların yanlış anlaşılan tarihi](https://www.nationalgeographic.com/culture/article/modern-geisha-japan-kyoto-misconceptions)
+- [Inside Kyoto: Gion'da yürüyüş ve 47 ronin](https://www.insidekyoto.com/walking-in-gion)
+- [Miyako Odori resmî sitesi](https://miyako-odori.jp/english)
+- [Jan Bardsley: Gion'da Oishi Kuranosuke anması](https://janbardsley.web.unc.edu/?p=863)
+- [Wikipedia: Ichiriki Chaya](https://en.wikipedia.org/wiki/Ichiriki_Chaya)

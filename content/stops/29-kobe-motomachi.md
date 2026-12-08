@@ -24,6 +24,16 @@ Etin özelliği, kas içine ince damarlar hâlinde dağılmış yağdır. Bu ya�
 
 Nankinmachi bugün doğudan batıya yaklaşık 270, kuzeyden güneye 110 metrelik küçük bir alandır ama içinde yüzü aşkın restoran ve dükkân vardır. Dar sokaklarında buharda pişmiş çörekler, kızarmış atıştırmalıklar, kırmızı fenerler ve renkli Çin kapıları göze çarpar. Ay takvimi yeni yılında büyük kutlamalar ve ejderha dansları yapılır.
 
+## Yakından bakış
+
+Kobe şehrinin adı, Motomachi'nin biraz kuzeyinde, Sannomiya'nın kalabalık sokakları arasındaki Ikuta Mabedi'nden gelir. Mabet yaklaşık 1.800 yıllıktır ve kökeni Japonya'nın en eski kroniklerinden Nihon Shoki'de anlatılır. 806'da imparator, mabedin bakımı ve korunmasıyla görevlendirdiği kırk dört haneye "kanbe" unvanını verdi. "Kanbe" kelimesi, "tanrı" ve "kapı" anlamına gelen iki karakterle yazılır. Bu karakterler zamanla "Kobe" diye okunmaya başlandı ve mabedin çevresindeki bölge, sonra da bütün şehir bu adı aldı.
+
+Mabedin arkasında, şehrin göbeğinde beklenmedik bir yeşillik vardır: Ikuta Ormanı. Bu orman, 12. yüzyıldaki Genpei Savaşı'nın ünlü Ichi-no-Tani muharebesinin bir bölümüne sahne oldu. Orman içinde bu olayları anlatan işaretler bulunur. Her sonbahar mabette bu savaşı anlatan Nō oyunları sahnelenir.
+
+Ikuta, Kobe'nin felaketlerle sınanan tarihinin de bir simgesidir. 1938'deki büyük selde, 1945'teki bombardımanda ve 1995 depreminde ağır hasar gördü. Her seferinde Kobe halkının desteğiyle yeniden yapıldı. Bu yüzden Kobeliler için mabet, şehrin yeniden doğuşunun simgesidir.
+
+Bugün mabet özellikle evlilik ve aşk için dua edilen yer olarak bilinir. Hafta sonları burada geleneksel Şinto düğünlerine rastlamak mümkündür.
+
 ## Pratik
 
 Kobe bifteği pahalıdır. Öğle menüleri akşama göre çok daha uygundur. Haritada işaretlediğim steak ve hamburger restoranlarında Kobe ya da wagyu etini daha uygun fiyata deneyebilirsiniz. Menüde "Kobe beef" yazıyorsa sertifikayı ve ineğin on haneli kimlik numarasını sormaktan çekinmeyin; restoran bu numarayla etin hangi inekten geldiğini gösterebilir. Yalnızca "wagyu" yazıyorsa bu genel olarak Japon sığırı demektir, Kobe olması gerekmez.
@@ -36,3 +46,6 @@ Nankinmachi'de sokakta yiyecek satılır ama mahallenin kuralı yürürken yemem
 - [Japonya Tarım Bakanlığı: Coğrafi işaret tescili, Kobe Beef](https://www.maff.go.jp/e/policies/intel/gi_act/register/s3.html)
 - [Hyogo Turizm: Nankinmachi](https://www.hyogo-tourism.jp/world/spot/detail_1021.html)
 - [JNTO, Japan Travel: Kobe Chinatown](https://www.japan.travel/en/spot/1037/)
+- [Japonya Ulusal Diyet Kütüphanesi: Ikuta Mabedi](https://www.ndl.go.jp/en/landmarks/sights/ikutajingu)
+- [Kobe Station Guide: Ikuta Jinja](https://www.kobestation.com/ikuta-jinja-shrine)
+- [Hyogo Turizm: Ikuta Mabedi](https://www.hyogo-tourism.jp/world/spot/detail_1019.html)

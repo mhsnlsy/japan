@@ -26,6 +26,14 @@ Oshino Hakkai bugün turistlerin çok sevdiği bir köydür. Sazdan çatılı ev
 
 Hava açık olduğunda köyün arkasında Fuji bütün heybetiyle görünür. Özellikle kış aylarında karlı Fuji'nin gölde yansıması, Japonya'nın en ünlü manzaralarından biridir.
 
+## Yakından bakış
+
+Oshino Hakkai'nin hikâyesinin bir de ilginç, az bilinen tarafı var. Fuji-ko inanç cemaatlerinin üyeleri dağa tırmanmadan önce Fuji'nin çevresindeki sekiz gölü tek tek ziyaret edip suya girerek arınırdı. Bu "sekiz göl turu" on sekizinci yüzyılda başladı ve günler sürüyordu. Fuji-ko cemaatleri bu geleneği, kurucuları saydıkları on altıncı yüzyıl çilecisi Hasegawa Kakugyo'nun yolunu izlemek için uyguluyordu. Hatta Fuji'nin çevresinden çok uzaklara, Biwa Gölü'ne ve Hakone'deki Ashi Gölü'ne kadar uzanan bir "dış sekiz göl" turu da vardı.
+
+On dokuzuncu yüzyılın ortalarına doğru Kai eyaletinden bir Fuji-ko cemaati pratik bir çözüm buldu. Asumi Gölü ile Yamanaka Gölü arasındaki yol üzerinde bulunan Shibokusa köyündeki sekiz kaynağı "yeniden canlandırarak" tek bir günde gezilebilecek bir alternatif tur oluşturdular. Bu kaynaklar da Fuji'nin yer altı sularıyla beslendiği için büyük göller kadar arındırıcı kabul edildi. Tarihi belgeler, bu "canlandırma" sırasında sayının sekize tamamlanması için yeni havuzların da kazıldığını gösteriyor. Hacıların gelmesi köye de gelir getirdi.
+
+Bir şaşırtıcı bilgi daha: "Oshino Hakkai" adı ancak 1930'larda ortaya çıktı. Daha önce buraya "Shibokusa'nın asıl sekiz gölü" deniyordu. Ve köyün ortasındaki, çevresi restoran ve hediyelik dükkânlarıyla çevrili en kalabalık havuz, aslında sekiz kutsal havuzdan biri değildir; daha sonra yapılmıştır.
+
 ## Pratik
 
 Göllerin suyuna para atmayın ve elinizle dokunmayın; bu sular korunan bir doğal anıttır. Köyde kaynak suyuyla yapılmış tofu, ızgara balık ve pelin otlu pirinç keki, yani "kusa mochi" gibi yerel atıştırmalıklar satılır. Dar sokaklar çok kalabalık olabilir, birbirinizi kaybetmeyin.
@@ -37,3 +45,6 @@ Göllerin suyuna para atmayın ve elinizle dokunmayın; bu sular korunan bir do�
 - [Japonya Turizm Ajansı (MLIT): Fuji-ko inancı ve arınma suları](https://www.mlit.go.jp/tagengo-db/en/R2-00086.html)
 - [Yamanashi Bölgesi resmî Fuji rehberi 2023](https://www.pref.yamanashi.jp/ebook/fujisan_guide2023/English/pageindices/index24.html)
 - [Yamanashi Turizm: Oshino Hakkai](https://www.yamanashi-kankou.jp/english/recover/oshino-hakkai.html)
+- [Japonya Ulaştırma Bakanlığı, çok dilli açıklama veritabanı: Oshino Hakkai](https://www.mlit.go.jp/tagengo-db/en/R1-00160.html)
+- [Japonya Ulaştırma Bakanlığı: Fuji-ko inancı ve arınma suları](https://www.mlit.go.jp/tagengo-db/en/R2-00086.html)
+- [Japonya Ulaştırma Bakanlığı: Oshino Hakkai'nin kökeni (PDF)](https://www.mlit.go.jp/tagengo-db/common/001563645.pdf)

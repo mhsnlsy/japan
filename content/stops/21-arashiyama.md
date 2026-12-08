@@ -26,6 +26,14 @@ Bütün bölge, Japonya hükümeti tarafından Tarihi Yer ve Doğal Güzellik Al
 
 Bölgede nehir üzerinde sandal kiralama, Hozu Nehri boyunca tekne turu, eski demiryolu güzergâhında çalışan Sagano nostaljik treni ve tepedeki maymun parkı gibi seçenekler vardır. Maymun parkında yüzden fazla Japon makak maymunu serbestçe yaşar ve tepeden şehir manzarası görülür. Yazın köprünün yakınında karabatak kuşlarıyla geleneksel balık avı yapılır.
 
+## Yakından bakış
+
+Bambu ormanının içinden geçen yolun kenarında, küçük ama edebiyat tarihinde çok önemli bir mabet vardır: Nonomiya. Heian döneminde, İse Büyük Mabedi'ne rahibe olarak gönderilecek imparatorluk prensesleri, yola çıkmadan önce burada bir yıl kalarak arınırdı.
+
+Nonomiya, dünyanın ilk romanlarından sayılan, 11. yüzyılda saray hanımı Murasaki Shikibu'nun yazdığı "Genji'nin Hikâyesi"nde geçer. Romanın onuncu bölümünde Prens Genji, buraya kızıyla birlikte arınmaya gelen eski sevgilisi Leydi Rokujo'yu ziyaret eder. Romanda anlatılan kabuğu soyulmamış ağaçtan yapılmış siyah torii kapısı ve çalı çitler bugün de mabedin simgesidir. Bu siyah torii, torii kapılarının en eski biçimini temsil ettiği için özeldir; Japonya'da gördüğünüz parlak kırmızı torii kapılarından çok farklıdır.
+
+Bambu yolunun sonunda, Ogura Dağı'nın yamacında Okochi Sanso Villası bulunur. Bu villa, sessiz sinema döneminin ve sonrasının büyük yıldızlarından, samuray filmleriyle ünlenen aktör Denjiro Okochi'ye aittir. Okochi, otuz dört yaşından altmış dört yaşında ölümüne kadar otuz yıl boyunca bu yirmi bin metrekarelik bahçeyi ve villayı bizzat yarattı. Bahçe, her mevsimde farklı bir güzellik sunacak şekilde kiraz, açelya, akçaağaç ve çam ağaçlarıyla düzenlenmiştir. Giriş ücretine bir fincan matcha ve küçük bir tatlı dahildir. Bahçenin tepesinden Kyoto şehri ve Hozu vadisi görünür.
+
 ## Pratik
 
 Bambu ormanında kısa ve uzun olmak üzere iki rota vardır. Zamanı dar olanlar kısa rotayı seçsin. Öğlene doğru yol çok kalabalıklaşır. Bambuların üzerine yazı yazmak, onları kesmek ya da zarar vermek yasaktır.
@@ -38,3 +46,7 @@ Tenryuji'nin bahçesine ayrı bir giriş ücreti ödenir; bahçeden doğrudan ba
 - [JNTO, Japan Travel: Togetsukyo Köprüsü](https://www.japan.travel/en/spot/72/)
 - [Discover Kyoto: Arashiyama](https://www.discoverkyoto.com/places-go/arashiyama/)
 - [ANA Japan Travel Planner: Togetsu-kyo ve Tenryu-ji](https://www.ana.co.jp/en/us/japan-travel-planner/kyoto/0000007.html)
+- [Nonomiya Mabedi resmî sitesi](https://nonomiya.com/eng.html)
+- [Discover Kyoto: Nonomiya Jinja](https://www.discoverkyoto.com/places-go/nonomiya-jinja/)
+- [Kyoto Müzeleri: Okochi Sanso](https://www.kyoto-museums.jp/en/?p=3849)
+- [Japan Visitor: Okochi Sanso Villası](https://www.japanvisitor.com/kyoto/okochi-sanso-villa)

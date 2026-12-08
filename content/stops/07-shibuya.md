@@ -26,6 +26,16 @@ Shibuya ise yirminci yüzyılın başında demiryolu şirketlerinin istasyonlar�
 
 Shibuya gençlik modası, müzik ve gece hayatının merkezidir. Son yıllarda istasyon çevresi büyük bir yeniden yapılanmadan geçiyor ve yeni gökdelenler yükseliyor. Bunlardan birinin tepesindeki açık hava seyir terası Shibuya Sky, şehri yukarıdan görmek için en popüler noktalardandır.
 
+## Yakından bakış
+
+Hachiko'nun hikâyesinin bir de az bilinen sonu var. Profesör Ueno'nun resmî olarak evlenmediği ama yaklaşık on yıl birlikte yaşadığı bir hayat arkadaşı vardı: Yaeko Sakano. Yaeko, 1961'deki ölümünden önce, Aoyama Mezarlığı'nda Ueno ve Hachi'nin yanına gömülmek istedi. Bu isteği yerine getirilmedi ve başka bir mezarlığa defnedildi. Ancak 2016'da, profesörün ölümünün 91. yıldönümüne iki gün kala, Yaeko'nun adı da mezar taşına eklendi. Böylece üçü sonunda aynı mezarda buluştu.
+
+Tokyo Üniversitesi'nin ziraat fakültesinde, Hachi'yi profesörünü karşılarken, ön ayaklarıyla ona sıçrarken gösteren bir heykel daha vardır. Bu heykel, istasyondaki heykelin anlattığı bekleyişin mutlu sonunu hayal eder.
+
+Hachiko'nun hikâyesi 2009'da Richard Gere'in başrolünde oynadığı bir Hollywood filmine de konu oldu ve dünyaya yayıldı. 2023'te Hachiko'nun doğumunun yüzüncü yılı Japonya'da çeşitli etkinliklerle kutlandı.
+
+Shibuya'daki heykel bugün Tokyo'nun en ünlü buluşma noktasıdır. Japonlar "Hachiko'nun önünde buluşalım" dediğinde herkes nereyi kastettiğini bilir. Heykelin önünde fotoğraf sırası oluştuğunu da göreceksiniz.
+
 ## Pratik
 
 Buluşma noktası olarak Hachiko çıkışını kullanın. Kavşağı yukarıdan izlemek için kavşağa bakan kafelerin üst katları iyi bir seçenektir. Shibuya Sky için bileti önceden almak gerekir; gün batımı saatleri çabuk dolar.
@@ -37,3 +47,6 @@ Shibuya istasyonu Tokyo'nun en karmaşık istasyonlarından biridir, çok sayıd
 - [nippon.com: Hachikō, the Faithful Dog](https://www.nippon.com/en/japan-glances/jg00137/hachiko-the-faithful-dog.html)
 - [Wikipedia: Hachikō](https://en.wikipedia.org/wiki/Hachik%C5%8D)
 - [Tokyo Weekender: Hachiko'nun sahibi Hidesaburo Ueno](https://www.tokyoweekender.com/2022/05/spotlight-hidesaburo-ueno-hachikos-master/)
+- [Tokyo Weekender: Hachiko'nun sahibi Hidesaburo Ueno](https://www.tokyoweekender.com/2022/05/spotlight-hidesaburo-ueno-hachikos-master/)
+- [Nippon.com: Sadık köpek Hachiko](https://www.nippon.com/en/japan-glances/jg00137/)
+- [Gulf News (AFP): Hachiko yüz yaşında](https://gulfnews.com/world/asia/japans-ever-faithful-dog-hachiko-turns-100-1.1699500387198)

@@ -26,6 +26,16 @@ Teras, Kyoto şehrinin ve çevredeki ormanlık tepelerin muhteşem manzarasını
 
 Ana salonun arkasındaki küçük Jishu Mabedi aşk ve evlilik mabedi olarak bilinir. Burada birbirinden birkaç adım uzakta duran iki "aşk taşı" vardır. Gözü kapalı olarak bir taştan ötekine yürüyebilen kişinin aşkı bulacağına inanılır.
 
+## Yakından bakış
+
+Kiyomizu her yıl aralık ayında bütün Japonya'nın gündemine gelir. 1995'ten beri her yıl 12 Aralık'ta, Japon Kanji Yeterlilik Vakfı'nın düzenlediği ülke çapındaki oylamayla seçilen "Yılın Kanjisi" bu tapınakta açıklanır. 12 Aralık tarihi de bir kelime oyunudur: 12/12 rakamları Japoncada "iyi bir karakter" anlamına gelecek şekilde okunabilir.
+
+Törende tapınağın başrahibi Seihan Mori, yaklaşık 1,5 metre yüksekliğindeki bir Japon kâğıdına seçilen karakteri dev bir fırçayla yazar. Bu karakter, Japon halkının gözünde geçen yılın ruhunu özetler.
+
+2025'in kanjisi "kuma", yani "ayı" oldu. Sebebi, ülke genelinde yaşanan ve rekor düzeye ulaşan ayı görülmeleri ve ayı saldırılarıydı. Oylama çok çekişmeliydi: "Ayı" yaklaşık 23.300 oyla, ikinci sıradaki karakteri sadece yaklaşık 180 oy farkla geçti. 2024'ün kanjisi ise "kin", yani "altın" olmuştu; bu karakter tarihte beşinci kez seçiliyordu ve genellikle olimpiyat yıllarında öne çıkar.
+
+Aralık ayında buradaysak, belki de 2026'nın kanjisini tapınağın terasında asılı görebiliriz. Gruba "Siz olsaydınız bu yılı hangi kelimeyle özetlerdiniz?" diye sormak, akşam yemeğinde güzel bir sohbet konusu olabilir.
+
 ## Pratik
 
 Tapınağın altındaki Otowa şelalesinde üç ayrı su akışı vardır. Bunlar sırasıyla uzun ömür, aşkta başarı ve okulda veya işte başarı anlamına gelir. Uzun saplı kepçelerle bir akıştan su içilir. Üçünden birden içmek açgözlülük sayılır ve şansı azaltır diye inanılır.
@@ -37,3 +47,7 @@ Tapınağa çıkan yol diktir ve çok kalabalıktır. Sabah erken ya da kapanı�
 - [Kiyomizu-dera resmî sitesi: Tapınağın tarihi](https://www.kiyomizudera.or.jp/en/learn)
 - [World History Encyclopedia: Kiyomizu-dera](https://www.worldhistory.org/Kiyomizu-dera/)
 - [Wikipedia: Kiyomizu-dera](https://en.wikipedia.org/wiki/Kiyomizu-dera)
+- [Nippon.com: 2025'in kanjisi "ayı"](https://www.nippon.com/en/articles/-/13512)
+- [Xinhua, People's Daily: Ayı yılın kanjisi seçildi](https://en.people.cn/n3/2025/1212/c90000-20401858.html)
+- [SoraNews24: Ayı çok yakın bir yarışla seçildi](https://soranews24.com/2025/12/12/bear-voted-japans-kanji-of-the-year-for-2025-in-extremely-close-race/amp)
+- [Kanpai Japan: 2024 yılının kanjisi "altın"](https://www.kanpai-japan.com/japan-lifestyle/kanji-of-the-year)

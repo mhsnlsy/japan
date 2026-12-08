@@ -28,6 +28,16 @@ Meriken Parkı'nın bir köşesindeki Kobe Limanı Deprem Anma Parkı'nda, depre
 
 İstanbul'dan gelen bir grup için bu durak özel bir anlam taşır. Kobe depremi, binaların depreme dayanıklılığından gönüllü kurtarma örgütlerine ve okullardaki afet eğitimine kadar Japonya'nın deprem politikalarını yeniden şekillendirdi. 1995 yılı Japonya'da "gönüllülüğün ilk yılı" olarak anılır. Şehir bugün yeniden ülkenin önemli limanlarından biridir. Parktaki "BE KOBE" yazısı, depremin yirminci yılından sonra şehrin yeni sloganı olarak dikildi.
 
+## Yakından bakış
+
+Kobe limanının kırmızı simgesi Port Tower, 1963'te, limanın açılış yıldönümünü anmak için yapıldı. 108 metre yüksekliğindeki kule, dünyada borulardan yapılmış ilk yapı olarak tanıtıldı. İnce belli, kum saatini andıran biçimi, kabuki ve Nō tiyatrosunda kullanılan "tsuzumi" adlı geleneksel Japon davulundan esinlenmiştir. Kuleyi saran 32 kırmızı çelik çubuk, davulun kırmızı iplerini temsil eder. Kule 2021'de kapatıldı, depreme karşı güçlendirildi ve 2024 baharında yenilenmiş olarak yeniden açıldı; üst katında otuz dakikada bir tam tur dönen bir kafe vardır.
+
+Kobe, Japon cazının doğduğu şehir olarak da anılır. Liman şehri olduğu için yabancı kültürler buraya erken geldi; daha 1919'da şehirdeki bir otelde Filipinli bir orkestra caz çalıyordu. Nisan 1923'te, "Japon cazının babası" sayılan kemancı Ichiro Ida, Kobe'de Japonya'nın ilk profesyonel caz grubunu kurdu ve şehrin otellerinde konserler verdi. Bugün şehirde onlarca caz kulübü vardır; 1981'den beri her ekim ayında Kitano'da "Kobe Jazz Street" festivali düzenlenir.
+
+Limanın arkasında yükselen Rokko Dağı'nda başka bir "ilk" vardır: Japonya'nın ilk golf sahası. İngiliz çay tüccarı Arthur Groom, 1903'te dağın tepesindeki kayalık araziyi temizleyerek dokuz delikli bir saha açtı. Yalnızca ilk dört deliği tamamlamak bile yaklaşık üç yıl sürmüştü. Kobe Golf Kulübü bugün de faaliyettedir.
+
+Golf, caz, Batı tarzı fırıncılık ve moda: Kobe, Japonya'nın Batı'yla tanıştığı kapıydı. Japonlar arasında "Paris'e gidemiyorsan Kobe'ye git" diye bir söz vardır.
+
 ## Pratik
 
 "BE KOBE" yazısı en popüler fotoğraf noktasıdır, sıra olabilir. Kırmızı kafes biçimli, 108 metrelik Kobe Liman Kulesi ve beyaz yelken biçimli çatısıyla Kobe Denizcilik Müzesi parkın simgeleridir. Akşam ışıklandırılmış liman manzarası çok güzeldir. Parkın yanındaki Harborland alışveriş bölgesi ve balık restoranları yürüme mesafesindedir. Buluşma noktamız Meriken Parkı otobüs otoparkıdır.
@@ -38,3 +48,7 @@ Meriken Parkı'nın bir köşesindeki Kobe Limanı Deprem Anma Parkı'nda, depre
 - [Hyogo Turizm: Kobe Limanı Deprem Anma Parkı](https://www.hyogo-tourism.jp/world/spot/detail_1010.html)
 - [Kobe Meriken Parkı: Liman tarihi](https://www.kobe-meriken.or.jp/en/history/)
 - [Japonya Ulaştırma Bakanlığı, Kinki Bölge Müdürlüğü: Kobe Limanı tarihçesi](https://www.pa.kkr.mlit.go.jp/kobeport/en/outline.html)
+- [Hyogo Turizm: Kobe Port Tower](https://www.hyogo-tourism.jp/world/spot/detail_1008.html)
+- [Kobe Shimbun: Kobe cazının yüz yılı (Japonca)](https://www.kobe-np.co.jp/news/culture/202211/sp/0015776235.shtml?pg=amp)
+- [JNTO, Japan Travel: Hyogo'nun uluslararası bağlantıları](https://www.japan.travel/fr/story/when-east-meets-west-exploring-hyogos-international-connections)
+- [Tokyo Weekender: Kobe Port Tower](https://www.tokyoweekender.com/?p=284209)

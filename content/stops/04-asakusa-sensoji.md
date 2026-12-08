@@ -28,6 +28,16 @@ Sensoji bugün dünyanın en çok ziyaret edilen dini mekânlarından biridir. A
 
 Her yıl mayıs ayında yapılan Sanja Matsuri, Tokyo'nun en coşkulu festivallerinden biridir. Bu festivalde yüzlerce taşınabilir mabet sokaklarda omuzlarda taşınır.
 
+## Yakından bakış
+
+Kaminarimon'un dev kırmızı feneri yaklaşık 700 kilo ağırlığındadır ve yaklaşık on yılda bir, Kyoto'daki bir fener atölyesinde yeniden yapılarak değiştirilir. Fenerin altındaki altın renkli kaidede hâlâ "Matsushita Denki" yazar. Bu, Panasonic'in eski adıdır. Şirketin kurucusu Konosuke Matsushita'nın Kannon'a dua ettikten sonra bir hastalıktan iyileştiği ve kapıyı bunun için bağışladığı anlatılır. Kapı 1865'teki yangından sonra doksan beş yıl boyunca yalnızca geçici bir yapıydı; bugünkü kapı 1960'ta onun bağışıyla yapıldı.
+
+Bu fener her yıl mayıs ayında bir kez katlanır. Asakusa Mabedi'nin Sanja Festivali sırasında taşınabilir mabetleri omuzlarında taşıyanların kapıdan geçebilmesi için fener toplanıp yukarı kaldırılır. Sanja, Tokyo'nun en büyük ve en coşkulu festivallerindendir.
+
+İkinci Dünya Savaşı'ndaki bombardımanlarda tapınağın büyük kısmı yandı. Ana salon 1958'de betonarme olarak yeniden yapıldı, ardından 1960'ta Kaminarimon, 1964'te iç kapı Hozomon ve 1973'te beş katlı pagoda geldi. Yani bugün gördüğünüz tapınak, aslında savaş sonrası Tokyo'nun yeniden doğuşunun bir eseridir.
+
+Aralık ayında geliyorsak şanslıyız: Her yıl 17-19 Aralık arasında tapınakta Hagoita Çarşısı kurulur. Hagoita, kabuki oyuncularının resimleriyle süslenmiş, yeni yılda şans getirdiğine inanılan dekoratif tahta raketlerdir. Tezgâhlar rengârenk raketlerle dolar.
+
 ## Pratik
 
 Buluşma noktamız, ana salonun önündeki büyük tütsü kazanıdır. Kazandan çıkan dumanın iyileştirici olduğuna inanılır; insanlar dumanı elleriyle ağrıyan yerlerine doğru savurur.
@@ -42,3 +52,7 @@ Hediyelik eşya için Nakamise ve yan sokaklar en iyi yerdir; yan sokaklar genel
 - [Japonya Turizm Ajansı (MLIT): Kaminarimon Gate (PDF)](https://www.mlit.go.jp/tagengo-db/common/001561844.pdf)
 - [Japan National Tourism Organization: Sensoji Temple](https://www.japan.travel/en/spot/1691/)
 - [Tokyo Metropolitan Government: Asakusa Heritage Map](https://www.syougai.metro.tokyo.lg.jp/bunkazai/heritagemap/asakusa/)
+- [Japonya Ulaştırma Bakanlığı, çok dilli açıklama veritabanı: Kaminarimon (PDF)](https://www.mlit.go.jp/tagengo-db/common/001561844.pdf)
+- [Panasonic: Kaminarimon kapısının ve fenerinin bağışı](https://holdings.panasonic/global/corporate/sustainability/citizenship/history/1960.html)
+- [The Japan Times: Kaminarimon feneri yenilendi](https://japantimes.co.jp/news/2013/11/18/national/famed-kaminarimon-lantern-gets-rare-makeover)
+- [Ancient History Sites: Senso-ji](https://www.ancient-history-sites.com/?p=117521)

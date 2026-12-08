@@ -10,9 +10,9 @@ lng: 135.7810
 
 ## Tarih
 
-Kiyomizu'dan aşağı inen taş döşeli yokuşlara Sannenzaka ve Ninenzaka denir. Bu iki yokuş yüzyıllardır hacıların tapınağa çıkış yoluydu. Yolun iki yanındaki ahşap evler, Edo döneminin sonlarından ve Meiji döneminden kalan dükkânlar ve evlerdir. Bölge, Japonya'nın "geleneksel yapı grupları koruma bölgeleri" sisteminin ilk örneklerindendir; binalara modern cephe ve büyük reklam tabelası yapılmasına izin verilmez. Elektrik kablolarının yer altına alınması da bu korumanın parçasıdır.
+Kiyomizu'dan aşağı inen taş döşeli yokuşlara Sannenzaka ve Ninenzaka denir. Bu iki yokuş yüzyıllardır hacıların tapınağa çıkış yoluydu. Yolun iki yanındaki ahşap evler, Edo döneminin sonlarından ve Meiji döneminden kalan dükkânlar ve evlerdir. Bölge 1976'da Kyoto Belediyesi tarafından koruma bölgesi ilan edildi ve devletin "önemli geleneksel yapı grupları koruma bölgesi" listesine giren ilk yerlerden biri oldu; binalara modern cephe ve büyük reklam tabelası yapılmasına izin verilmez. Elektrik kablolarının yer altına alınması da bu korumanın parçasıdır.
 
-Sannenzaka'nın adı için iki açıklama anlatılır. Birine göre yokuş Daido döneminin üçüncü yılında, yani 807'de açıldığı için "üçüncü yıl yokuşu" adını aldı. Diğerine göre adı aslında "Sanneizaka", yani "kolay doğum yokuşu"dur, çünkü Kiyomizu'daki kolay doğum pagodasına giden yoldur. Ninenzaka ise "ikinci yıl yokuşu" demektir ve büyük kardeşinin adına göre adlandırılmıştır.
+Sannenzaka'nın adı için iki açıklama anlatılır. 1762 tarihli bir Kyoto rehberine göre yokuş Daido döneminin üçüncü yılında, yani 808'de açıldığı için "üçüncü yıl yokuşu" adını aldı. Diğerine göre adı aslında "Sanneizaka", yani "kolay doğum yokuşu"dur, çünkü Kiyomizu'daki kolay doğum pagodasına giden yoldur. Ninenzaka ise "ikinci yıl yokuşu" demektir ve büyük kardeşinin adına göre adlandırılmıştır.
 
 Sannenzaka için anlatılan bir batıl inanç vardır: Bu yokuşta düşen kişinin üç yıl içinde öleceğine inanılır. Bu yüzden yokuştaki dükkânlarda, kötü şansa karşı koruduğuna inanılan su kabağı biçiminde tılsımlar satılır. Merak etmeyin, hikâye daha çok insanları dik ve kaygan basamaklarda dikkatli yürütmek içindir.
 
@@ -26,6 +26,16 @@ Pagodanın taş sokaklar ve ahşap evler arasından yükseldiği manzara, Kyoto'
 
 Pagodanın içi sadece belirli günlerde ve kısıtlı olarak ziyarete açılır; çoğu zaman dışarıdan görülür. Turizmin yoğunluğu bu dar sokaklarda da hissedilir; mahalle sakinleri ve esnaf, sabah erken saatlerdeki sessizliğin artık nadir olduğundan yakınır.
 
+## Yakından bakış
+
+Ninenzaka'nın kuzey ucundan sağa dönüp yürüyen sakin, taş döşeli yola Nene-no-michi, yani "Nene'nin yolu" denir. Nene, Japonya'yı birleştiren büyük savaş lordu Toyotomi Hideyoshi'nin resmî eşiydi. Kocasının en yakın danışmanlarından biri sayılırdı. 1598'de Hideyoshi ölünce Nene rahibe oldu ve 1606'da, Tokugawa Ieyasu'nun desteğiyle, kocasının ruhu için dua edeceği Kodaiji Tapınağı'nı kurdu. Hayatının geri kalanını burada geçirdi ve 1624'te burada öldü. Hideyoshi ve Nene'nin portreleri tapınağın türbesinde yan yana durur.
+
+Tapınağın ilginç hazinelerinden biri, Hideyoshi'nin zırhının üzerine giydiği bir savaş yeleğidir. Bu yelek, Portekizli bir heyetin hediye ettiği bir duvar halısından, altın ve gümüş ipliklerle dokunmuş kumaştan yapılmıştır. Yani o dönemde Japonya ile Avrupa arasındaki ilişkinin somut bir izidir.
+
+Nene'nin yolu, Kyoto'nun yapı kurallarına sıkı sıkıya uyar: Göze batan tabelalar yoktur, elektrik ve telefon kabloları yerin altına alınmıştır. Bu yüzden Kyoto'nun en güzel yürüyüş yollarından biri sayılır. Yoldan ayrılan dar ve dolambaçlı Ishibe-koji sokağı ise taş duvarları ve geleneksel hanlarıyla zamanın durduğu bir köşedir.
+
+Sannenzaka'dan Yasaka Mabedi'ne yürürken bu yolu kullanacağız. Yolun sonunda Maruyama Parkı'na ve Yasaka Mabedi'nin arka girişine çıkılır.
+
 ## Pratik
 
 Kyoto'nun en ünlü hediyelikleri arasında matcha, yani toz yeşil çay, matchalı tatlılar ve yedi baharat karışımı shichimi vardır. Shichimi hafif ve ucuz bir hediyedir; dükkânda sizin için özel karışım da hazırlarlar. Matcha için önerdiğim dükkânı haritada işaretledim.
@@ -37,3 +47,7 @@ Taş yokuşlar yağmurda kaygan olur, dikkatli yürüyün; hikâyeyi hatırlayı
 - [GOOD LUCK TRIP: Hokan-ji Tapınağı (Yasaka Pagodası)](https://www.gltjp.com/en/directory/item/17413/)
 - [Wikipedia: Yasaka Pagoda](https://en.wikipedia.org/wiki/Yasaka_Pagoda)
 - [Kyoto Şehri Resmî Turizm Rehberi](https://kyoto.travel/shrine_temple/155.html)
+- [Discover Kyoto: Kodai-ji ve Nene no Michi](https://www.discoverkyoto.com/places-go/kodai-ji)
+- [JNTO, Japan Travel: Kodaiji Tapınağı](https://www.japan.travel/en/spot/1180/)
+- [Kyoto Şehri tarihi tabelaları: Kodai-ji](https://ja.kyoto.travel/komafuda/show.php?id=2201&lang=en)
+- [Kyoto Şehri tarihi tabelaları: Sannenzaka](https://ja.kyoto.travel/komafuda/show.php?id=2239&lang=en)

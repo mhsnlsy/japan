@@ -28,6 +28,14 @@ Yılda iki kez, şubat başındaki Setsubun Mantoro ve ağustos ortasındaki Chu
 
 Mayıs başında mabetteki yaşlı mor salkım ağacı, çiçekleri neredeyse yere değecek kadar uzun sarkar. Mabedin adındaki Fujiwara, "mor salkım tarlası" demektir; bu ağaç ailenin simgesidir.
 
+## Yakından bakış
+
+Aralık ortasında Nara'ya gelenler, Kasuga'nın yılın en önemli festivaline denk gelebilir. Her yıl 15-18 Aralık arasında Kasuga'nın içindeki Wakamiya Mabedi'nde "Kasuga Wakamiya On-matsuri" düzenlenir. Festival 1136'da, dönemin naibi Fujiwara no Tadamichi'nin kıtlık ve salgınlara karşı, bereketli hasat ve halkın huzuru için dua ettirmesiyle başladı. O günden beri hiç kesintisiz her yıl yapılıyor. 2025'teki festival 890'ıncısıydı.
+
+Festivalin en gizemli anı 17 Aralık'ı 18'ine bağlayan gece yarısıdır. Rahipler Wakamiya'nın tanrısını, mabetten, Kasuga'nın ilk torii kapısının yakınında çam dallarından kurulmuş geçici bir köşke taşır. Bu tören tamamen karanlıkta yapılır; fener yakmak, fotoğraf ve video çekmek yasaktır. Rahiplerin alçak sesle söylediği ilahiler ve tütsü kokusu eşliğinde kalabalık sessizce bekler.
+
+17 Aralık öğlen ise festivalin en renkli bölümü başlar: Heian döneminden Edo dönemine kadar farklı dönemlerin kıyafetlerini giymiş yaklaşık bin kişi ve elli at, şehrin içinden mabede doğru yürür. Gün boyu geçici köşkün önünde Şinto dansları, eski saray müziği ve Nō tiyatrosunun atası sayılan gösteriler sunulur. Bu gösterilerin çoğu yalnızca bu festivalde görülebilir ve festivalin müziği Önemli Kültür Varlığı olarak koruma altındadır. Kasuga'nın asırlık geleneğini canlı görmek için bundan daha iyi bir fırsat olamaz.
+
 ## Pratik
 
 Mabede yürüyüş Nara Parkı'ndan yaklaşık yirmi dakika sürer ve yol boyunca geyiklerle karşılaşırsınız. Bazı taş fenerlerin üzerinde geyik kabartmaları vardır; yolda bunları aramak ziyaretçilerin sevdiği bir oyundur. Mabede giden ikinci torii kapısını haritada işaretledim.
@@ -40,3 +48,6 @@ Mabedin iç koridorlarına giriş ücretlidir. Fal kâğıtlarının bazıları 
 - [Nippon.com: Kasuga Taisha, Nara'nın kadim Şinto mabedi](https://nippon.com/en/guide-to-japan/gu900252)
 - [Nippon.com: Kasugataisha'nın bin yıllık tarihi](https://www.nippon.com/en/guide-to-japan/gu009009/)
 - [World History Encyclopedia: Kasuga Taisha](https://www.worldhistory.org/Kasuga_Taisha/)
+- [Nara Şehri Turizm Birliği: Kasuga Wakamiya On-matsuri](https://narashikanko.or.jp/en/spot/detail_10230.html)
+- [Japonya Ulaştırma Bakanlığı, çok dilli açıklama veritabanı: Wakamiya Mabedi](https://www.mlit.go.jp/tagengo-db/en/H30-00882.html)
+- [JNTO, Japan Travel: Kasuga Wakamiya On-matsuri](https://www.japan.travel/en/spot/47/)

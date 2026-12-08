@@ -26,6 +26,16 @@ Her yıl temmuz ayının dördüncü pazarı, mahalle halkı ve gönüllüler k�
 
 Sarayın çevresindeki Marunouchi bölgesi, 1890'da Mitsubishi'nin bu araziyi satın almasıyla bir iş merkezine dönüştü. Bugün büyük bankaların, sigorta ve ticaret şirketlerinin genel merkezleri buradadır. 1914 yapımı kırmızı tuğlalı Tokyo İstasyonu da Marunouchi'nin simgesidir; savaşta hasar gördükten sonra 2012'de aslına uygun olarak restore edildi.
 
+## Yakından bakış
+
+İmparatorluk Sarayı'nın bulunduğu yerde 1457'den beri bir kale vardır. O yıl savaşçı Ota Dokan burada ilk Edo Kalesi'ni yaptırdı. 1590'da Tokugawa Ieyasu kaleyi kendi merkezi yaptı; ardından gelen şogunlar kaleyi büyütüp 1660'a kadar Japonya'nın en büyük kalesine dönüştürdü.
+
+Kalenin ana kulesi, Japonya'da yapılmış en yüksek kale kulesiydi. Ama 1657'deki büyük Meireki yangını bu kuleyi yaktı. Dördüncü şogun Tokugawa Ietsuna hemen yeni bir kule için çalışma başlattı ve taş temeli 1658'de tamamlandı. Ancak kule bir daha hiç yapılmadı. Şogunluk, parayı kuleye değil, yangında yok olan Edo şehrinin yeniden inşasına harcamaya karar verdi. Bu, yöneticilerin gösteriş yerine halkın ihtiyacını öne koyduğu bir karar olarak anılır.
+
+Bu boş taş temel, sarayın halka açık Doğu Bahçeleri'nde bugün de görülebilir. Üzerine çıkıp yüz yıllardır kulesiz kalan bu temelden çevreye bakmak ilginç bir deneyimdir.
+
+1868'de Meiji Restorasyonu'yla imparator Kyoto'dan buraya taşındı ve kale sarayına dönüştü. Eski kale binalarının çoğu 1873'teki bir başka yangında yok oldu. Bugünkü saray binaları 1968'de, şogunluk döneminde emekli şogunların yaşadığı batı bölümünde tamamlandı. Halkın bildiği iki katlı köprü görüntüsü, Nijubashi, sarayın ana kapısına giden yoldadır.
+
 ## Pratik
 
 Sarayın kendisi yalnızca özel günlerde halka açılır. Saray önündeki geniş meydandan ünlü Nijubashi köprüsünü fotoğraflayabilirsiniz. Doğu Bahçeleri ücretsizdir ama pazartesi ve cuma günleri genellikle kapalıdır. Akşam saatlerinde Marunouchi'nin ağaçlıklı caddeleri ışıklandırılır.
@@ -35,3 +45,6 @@ Sarayın kendisi yalnızca özel günlerde halka açılır. Saray önündeki gen
 - [The Japan Times: Nihonbashi köprüsü yeniden gün ışığına çıkacak](https://japantimes.co.jp/news/2022/06/24/national/nihonbashi-expressway-removal)
 - [Japonya Hükümeti, Highlighting Japan: Renowned Nihon-bashi Bridge](https://gov-online.go.jp/eng/publicity/book/hlj/html/202309/202309_02_en.html)
 - [Wikipedia: Nihonbashi](https://en.wikipedia.org/wiki/Nihonbashi)
+- [Japonya Ulaştırma Bakanlığı, çok dilli açıklama veritabanı: Edo Kalesi kule temeli](https://www.mlit.go.jp/tagengo-db/common/001559437.pdf)
+- [Japonya Çevre Bakanlığı: Eski Edo Kalesi](https://www.env.go.jp/garden/kokyogaien/english/former_edo_castle.html)
+- [Tokyo Büyükşehir Kütüphanesi: Edo Kalesi](https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/english/edojoh/page2-1.html)

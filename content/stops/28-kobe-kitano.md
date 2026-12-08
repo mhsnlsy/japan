@@ -28,6 +28,16 @@ Mahallede bir de çok fotoğraflanan bir Starbucks vardır. 1907 yapımı, iki k
 
 Mahallenin yukarısından başlayan Shin-Kobe teleferiği, Nunobiki Bitki Bahçesi'ne çıkar. Teleferikten liman, şehir ve Osaka Körfezi'nin manzarası görülür. Yolda, Japonya'nın en ünlü şelaleleri arasında sayılan Nunobiki şelalelerini de görebilirsiniz.
 
+## Yakından bakış
+
+Kitano'da Türk gruplarını özellikle ilgilendirecek bir yapı vardır: Kobe Camii. Ekim 1935'te açılan bu cami, Japonya'nın ilk camisidir. Yapımı, Kobe'deki Müslüman topluluğun 1928'den itibaren topladığı bağışlarla finanse edildi. Bu topluluk büyük ölçüde Hint ve Tatar tüccarlardan oluşuyordu. Caminin mimarı, Japonya'da birçok Batı tarzı yapı tasarlamış Çek mimar Jan Josef Švagr'dır. Yapı, iki minaresi ve kubbesiyle Hint-İslam tarzındadır.
+
+Caminin hikâyesi Kobe'nin hikâyesi gibi bir dayanıklılık hikâyesidir. 1943'te Japon donanması tarafından el konuldu. 1945'teki hava saldırılarında çevresindeki binaların çoğu yanarken cami ayakta kaldı. 1995 depreminde de ciddi bir hasar görmedi. Bugün hâlâ ibadete açıktır ve Kansai bölgesinde yaşayan Müslümanların önemli bir merkezidir. Ziyaret için uygun kıyafet giymek ve namaz vakitlerine dikkat etmek gerekir.
+
+Kitano'nun yabancı evleri bölgesi, Kobe Belediyesi tarafından geleneksel yapı grupları koruma bölgesi ilan edilmiştir. Koruma alanı doğudan batıya yaklaşık 750 metre, kuzeyden güneye 400 metre uzanır ve içinde koruma altındaki Batı tarzı yabancı evlerinin yanı sıra Japon tarzı evler de vardır. Bölgedeki Ren Evi, mahallenin tarihi ve koruma çalışmaları hakkında bilgi veren bir danışma merkezi olarak kullanılır.
+
+Kitano'nun sokaklarında ayrıca saksafon ve trompet çalan müzisyenleri tasvir eden caz heykelleri göreceksiniz; bunlar Kobe'nin caz geçmişine bir selamdır.
+
 ## Pratik
 
 Teleferikte ara durakta inmeyin, en yukarı çıkacağız. Aşağı indiğinizde teleferik sonrası merdivenlerden doğrudan en alt kata inebilirsiniz, çıkışta buluşacağız. Teleferikle indikten sonra sağa dönün; bu yol Kitano'ya iner.
@@ -39,3 +49,6 @@ Kitano yokuşlu ve merdivenlidir; yürüyüşü yavaş tutun. Mahalle sokakları
 - [JNTO, Japan Travel: Kitano-cho tarihi bölgesi](https://www.japan.travel/en/spot/1044)
 - [Japonya Ulaştırma Bakanlığı, çok dilli açıklama veritabanı: Rüzgârgülü Evi (PDF)](https://www.mlit.go.jp/tagengo-db/common/001928437.pdf)
 - [ANA Japan Travel Planner: Kobe Kitano Ijinkan Gai](https://www.ana.co.jp/en/jp/japan-travel-planner/hyogo/0000010.html)
+- [Wikipedia: Kobe Camii](https://en.wikipedia.org/wiki/Kobe_Mosque)
+- [Japonya Ulaştırma Bakanlığı, çok dilli açıklama veritabanı: Kitano koruma bölgesi (PDF)](https://www.mlit.go.jp/tagengo-db/common/001928440.pdf)
+- [JAL Japan Travel: Kitano'daki caz heykelleri](https://jal.japantravel.com/hyogo/jazz-statues-in-kobe-kitano/33323)

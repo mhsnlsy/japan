@@ -28,6 +28,16 @@ Salondaki Büyük Buda, oturur hâlde yaklaşık 15 metre yüksekliğindedir ve 
 
 Tapınağa 25 metre yüksekliğindeki Güney Büyük Kapı, Nandaimon'dan girilir. Kapının iki yanında 8 metreden yüksek iki muhafız heykeli durur. Bunlar 1203'te dönemin ünlü heykeltıraşları Unkei ve Kaikei'nin ekibi tarafından sadece yetmiş günde yapıldı. Salonun önündeki sekizgen bronz fener 8. yüzyıldan kalmadır ve tapınağın en eski parçalarından biridir. Tapınağın 26 tonu aşan dev çanı da kuruluş döneminden kalmadır.
 
+## Yakından bakış
+
+Todaiji'nin Büyük Buda salonunun doğusundaki yamaçta, ahşap balkonuyla şehre bakan bir salon vardır: Nigatsudo, yani "İkinci Ay Salonu". Bu salonda her yıl 1-14 Mart arasında "Shuni-e" adlı bir tövbe töreni yapılır. Törenin en ünlü bölümüne "Omizutori", yani "kutsal suyun çekilmesi" denir.
+
+Bu tören 752'den, yani Büyük Buda'nın göz açma töreninin yapıldığı yıldan beri her yıl, hiç aksatılmadan yapılıyor. Savaşlarda, yangınlarda, salgınlarda bile kesilmedi. Bin iki yüz yetmiş yılı aşan bu süreklilik, onu dünyanın en uzun süredir aralıksız sürdürülen dini törenlerinden biri yapar.
+
+Tören süresince her akşam, karanlık çökünce, altı ile sekiz metre uzunluğundaki dev meşaleler Nigatsudo'nun balkonuna taşınır ve aşağıdaki kalabalığın üzerinde sallanır. Meşalelerden dökülen kıvılcımların, üzerine düştüğü kişiyi bir yıl boyunca kötülüklerden koruduğuna inanılır. Törene katılan on bir keşiş, haftalarca süren hazırlık döneminde et yemez ve kendilerini arındırır.
+
+12 Mart gecesi törenin doruk noktasıdır: Keşişler, efsaneye göre yılda yalnızca bir kez su veren Wakasa kuyusundan kutsal suyu çeker. Naralılar için bu tören bir takvim işaretidir: "Omizutori bitince Nara'ya bahar gelir" derler.
+
 ## Pratik
 
 Salonun arkasındaki bir direkte, Büyük Buda'nın burun deliği büyüklüğünde bir delik vardır. Bu delikten sürünerek geçen kişinin bu hayatta ya da bir sonrakinde aydınlanmaya ulaşacağına inanılır. Çocuklar ve ince yapılılar geçebilir; zorlamayın, sıkışmak tehlikelidir ve sıra uzundur.
@@ -40,3 +50,6 @@ Salonun içinde fotoğraf çekmek serbesttir. Heykelin arkasında, eski salonun 
 - [Japan Atlas, Web Japan: Todaiji](https://web-japan.org/atlas/historical/his13.html)
 - [World History Encyclopedia: Todaiji](https://www.worldhistory.org/Todaiji/)
 - [Wikipedia: Tōdai-ji](https://en.wikipedia.org/wiki/T%C5%8Ddai-ji)
+- [Todaiji resmî sitesi: Shuni-e ve Omizutori](https://www.todaiji.or.jp/en/?p=42184)
+- [Nara Şehri Turizm Birliği: Shuni-e](https://narashikanko.or.jp/en/event/shunietodaiji/)
+- [japan-guide.com: Omizutori](https://www.japan-guide.com/e/e4110.html)

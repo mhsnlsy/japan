@@ -30,6 +30,14 @@ Tokyo yirminci yüzyılda iki kez neredeyse tamamen yok oldu. 1923 Büyük Kanto
 
 Şehir savaştan sonra inanılmaz bir hızla toparlandı. 1962'de nüfus on milyonu aştı, 2019'da on dört milyonu geçti. Bugün Tokyo metropol alanında yaklaşık 37 milyon kişi yaşıyor ve burası dünyanın en kalabalık kentsel alanlarından biri. Bugünkü semtlerin çoğu eskiden ayrı köylerdi; şehir büyüdükçe birleştiler ve her biri kendi karakterini koruyan bir semt oldu.
 
+## Yakından bakış
+
+Edo'nun hikâyesini en iyi anlatan yer, Sumida Nehri'nin doğusundaki Ryogoku semtinde duran Edo-Tokyo Müzesi'dir. Müze 1993'te açıldı ve bina, mimar Kiyonori Kikutake'nin tasarımıdır. Dev ayaklar üzerinde yükselen bina, eski bir pirinç ambarını andırır. Yüksekliğinin, ayakta kalsaydı Edo Kalesi'nin ana kulesinin yüksekliğine eşit olacak şekilde seçildiği anlatılır.
+
+Müze, açılışından yaklaşık otuz yıl sonra ilk büyük restorasyonu için 2022'de kapandı ve dört yıllık çalışmanın ardından 31 Mart 2026'da yeniden açıldı. Koleksiyonda üç yüz elli binden fazla eser var. En sevilen bölümleri, gerçek boyutlu Nihonbashi köprüsü kopyası, bir kabuki tiyatrosu ve şehrin farklı dönemlerini gösteren ayrıntılı maketlerdir. Bu maketlerde Edo'nun sokaklarında yürüyen binlerce minik insan figürü görülür.
+
+Müzenin hemen yanında Ryogoku Kokugikan, yani Japonya'nın en büyük sumo salonu vardır. Ryogoku'da sumo güreşleri 1700'lerden beri yapılır. Bu yüzden semtin sokaklarında, saçlarını topuz yapmış iri yarı sumocularla karşılaşmak sürpriz değildir. Sumo turnuvaları Tokyo'da yılda üç kez, ocak, mayıs ve eylül aylarında yapılır. Semtin bir başka sakini de büyük ressam Hokusai'dir: Hokusai bu çevrede doğdu ve yakındaki Sumida Hokusai Müzesi onun eserlerine ayrılmıştır.
+
 ## Pratik
 
 Gün boyunca metroyu kullanacağız. Tokyo'da metro ucuz, taksi pahalıdır. Mart 2026'dan beri birçok hatta temassız kredi kartıyla turnikeden geçmek mümkün. Herkesin kendi kartı olmalı ve giriş ile çıkışta aynı kart kullanılmalı. Kâğıt bilet alırsanız turnikeden geçerken biletinizi diğer uçtan almayı unutmayın; son çıkışta turnike bileti yutar. Sokaklarda çöp kutusu neredeyse yoktur, çöplerinizi otele kadar yanınızda taşıyın.
@@ -40,3 +48,6 @@ Gün boyunca metroyu kullanacağız. Tokyo'da metro ucuz, taksi pahalıdır. Mar
 - [Tokyo Metropolitan Government: History of Tokyo](https://www.metro.tokyo.lg.jp/english/about/history/history01.html)
 - [Kota Kodama, Meaning of the Sankin Kotai System, Japan Academy (1998)](https://www.jstage.jst.go.jp/article/tja1948/52/3/52_3_211/_article)
 - [nippon.com: The Changing Face of Tokyo](https://www.nippon.com/en/views/b08802/)
+- [Tokyo Büyükşehir Belediyesi: Edo-Tokyo Müzesi yeniden açılıyor](https://www.english.metro.tokyo.lg.jp/w/116-101-007403)
+- [Nippon.com: Edo-Tokyo Müzesi dört yıl sonra açıldı](https://www.nippon.com/en/articles/-/19983)
+- [Metropolis: Edo-Tokyo Müzesi dört yıllık restorasyondan döndü](https://metropolisjapan.com/edo-tokyo-museum/)

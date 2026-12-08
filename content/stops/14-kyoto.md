@@ -26,6 +26,16 @@ Kyoto bugün yaklaşık 1,4 milyon nüfuslu bir üniversite ve teknoloji şehrid
 
 Kyoto'nun en büyük güncel tartışması aşırı turizmdir. Şehir otobüslerinin turistlerle dolup yerlilerin binemez hâle gelmesi, bazı mahallelerde fotoğraf ve giriş yasakları ve konaklama vergisindeki artışlar bu tartışmanın sonuçlarıdır. İstanbul'un Sultanahmet ve Balat'taki benzer sorunlarını düşünürseniz Kyoto halkını iyi anlarsınız.
 
+## Yakından bakış
+
+Kyoto'nun bugün hâlâ Kyoto gibi görünmesinin bir sebebi de cesur bir belediye kararıdır. 1 Eylül 2007'de Kyoto Belediyesi, Japonya'da devrim niteliğinde sayılan yeni peyzaj yönetmeliklerini yürürlüğe koydu. Bu kurallarla şehir merkezindeki bina yüksekliği sınırı 45 metreden 31 metreye, yani yaklaşık on kata indirildi. Şehrin çok geniş bir bölümünde yükseklik sınırları düşürüldü. Bütün şehirde çatı reklamları ve yanıp sönen ışıklı tabelalar yasaklandı. Dağların ve tarihi yapıların belirli noktalardan görünen manzaraları da koruma altına alındı.
+
+Kararın sloganı "Kyoto hep Kyoto kalsın" idi. Kurallar kolay kabul görmedi: Yükseklik sınırlaması getirilen bölgelerde arazi fiyatları düştü, reklam şirketleri işlerinin zarar gördüğünü söyledi. Ancak kuralların amacı, dar ahşap şehir evlerinin, yani "kyo-machiya"ların yanına dev binaların yükselmesini durdurmaktı. Bu ahşap evler on yıllardır hızla yok oluyordu.
+
+İstanbul'dan gelen biri için bu tartışma çok tanıdıktır: Tarihi Yarımada'nın silüetine yükselen kuleler, Boğaz'ın manzarasını kapatan yapılar. Kyoto, Japonya'da tarihi bir şehrin bütüncül olarak korunmasının en iddialı örneklerinden biridir. Ancak son yıllarda konut ve ofis sıkıntısı yüzünden kuralların bazı bölgelerde esnetilmesi de tartışılıyor.
+
+Şehirde yürürken tabelaların ne kadar sade olduğuna dikkat edin. Uluslararası zincirler bile burada genellikle daha mat renklerde tabelalar kullanır.
+
 ## Pratik
 
 Kyoto'nun ızgara planı yön bulmayı kolaylaştırır: ana caddeler hâlâ kuzey-güney ve doğu-batı doğrultusundadır. Adresler bile "yukarı çık", yani kuzeye ve "aşağı in", yani güneye gibi ifadelerle verilir. En önemli tapınaklar merkezde değil, şehrin kenarlarında ve dağ eteklerindedir. Bugün çok yürüyeceğiz, rahat ayakkabı giyin. Tapınaklara giden yollar yokuşlu ve taş döşelidir.
@@ -36,3 +46,7 @@ Kyoto'nun ızgara planı yön bulmayı kolaylaştırır: ana caddeler hâlâ kuz
 - [World History Encyclopedia: Heiankyo](https://www.worldhistory.org/Heiankyo/)
 - [Britannica: Kyoto](https://www.britannica.com/place/Kyoto-Japan)
 - [Wikipedia: Historic Monuments of Ancient Kyoto](https://en.wikipedia.org/wiki/Historic_Monuments_of_Ancient_Kyoto)
+- [Kyoto Belediyesi: Kyoto Peyzaj Politikası (UNESCO belgesi)](https://whc.unesco.org/document/116517)
+- [The Japan Times: Kyoto reklam yasağını ve yükseklik değişikliğini uygulamaya koydu](https://www.japantimes.co.jp/news/2007/09/02/national/kyoto-enforces-ad-ban-building-height-changes/)
+- [South China Morning Post: Kyoto'dan miras korumada dersler](https://www.scmp.com/print/news/hong-kong/article/1561314/lessons-kyoto-preserving-hong-kongs-architectural-heritage)
+- [CTBUH: Kyoto yükseklik sınırlarını esnetebilir](https://www.ctbuh.org/news/kyoto-may-relax-height-limits)

@@ -26,6 +26,16 @@ Nara Parkı, tapınaklarla birlikte yaklaşık 660 hektarlık bir alandır. Temm
 
 Geyik krakerleri, yani "shika senbei", Edo döneminin başından beri satılır. Pirinç kepeği ve buğday unundan yapılır; geyiklerin sağlığı için içine şeker konmaz. On krakerlik bir paket 200 yendir. Bu kraker koruma vakfının tescilli markasıdır ve gelirinin bir kısmı geyiklerin korunmasına gider. Kış aylarında bekçiler Kasuga Mabedi yakınındaki çimenlikte boru çalarak bütün geyikleri topladığı "Shika Yose", yani "geyik çağırma" gösterisi yapar.
 
+## Yakından bakış
+
+Nara Parkı'nın birkaç kilometre batısında, geniş bir çayırlık uzanır. Burası Heijo Sarayı'nın, yani Nara döneminde imparatorların yaşadığı ve devletin yönetildiği sarayın bulunduğu yerdir. Saray 784'te başkent taşınınca terk edildi ve zamanla tarlalara dönüştü. Yüzyıllar boyunca yerin altında unutuldu.
+
+Yirminci yüzyılda başlayan arkeolojik kazılar sarayın temellerini ortaya çıkardı. Kazılardan çıkan binlerce tahta belge parçası, o dönemin gündelik yaşamını, vergi kayıtlarını ve hatta sarayın mutfağına gelen malzemeleri anlatır. Sarayın ana kapısı Suzakumon, 1998'de yeniden yapıldı. Sarayın en önemli binası olan büyük tören salonu Daigokuden ise 2001'de başlayan dokuz yıllık bir çalışmayla yeniden inşa edildi ve 2010'da, Nara'nın başkent oluşunun 1300. yıldönümünde açıldı. Yapımda Japon servisi kullanıldı; kirişlerdeki süslemeler, o döneme ait ve bugüne kadar korunmuş hazinelerdeki desenler örnek alınarak çizildi.
+
+Nara döneminde bu sarayın çevresinde Çin'den, Kore'den ve Hindistan'dan gelen tüccarlar ve keşişler dolaşırdı. Yani bugün geyiklerin dolaştığı bu şehir, bin üç yüz yıl önce Asya'nın en kozmopolit başkentlerinden biriydi.
+
+Saray alanı ücretsiz gezilebilir; ancak programımızda yer almıyor. Nara'ya tekrar gelmek isteyenler için iyi bir yarım günlük rota olabilir.
+
 ## Pratik
 
 Geyikler yemek talep ettikleri için agresif olabilir; yaralanmaların bir kısmı, krakeri gösterip vermemekten ya da fotoğraf için geyiğe fazla dokunmaktan kaynaklanıyor. Krakeri elinizde uzun tutmayın, kısa sürede verin. Harita, broşür ve poşetleri çantanızda saklayın; geyikler kâğıt yer ve plastik onlar için tehlikelidir. Krakeriniz bitince ellerinizi açıp boş olduğunu gösterin. Sonbaharda çiftleşme döneminde erkek geyikler daha sinirlidir, boynuzlarına dikkat edin; ilkbaharda ise yavrusu olan dişiler korumacıdır.
@@ -38,3 +48,6 @@ Başınızı eğerek selam verirseniz bazı geyikler de başını eğer; bunu de
 - [Japonya Hükümeti, Highlighting Japan: Kasuga ve kutsal geyikler](https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202107/202107_03_en.html)
 - [Mongabay: Nara'nın kutsal geyikleri ve koruma tartışması](https://news.mongabay.com/2024/05/messengers-of-the-gods-naras-sacred-deer-at-a-conservation-crossroads/)
 - [Japonya Ulaştırma Bakanlığı, çok dilli açıklama veritabanı: Deer and Tobihino](https://www.mlit.go.jp/tagengo-db/en/H30-00900.html)
+- [Japonya Ulusal Kültür Varlıkları Araştırma Enstitüsü: Daigokuden'in tamamlanması](https://www.tobunken.go.jp/materials/nenshi-en/2526565.html)
+- [JNTO, Japan Travel: Heijo Sarayı](https://www.japan.travel/en/spot/998/)
+- [Samurai Archives: Heijo İmparatorluk Sarayı](https://samurai-archives.com/wiki/Nara_Imperial_Palace)

@@ -28,6 +28,16 @@ En önemli gizem ise kulenin ortasındadır. Japon pagodalarında yerden tepeye 
 
 Kulenin 350 ve 450 metredeki iki seyir terasından bütün Tokyo görünür; havası açık günlerde Fuji Dağı'nı da görebilirsiniz. Akşamları kule farklı renklerde ışıklandırılır; mavi renkli ışıklandırma Sumida Nehri'ni ve Edo festival kıyafetlerini simgeler.
 
+## Yakından bakış
+
+Skytree'nin neden bu kadar ince olduğunu hiç düşündünüz mü? Cevap arsanın şeklindedir. Kulenin yapıldığı arsa doğudan batıya yaklaşık 400 metre, kuzeyden güneye ise en geniş yerinde sadece 100 metredir. Bir kule ne kadar geniş tabanlıysa o kadar kolay yükselir. 333 metrelik Tokyo Kulesi'nin taban genişliği 95 metredir. Skytree aynı oranı tutturmak isteseydi 181 metre genişliğinde bir tabana ihtiyaç duyacaktı; bu arsaya sığmazdı.
+
+Mühendisler çözümü üçgen bir tabanda buldu. Kule yerde üç ayaklı bir sehpa gibi başlar ve yükseldikçe yuvarlak bir silindire dönüşür. Üç ayak, dar bir alanda bile doğal bir denge sağlar. Bu yüzden Skytree'ye farklı yönlerden baktığınızda biçimi değişiyor gibi görünür: Bir açıdan hafif bombeli, bir açıdan içe kavisli.
+
+Kulenin ortasındaki merkez direk, sekiz metre çapında ve 375 metre yüksekliğinde betonarme bir silindirdir. Alt bölümü, yerden 125 metreye kadar kuleye sabitlenmiştir; üst bölümü ise serbesttir ve aradaki yağlı amortisörler sayesinde depremde kuleyle zıt yönde sallanarak titreşimi azaltır.
+
+Skytree'nin tasarımı yaklaşık dört yıl, inşaatı ise üç yıl sekiz ay sürdü ve projede toplam 585 bin kişi çalıştı. Kule bugün dünyanın en yüksek kulesi olarak Guinness Rekorlar Kitabı'nda kayıtlıdır. Seyir katları 350 ve 450 metrededir.
+
 ## Pratik
 
 Asakusa tarafında, Azuma Köprüsü yakınından eski tapınak çatılarıyla yeni kuleyi aynı karede fotoğraflayabilirsiniz. Nehir kıyısında yürürken bisikletlilere dikkat edin; Japonya'da bisikletler sık sık kaldırımı kullanır. Havai fişek festivali her yıl temmuzun son cumartesi akşamı yapılır ve yüz binlerce kişiyi bir araya getirir.
@@ -38,3 +48,6 @@ Asakusa tarafında, Azuma Köprüsü yakınından eski tapınak çatılarıyla y
 - [Japonya Hükümeti, Highlighting Japan: Pillars of Strength](https://gov-online.go.jp/eng/publicity/book/hlj/html/201112/201112_01.html)
 - [nippon.com: A Tokyo Skytree Tour](https://nippon.com/en/views/b01101)
 - [Wikipedia: Tokyo Skytree](https://en.wikipedia.org/wiki/Tokyo_Skytree)
+- [Nippon.com: Tokyo Skytree turu](https://www.nippon.com/en/articles/-/12382)
+- [Tokyo Büyükşehir Belediyesi: Skytree'yi taşıyan depreme dayanıklılık teknolojileri](https://www.tokyoupdates.metro.tokyo.lg.jp/en/post-1153)
+- [Guinness World Records: En yüksek kule](https://www.guinnessworldrecords.com/world-records/68955-tallest-tower)

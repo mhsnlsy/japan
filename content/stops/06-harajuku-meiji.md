@@ -24,6 +24,16 @@ Mabet, yeni yılın ilk üç gününde Japonya'nın en çok ziyaret edilen mabed
 
 Mabedin hemen yanındaki Harajuku, Tokyo gençlik kültürünün ve sokak modasının merkezidir. Takeshita caddesi renkli tatlı dükkânları ve uçuk kıyafetlerle doludur. Cat Street ise butik mağazalar ve kafelerle dolu, daha sakin bir arka sokaktır. Bir dakika önce sessiz bir ormanda, bir dakika sonra Tokyo'nun en kalabalık gençlik caddesinde olmak, Tokyo'nun zıtlıklarını en iyi anlatan deneyimlerden biridir.
 
+## Yakından bakış
+
+Mabedi tasarlayan orman bilimciler ormanın gelişimini elli yıllık dört aşamaya bölmüştü; yani planları iki yüz yıllıktı. Ormanın kendi kendini yenilemesi için düşen yaprakların ve dalların toplanmaması, ormana dışarıdan müdahale edilmemesi istendi. Bu kural bugün de geçerlidir; yollarda süpürülen yapraklar bile ağaçların dibine geri bırakılır.
+
+Planın ne kadar başarılı olduğunu bilimsel araştırmalar gösteriyor. 2011-2012'de yapılan bir sayımda ormanda 234 türden yaklaşık 36 bin ağaç bulundu. Başlangıçta dikilen 365 türün bir kısmı Tokyo'nun iklimine ve toprağına uyum sağlayamadı ve elendi; kalanlar ise doğal bir orman gibi gelişti. Ormanda yeni türler ve Tokyo'da nadir görülen bitki ve hayvanlar dahil yaklaşık üç bin canlı türü kaydedildi. Yani şehrin göbeğinde, yüz yıl önce elle dikilmiş bir orman artık kendi kendine yaşayan bir ekosisteme dönüştü.
+
+Giriş yolunda iki duvar gibi dizilmiş fıçıları göreceksiniz. Bir yanda Japonya'nın dört bir yanından sake üreticilerinin mabede adadığı sake fıçıları, karşısında ise Fransa'nın Burgonya bölgesinden gönderilmiş şarap fıçıları durur. Şarap fıçıları, Batı kültürünü Japonya'ya açan İmparator Meiji'nin anısına bağışlandı ve iki kültürün buluşmasını simgeler.
+
+Mabet, yeni yılın ilk günlerinde yaklaşık üç milyon ziyaretçiyle Japonya'nın en kalabalık mabedi olur.
+
 ## Pratik
 
 Büyük ahşap torii kapısından geçerken kenardan geçin; ortası geleneksel olarak tanrıların yolu sayılır. Ana salona varmadan önceki su yalağında, kepçeyle önce sol elinizi, sonra sağ elinizi yıkayın; kepçeden doğrudan su içilmez. Ana salonda dua etmek isterseniz bozuk para atıp iki kez eğilin, iki kez el çırpın ve bir kez daha eğilin.
@@ -36,3 +46,7 @@ Harajuku'da ünlü kot markası, karakter oyuncakları için Kiddy Land, popüle
 - [Japonya Turizm Ajansı (MLIT): Meiji Jingu Forest](https://www.mlit.go.jp/tagengo-db/en/H30-00510.html)
 - [Japonya Hükümeti, Highlighting Japan: Meiji Jingu ormanı](https://gov-online.go.jp/eng/publicity/book/hlj/html/201811/201811_02_en.html)
 - [nippon.com: Creating Serenity, Meiji Mabedi ormanının yapımı](https://www.nippon.com/en/japan-topics/g00866/)
+- [Meiji Jingu resmî sitesi: Orman](https://www.meijijingu.or.jp/en/whattosee/forest)
+- [Nippon.com: Meiji Mabedi ormanının yapımı](https://www.nippon.com/en/japan-topics/g00866/)
+- [Japonya Hükümeti, Highlighting Japan: Meiji Jingu'nun yüz yıllık ormanı](https://gov-online.go.jp/eng/publicity/book/hlj/html/201811/201811_02_en.html)
+- [JNTO, Japan Travel: Meiji Jingu](https://www.japan.travel/spot/1666/)

@@ -30,6 +30,16 @@ Hideyoshi'nin kalesinin örtülen duvarları 1950'lerde yapılan araştırmalarl
 
 Kale parkında, 1970 Osaka Dünya Fuarı'ndan kalan bir zaman kapsülü gömülüdür. 1970 Expo, Asya'da düzenlenen ilk dünya fuarıydı ve altı aydan kısa sürede altmış milyonu aşkın ziyaretçi ağırladı. Fuar için iki kapsül hazırlandı: Üstteki kapsül 2000 yılında açıldı ve bundan sonra her yüz yılda bir açılacak. Alttaki kapsül ise 5000 yıl sonra, 6970 yılında açılacak. İçinde o dönemin gündelik eşyaları, belgeleri ve teknolojisi vardır. Osaka 2025'te bir kez daha Dünya Fuarı'na ev sahipliği yaptı.
 
+## Yakından bakış
+
+Osaka Kalesi'nin hikâyesinin en sevilen kahramanı, kaleyi yaptıran Hideyoshi değil, kaleyi son kez savunan bir samuraydır: Sanada Yukimura. Asıl adı Sanada Nobushige'ydi; "Yukimura" adı sonradan anlatılan hikâyelerde yaygınlaştı.
+
+1614'te Tokugawa Ieyasu, Hideyoshi'nin oğlu Hideyori'yi ortadan kaldırmak için Osaka'ya yürüdüğünde, sürgündeki Sanada kaleyi savunmak için gizlice Osaka'ya geldi. Kalenin en zayıf noktası güney tarafıydı. Sanada buraya, kalenin dışına taşan, toprak setlerden ve kazıklardan oluşan yarım daire biçiminde küçük bir tahkimat yaptırdı. Bu tahkimata onun adı verildi: Sanada-maru.
+
+1614 kışında Tokugawa ordusu Sanada-maru'ya saldırdığında büyük kayıplar verdi. Yaklaşık yedi bin askerle savunulan bu küçük tahkimat, kale kuşatmalarının tarihindeki en etkileyici savunmalardan biri olarak anılır. Ancak kış kuşatması bir ateşkesle sona erdi ve Tokugawa, ateşkes şartı olarak kalenin dış hendeklerinin doldurulmasını sağladı. Kale savunmasız kaldı.
+
+1615 yazında savaş yeniden başladı. Sanada, artık korunamayan kalenin önünde son bir saldırıyla doğrudan Ieyasu'nun karargâhına kadar ilerledi, ama sonunda öldürüldü. Öldüğü söylenen yer, kalenin güneyindeki Tennoji yakınlarında Yasui Mabedi'dir ve orada bir anma taşı vardır. Japonlar onu, kaybedilmiş bir dava için sonuna kadar savaşan sadakatin simgesi olarak anar; hayatı 2016'da çok izlenen bir televizyon dizisine konu oldu.
+
 ## Pratik
 
 Buluşma noktamız kalenin önündeki ağacın altıdır, fotoğrafını gruba gönderdim. Kale parkı çok geniştir; otobüsten kuleye yürüyüş on beş yirmi dakika sürebilir. Ahtapot Taşı, kuleye giden yol üzerindeki Sakuramon kapısının hemen arkasındadır; geçerken mutlaka bakın.
@@ -42,3 +52,7 @@ Turu bitirirken gruba şunu sormak güzel bir kapanış olur: "Beş bin yıl son
 - [Japonya Hükümeti, Highlighting Japan: Osaka Kalesi'nin taş duvarları](https://gov-online.go.jp/eng/publicity/book/hlj/html/202110/202110_07_en.html)
 - [Nippon.com: Osaka Kalesi](https://www.nippon.com/articles/-/16894)
 - [Japonya Ulaştırma Bakanlığı: Ahtapot Taşı (PDF)](https://www.mlit.go.jp/tagengo-db/common/001562228.pdf)
+- [Wikipedia: Sanada Yukimura](https://en.wikipedia.org/wiki/Sanada_Yukimura)
+- [Wikipedia: Osaka Kuşatması](https://en.wikipedia.com/wiki/Siege_of_Osaka)
+- [Osaka Turizm Bürosu: Sanada Yukimura ve Osaka Savaşı rotası](https://osaka-info.jp/en/modelcourse/course-sanada-yukimura-walk/)
+- [Samuray Müzesi Berlin: Sanada Yukimura](https://samuraimuseum.de/en/?p=52566)

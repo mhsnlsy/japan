@@ -17,6 +17,7 @@ OUT = ROOT / "site" / "data" / "stops.json"
 SPOKEN_HEADINGS = {
     "Tarih": "Biraz tarih.",
     "Bugün": "Bugün burası.",
+    "Yakından bakış": "Biraz daha yakından bakalım.",
     "Pratik": "Pratik bilgiler.",
 }
 

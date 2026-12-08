@@ -26,6 +26,16 @@ Fuji, Haziran 2013'te UNESCO Dünya Mirası listesine girdi. İlginç bir ayrın
 
 Tırmanma sezonu temmuzdan eylül başına kadar sürer. Kalabalık ve güvenlik sorunları nedeniyle 2025'ten itibaren dört ana patikanın hepsinde kişi başı 4.000 yen giriş ücreti alınıyor. En popüler patika olan Yoshida'da günlük 4.000 kişi sınırı vardır ve geceleri yetersiz hazırlıkla tırmanışı önlemek için kapı öğleden sonra ikiden sabah üçe kadar kapalı tutulur. Kışın dağ karla kaplıdır ve tırmanış kapalıdır.
 
+## Yakından bakış
+
+Fuji'nin son büyük patlaması 16 Aralık 1707'de başladı. Buna, dönemin adına göre Hoei patlaması denir. Patlamadan kırk dokuz gün önce Japonya'nın güney kıyılarını büyük Hoei depremi sarsmıştı ve birçok araştırmacı iki olay arasında bir bağlantı olduğunu düşünüyor. Patlamada lav akmadı ama yaklaşık 800 milyon metreküp volkanik kül gökyüzüne savruldu. Kül yaklaşık yüz kilometre uzaktaki Edo'ya kadar ulaştı ve şehri birkaç santimetre kalınlığında bir tabakayla kapladı. Tarlalar küllerle örtüldü, ekinler yok oldu ve çevrede uzun yıllar süren bir kıtlık yaşandı.
+
+Patlama, dağın güneydoğu yamacında bugün de görülen yeni bir krater açtı: Hoeizan, yani "Hoei Dağı". Fuji'ye Shizuoka tarafından baktığınızda dağın simetrik silüetini bozan o çıkıntı, bu kraterdir.
+
+Bu felaket, Fuji'ye duyulan dini saygıyı da güçlendirdi. Edo'da "Fuji-ko" denen inanç cemaatleri yaygınlaştı. Bu cemaatlerin üyeleri beyaz giysilerle dağa tırmanır, zirvede güneşin doğuşunu beklerdi. Hokusai'nin Fuji resimlerinde bu beyaz giysili tırmanışçıları görebilirsiniz. Dağa gidemeyenler için ise Edo'nun içinde, tepesine Fuji'den getirilmiş lav taşları konan küçük yapay tepeler, "Fujizuka"lar yapıldı. Bunlardan bazıları bugün Tokyo'da hâlâ ayaktadır.
+
+Şinto inancında dağın tanrıçası Konohanasakuya-hime, yani "Çiçek Açan Ağaçların Prensesi"dir. Dağın eteğindeki ve zirvesindeki Sengen mabetleri ona adanmıştır.
+
 ## Pratik
 
 Fuji çoğu gün bulutların içindedir; Japonlar onu net görmeyi şans sayar. En net görünüm kış sabahlarındadır, öğleden sonra bulut artar. Otobüste dağ görünürse size hemen haber vereceğim, fotoğraf için pencereye geçin. Bu yüksekliklerde hava Tokyo'dan belirgin şekilde soğuktur; kalın giyinin.
@@ -37,3 +47,6 @@ Fuji çoğu gün bulutların içindedir; Japonlar onu net görmeyi şans sayar. 
 - [nippon.com: Fuji'nin Dünya Mirası olması](https://www.nippon.com/en/articles/-/17124)
 - [Fuji Dağı resmî tırmanış sitesi: Yoshida patikası kuralları](https://fujisan-climb.jp/en/yoshida_trail_faq.html)
 - [Japonya Turizm Ajansı (MLIT): Mt. Fuji ve Fujiko inancı (PDF)](https://www.mlit.go.jp/tagengo-db/common/001560600.pdf)
+- [Wikipedia: Hoei patlaması](https://en.wikipedia.org/wiki/H%C5%8Dei_eruption)
+- [Japonya Ulusal Diyet Kütüphanesi: Fuji'ye tırmanmak ve Fujizuka](https://www.ndl.go.jp/en/imagebank/column/fujitozan)
+- [World History Encyclopedia: Mount Fuji](https://www.worldhistory.org/Mount_Fuji/)

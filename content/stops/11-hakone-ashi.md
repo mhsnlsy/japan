@@ -28,6 +28,16 @@ Hakone bugün Fuji-Hakone-Izu Ulusal Parkı'nın içindedir ve Tokyo'luların en
 
 Owakudani'de yerden hâlâ kükürt buharı çıkar. Burada kükürtlü sıcak suda pişirilen ve kabuğu simsiyah olan yumurtalar satılır. Bir siyah yumurta yemenin ömre yedi yıl eklediğine inanılır.
 
+## Yakından bakış
+
+Hakone'nin adı her yılbaşında bütün Japonya'da duyulur. 2 ve 3 Ocak günlerinde düzenlenen "Hakone Ekiden", Japonya'nın en sevilen spor olaylarından biridir. Ekiden, Japonya'ya özgü uzun mesafe bayrak yarışıdır; koşucular bayrak yerine omuzlarından çapraz geçirdikleri bir kuşağı birbirine devreder.
+
+Yarış 1920'de, Japonya'nın ilk olimpik maratoncusu Shizo Kanakuri'nin öncülüğünde başladı. Amaç, Japonya'ya yeni nesil maratoncular yetiştirmekti. İlk yarışa yalnızca dört üniversite katıldı: Waseda, Keio, Meiji ve bugünkü Tsukuba Üniversitesi'nin öncülü olan Tokyo Yüksek Öğretmen Okulu. Bugün Kanto bölgesinden yirmi üniversite takımı, her biri on koşucuyla yarışır. Birinci gün Tokyo'dan Hakone'ye, ikinci gün Hakone'den Tokyo'ya, toplam yaklaşık 217 kilometre koşulur.
+
+Yarışın en dramatik bölümü, Hakone dağlarına tırmanan beşinci etaptır; koşucular deniz kıyısındaki Odawara'dan dağın tepesine, oradan da Ashi Gölü kıyısına kadar yüzlerce metre tırmanır ve bu etabın koşucuları Japonya'da kahraman gibi anılır. Japon aileleri yılbaşı yemeklerini yerken bu yarışı televizyondan saatlerce izler. Yarış, savaş yılları dışında yüz yılı aşkın süredir her yıl yapılıyor.
+
+Ashi Gölü kıyısındaki varış noktası, bugün gezdiğimiz yerlere çok yakındır. Yani ocak ayında televizyonda o görüntüleri görürseniz, "Biz oradaydık" diyebilirsiniz.
+
 ## Pratik
 
 Kaplıca, yani "onsen" kurallarını bilmek önemlidir. Havuza girmeden önce duş alanında oturarak iyice yıkanılır. Havuza mayoyla girilmez; kadın ve erkek bölümleri ayrıdır. Küçük havlu suya sokulmaz, genellikle başın üstüne konur. Dövmesi olanların girişi birçok yerde yasaktır ya da dövmenin bantla kapatılması istenir. Göl kıyısı açık havada bile serindir; kışın bere ve eldiven önerilir.
@@ -38,3 +48,6 @@ Kaplıca, yani "onsen" kurallarını bilmek önemlidir. Havuza girmeden önce du
 - [Tokyo Metropolitan Government, Edo Legacy Travel: Hakone Sekisho](https://edolegacytravel.metro.tokyo.lg.jp/?p=675)
 - [Japonya Turizm Ajansı (MLIT): Hakone and Old Tokaido Highway Travel](https://www.mlit.go.jp/tagengo-db/en/R1-01105.html)
 - [japan-guide.com: Old Tokaido ve Hakone Checkpoint](https://japan-guide.com/e/e5205.html)
+- [Nippon.com: Hakone Ekiden, bir yılbaşı geleneği](https://nippon.com/en/japan-topics/g02020)
+- [Japonya Hükümeti, Highlighting Japan: Ekiden](https://gov-online.go.jp/eng/publicity/book/hlj/html/201910/201910_04_en.html)
+- [Keio Üniversitesi: Hakone Ekiden'in yüz yıllık tarihi](https://www.keio.ac.jp/en/about/public-relations/mita-hyoron/literary-review/202401-100/)

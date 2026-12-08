@@ -26,6 +26,16 @@ Kulenin beşinci katındaki seyir terasında, ayaklarını uzatıp oturan ve gü
 
 Kuromon yaklaşık 580 metre uzunluğunda kapalı bir çarşıdır ve "Osaka'nın mutfağı" diye anılır. Yüz elliyi aşkın dükkânında taze balık, deniz ürünleri, meyve ve wagyu satılır. Bir zamanlar Osaka'nın restoranlarına ve aşçılarına mal satan bir yerdi; bugün birçok tezgâh ürünleri yerinde pişirip turistlere sunar.
 
+## Yakından bakış
+
+Tsutenkaku'nun dört yüzünde, gece gündüz parlayan "HITACHI" yazısı, kulenin ayrılmaz bir parçasıdır. Elektronik şirketi Hitachi, ikinci Tsutenkaku'nun açılışından bir yıl sonra, 1957'den beri kulenin reklam sponsorudur. Neon ışıklar 2011'de LED'e dönüştü. 2023'teki yenilemede kulenin güney yüzüne büyük bir LED ekran yerleştirildi; böylece kule yetmiş yıla yakın tarihinde ilk kez hareketli ve çok dilli mesajlar gösterebilir hâle geldi. Kulenin bir yüzünde ise genellikle bir kamu hizmeti duyurusu yer alır.
+
+Kulenin tepesindeki yuvarlak ışık ise sıradan bir süs değildir: Bu ışık, ertesi günün hava tahminini gösterir. Beyaz açık havayı, turuncu bulutlu havayı, mavi ise yağmuru anlatır. Renklerin birleşimi de anlam taşır; örneğin üst kısım beyaz, alt kısım maviyse ertesi gün güneşli başlayıp yağmurlu bitecek demektir. Akşam kuleye bakıp ertesi günün havasını tahmin etmek gruba eğlenceli bir oyun olur.
+
+Kulenin en yüksek noktası, 94,5 metredeki açık hava seyir platformudur. Asansörden inerken kulenin ve Shinsekai'nin tarihini anlatan bir sergi katında durulur.
+
+Kulenin güneyindeki dar, üstü kapalı Janjan Yokocho sokağı Shinsekai'nin en eski köşelerinden biridir. Burada kushikatsu lokantaları, eski oyun salonları ve yaşlı Osakalıların Japon satrancı oynadığı küçük kulüpler yan yana sıralanır.
+
 ## Pratik
 
 Kuromon'da ızgara deniz tarağı, taze istiridye, suşi ve şişte wagyu tadabilirsiniz. Fiyatlar turistlere göre yükselmiştir; birkaç tezgâha bakmadan almayın. Dükkânların çoğu sabah onda açılır ve akşam erken kapanır, en iyi zaman öğlen saatleridir.
@@ -38,3 +48,6 @@ Shinsekai akşam daha canlıdır. Kushikatsu yerken ortak sos kabına ısırılm
 - [Osaka Turizm Bürosu: Tsutenkaku ve Billiken](https://osaka-info.jp/experience/en/osaka/spot/332)
 - [JNTO, Japan Travel: Tsutenkaku](https://www.japan.travel/spot/36/)
 - [Wikipedia: Shinsekai](https://en.wikipedia.org/wiki/Shinsekai)
+- [Hitachi: Tsutenkaku reklam panosu (Japonca)](https://www.hitachi.com/ja-jp/about/publicity/ad-outdoor/signboard/osaka/)
+- [Japan Travel: Tsutenkaku Kulesi ve hava durumu ışığı](https://en.japantravel.com/places/osaka/tsutenkaku/704)
+- [Japonya Ulaştırma Bakanlığı, çok dilli açıklama veritabanı: Tsutenkaku (DOCX)](https://www.mlit.go.jp/tagengo-db/common/001653166.docx)
