@@ -28,3 +28,7 @@ Anahtarı eklemek için: **Settings → Secrets and variables → Actions → Ne
 ## Metni düzeltmek
 
 `content/stops/` içindeki dosyayı GitHub'da düzenleyip kaydetmeniz yeterli. Yalnızca o durağın sesi yeniden üretilir.
+
+## Kitap (EPUB)
+
+`python scripts/epub.py` bütün durakları günlere bölünmüş bir EPUB kitabına çevirir (`site/japonya-rehberi.epub`). Yayın iş akışı kitabı her güncellemede yeniden üretir; sitedeki "Kitap olarak indir" bağlantısı bu dosyayı indirir. Kapak `scripts/kapak.py` ile bir kez üretilmiştir (Pillow gerekir).

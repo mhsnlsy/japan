@@ -46,6 +46,7 @@
       <section class="intro">
         <h1>Yedi günde Japonya</h1>
         <p>${stops.length} durak, her biri tarih, bugünkü hayat ve pratik bilgilerle. Bir durağa dokunun ve okuyun${ready ? " ya da dinleyin" : ""}.</p>
+        <p><a class="ebook" href="japonya-rehberi.epub" download>Kitap olarak indir (EPUB)</a></p>
         ${ready > 0 && ready < stops.length ? `<p class="notice">${ready} / ${stops.length} durağın sesi hazır. Diğerleri hazırlanıyor.</p>` : ""}
       </section>
       <nav class="days" aria-label="Günler">

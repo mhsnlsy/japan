@@ -39,6 +39,9 @@ jobs:
       - name: Site verisini üret
         run: python scripts/build.py
 
+      - name: EPUB kitabını üret
+        run: python scripts/epub.py
+
       # Seslendirme şimdilik kapalı. Açmak için repo Variables altına SESLENDIRME = acik ekleyin.
       - name: Seslendir
         if: vars.SESLENDIRME == 'acik'

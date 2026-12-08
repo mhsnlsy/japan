@@ -41,6 +41,7 @@ main { max-width: 760px; margin: 0 auto; padding: 18px 18px 8px; outline: none; 
 /* Ana sayfa */
 .intro h1 { font: 650 30px/1.15 var(--serif); margin: 10px 0 8px; }
 .intro p { color: var(--ink-2); margin: 0 0 18px; }
+.intro a.ebook { display: inline-block; padding: 8px 14px; border: 1px solid currentColor; border-radius: 999px; color: var(--vermilion); text-decoration: none; font-weight: 600; }
 
 .days {
   display: flex; gap: 8px; overflow-x: auto; padding: 4px 0 14px;
