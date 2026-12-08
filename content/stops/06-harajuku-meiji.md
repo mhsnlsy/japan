@@ -26,13 +26,13 @@ Mabedin hemen yanındaki Harajuku, Tokyo gençlik kültürünün ve sokak modas�
 
 ## Yakından bakış
 
-Mabedi tasarlayan orman bilimciler ormanın gelişimini elli yıllık dört aşamaya bölmüştü; yani planları iki yüz yıllıktı. Ormanın kendi kendini yenilemesi için düşen yaprakların ve dalların toplanmaması, ormana dışarıdan müdahale edilmemesi istendi. Bu kural bugün de geçerlidir; yollarda süpürülen yapraklar bile ağaçların dibine geri bırakılır.
+Mabedi tasarlayan orman bilimciler ormanın gelişimini elli yıllık dört aşamaya bölmüştü; yani planları iki yüz yıllıktı. Planın ne kadar başarılı olduğunu bilimsel araştırmalar gösteriyor. 2011-2012'de yapılan bir sayımda ormanda 234 türden yaklaşık 36 bin ağaç bulundu. Başlangıçta dikilen 365 türün bir kısmı Tokyo'nun iklimine ve toprağına uyum sağlayamadı ve elendi; kalanlar ise doğal bir orman gibi gelişti. Ormanda yeni türler ve Tokyo'da nadir görülen bitki ve hayvanlar dahil yaklaşık üç bin canlı türü kaydedildi. Hatta orman, öngörülenden daha hızlı olgunlaştı.
 
-Planın ne kadar başarılı olduğunu bilimsel araştırmalar gösteriyor. 2011-2012'de yapılan bir sayımda ormanda 234 türden yaklaşık 36 bin ağaç bulundu. Başlangıçta dikilen 365 türün bir kısmı Tokyo'nun iklimine ve toprağına uyum sağlayamadı ve elendi; kalanlar ise doğal bir orman gibi gelişti. Ormanda yeni türler ve Tokyo'da nadir görülen bitki ve hayvanlar dahil yaklaşık üç bin canlı türü kaydedildi. Yani şehrin göbeğinde, yüz yıl önce elle dikilmiş bir orman artık kendi kendine yaşayan bir ekosisteme dönüştü.
+Mabedin yapımı da baştan sona bir halk projesiydi. Malzemelerin ve emeğin büyük kısmı bağışla karşılandığı için mabedin maliyeti, gerçek değerinin yaklaşık dörtte birine mal oldu. Ağaçları dikenler, Japonya'nın dört bir yanından gelen yüz on bin gönüllü gençti; okullar ve yerel yönetimler ağaç toplama kampanyaları düzenledi.
 
-Giriş yolunda iki duvar gibi dizilmiş fıçıları göreceksiniz. Bir yanda Japonya'nın dört bir yanından sake üreticilerinin mabede adadığı sake fıçıları, karşısında ise Fransa'nın Burgonya bölgesinden gönderilmiş şarap fıçıları durur. Şarap fıçıları, Batı kültürünü Japonya'ya açan İmparator Meiji'nin anısına bağışlandı ve iki kültürün buluşmasını simgeler.
+Mabet bugün de şehrin ritmine eşlik eder. Yeni yılın ilk günlerinde yaklaşık üç milyon kişi buraya gelir; yılın son gecesi de büyük bir arınma töreniyle kapanır. Mabedin hemen yanındaki Yoyogi Parkı ise yıl boyunca festivallere, yemek fuarlarına ve konserlere ev sahipliği yapar.
 
-Mabet, yeni yılın ilk günlerinde yaklaşık üç milyon ziyaretçiyle Japonya'nın en kalabalık mabedi olur.
+Ormanın içinde yürürken sesin nasıl değiştiğine dikkat edin. Birkaç yüz metre ötede dünyanın en kalabalık şehirlerinden biri yaşıyor, ama burada yalnızca kuş sesleri ve çakıl taşlarının hışırtısı duyulur.
 
 ## Pratik
 
@@ -47,6 +47,6 @@ Harajuku'da ünlü kot markası, karakter oyuncakları için Kiddy Land, popüle
 - [Japonya Hükümeti, Highlighting Japan: Meiji Jingu ormanı](https://gov-online.go.jp/eng/publicity/book/hlj/html/201811/201811_02_en.html)
 - [nippon.com: Creating Serenity, Meiji Mabedi ormanının yapımı](https://www.nippon.com/en/japan-topics/g00866/)
 - [Meiji Jingu resmî sitesi: Orman](https://www.meijijingu.or.jp/en/whattosee/forest)
-- [Nippon.com: Meiji Mabedi ormanının yapımı](https://www.nippon.com/en/japan-topics/g00866/)
-- [Japonya Hükümeti, Highlighting Japan: Meiji Jingu'nun yüz yıllık ormanı](https://gov-online.go.jp/eng/publicity/book/hlj/html/201811/201811_02_en.html)
 - [JNTO, Japan Travel: Meiji Jingu](https://www.japan.travel/spot/1666/)
+- [Wikipedia: Meiji Mabedi](https://en.wikipedia.org/wiki/Meiji_Shrine)
+- [inkl (Yomiuri): Meiji Jingu'nun yapay ormanı gerçek bir orman oldu](https://www.inkl.com/news/manmade-forest-around-tokyo-s-meiji-jingu-shrine-has-become-real)

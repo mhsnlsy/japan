@@ -34,7 +34,7 @@ Kalenin ana kulesi, Japonya'da yapılmış en yüksek kale kulesiydi. Ama 1657'd
 
 Bu boş taş temel, sarayın halka açık Doğu Bahçeleri'nde bugün de görülebilir. Üzerine çıkıp yüz yıllardır kulesiz kalan bu temelden çevreye bakmak ilginç bir deneyimdir.
 
-1868'de Meiji Restorasyonu'yla imparator Kyoto'dan buraya taşındı ve kale sarayına dönüştü. Eski kale binalarının çoğu 1873'teki bir başka yangında yok oldu. Bugünkü saray binaları 1968'de, şogunluk döneminde emekli şogunların yaşadığı batı bölümünde tamamlandı. Halkın bildiği iki katlı köprü görüntüsü, Nijubashi, sarayın ana kapısına giden yoldadır.
+Kale sarayına dönüştükten kısa süre sonra, eski kale binalarının çoğu 1873'teki bir başka yangında yok oldu. Bugünkü saray binaları 1968'de, şogunluk döneminde emekli şogunların yaşadığı batı bölümünde tamamlandı. Halkın bildiği iki katlı köprü görüntüsü, Nijubashi, sarayın ana kapısına giden yoldadır.
 
 ## Pratik
 

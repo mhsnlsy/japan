@@ -2,7 +2,7 @@
 id: 11-hakone-ashi
 day: 3
 city: Fuji çevresi
-title: Hakone ve Aşi Gölü
+title: Hakone ve Ashi Gölü
 subtitle: Kaldera gölü ve şogunun kontrol noktası
 lat: 35.2049
 lng: 139.0250
@@ -12,7 +12,7 @@ lng: 139.0250
 
 Hakone bir yanardağın içinde kurulmuş bir bölgedir. Hakone yanardağı yaklaşık beş yüz bin yıl önce faaliyete başladı. Yaklaşık yüz seksen bin ve elli altmış bin yıl önceki iki büyük patlama, yanardağın merkezinin çökmesine ve dev bir çanak, yani bir kaldera oluşmasına yol açtı. Bugün Hakone'nin kasabaları, kaplıcaları ve gölü bu kalderanın içindedir.
 
-Aşi Gölü'nün, Japonca adıyla Ashinoko'nun oluşumu ise daha yenidir. Yaklaşık üç bin yıl önce kalderanın ortasındaki Kami Dağı'nın kuzey yamacı çöktü. Çöken kaya ve topraklar Haya Nehri'nin yolunu kapattı ve arkada biriken sular bugünkü gölü oluşturdu. Aynı çöküş, bugün kükürt buharlarının yükseldiği Owakudani vadisini de yarattı. Bu vadinin eski adı "Cehennem Vadisi"ydi; 1873'te imparatorun ziyareti sırasında daha uygun bir ad olan "Büyük Kaynayan Vadi", yani Owakudani adı verildi.
+Ashi Gölü'nün, Japonca adıyla Ashinoko'nun oluşumu ise daha yenidir. Yaklaşık üç bin yıl önce kalderanın ortasındaki Kami Dağı'nın kuzey yamacı çöktü. Çöken kaya ve topraklar Haya Nehri'nin yolunu kapattı ve arkada biriken sular bugünkü gölü oluşturdu. Aynı çöküş, bugün kükürt buharlarının yükseldiği Owakudani vadisini de yarattı. Bu vadinin eski adı "Cehennem Vadisi"ydi; 1873'te imparatorun ziyareti sırasında daha uygun bir ad olan "Büyük Kaynayan Vadi", yani Owakudani adı verildi.
 
 Edo döneminde Japonya'nın en önemli yolu Tokaido buradan geçerdi. Bu yol, şogunun şehri Edo ile imparatorun şehri Kyoto'yu bağlıyordu. Yolcular dik Hakone dağlarını yürüyerek aşmak zorundaydı ve bu, yolun en zorlu bölümüydü. Şogunluk 1619'da gölün kıyısına Hakone Kontrol Noktası'nı, Japonca adıyla "Sekisho"yu kurdu. Burası iki yüz elli yılı aşkın süre boyunca ülkenin en önemli kontrol noktalarından biri oldu.
 

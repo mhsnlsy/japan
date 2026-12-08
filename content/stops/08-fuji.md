@@ -28,11 +28,11 @@ Tırmanma sezonu temmuzdan eylül başına kadar sürer. Kalabalık ve güvenlik
 
 ## Yakından bakış
 
-Fuji'nin son büyük patlaması 16 Aralık 1707'de başladı. Buna, dönemin adına göre Hoei patlaması denir. Patlamadan kırk dokuz gün önce Japonya'nın güney kıyılarını büyük Hoei depremi sarsmıştı ve birçok araştırmacı iki olay arasında bir bağlantı olduğunu düşünüyor. Patlamada lav akmadı ama yaklaşık 800 milyon metreküp volkanik kül gökyüzüne savruldu. Kül yaklaşık yüz kilometre uzaktaki Edo'ya kadar ulaştı ve şehri birkaç santimetre kalınlığında bir tabakayla kapladı. Tarlalar küllerle örtüldü, ekinler yok oldu ve çevrede uzun yıllar süren bir kıtlık yaşandı.
+Fuji'nin son büyük püskürmesine biraz daha yakından bakalım. Hoei püskürmesi 16 Aralık 1707'de başladı. Püskürmeden kırk dokuz gün önce Japonya'nın güney kıyılarını büyük Hoei depremi sarsmıştı ve birçok araştırmacı iki olay arasında bir bağlantı olduğunu düşünüyor. Püskürmede lav akmadı ama yaklaşık 800 milyon metreküp volkanik kül gökyüzüne savruldu. Edo'da kül tabakası birkaç santimetreyi buldu. Tarlalar küllerle örtüldü, ekinler yok oldu ve çevrede on yıl süren bir kıtlık yaşandı. Hacıların ve yolcuların kullandığı Tokaido yolu da yarıklar, çöküntüler ve heyelanlar yüzünden uzun süre kullanılamaz hâle geldi.
 
-Patlama, dağın güneydoğu yamacında bugün de görülen yeni bir krater açtı: Hoeizan, yani "Hoei Dağı". Fuji'ye Shizuoka tarafından baktığınızda dağın simetrik silüetini bozan o çıkıntı, bu kraterdir.
+Püskürme, dağın güneydoğu yamacında bugün de görülen yeni bir krater açtı: Hoeizan, yani "Hoei Dağı". Fuji'ye Shizuoka tarafından baktığınızda dağın simetrik silüetini bozan o çıkıntı, bu kraterdir. Hokusai, "Fuji'nin Yüz Görünümü" adlı kitabında bu kraterin bir resmini de çizmiştir.
 
-Bu felaket, Fuji'ye duyulan dini saygıyı da güçlendirdi. Edo'da "Fuji-ko" denen inanç cemaatleri yaygınlaştı. Bu cemaatlerin üyeleri beyaz giysilerle dağa tırmanır, zirvede güneşin doğuşunu beklerdi. Hokusai'nin Fuji resimlerinde bu beyaz giysili tırmanışçıları görebilirsiniz. Dağa gidemeyenler için ise Edo'nun içinde, tepesine Fuji'den getirilmiş lav taşları konan küçük yapay tepeler, "Fujizuka"lar yapıldı. Bunlardan bazıları bugün Tokyo'da hâlâ ayaktadır.
+Felaketin bir sonucu da Fuji inancının güçlenmesi oldu. Dağı yatıştırmak ve ona saygı göstermek isteyen Fuji-ko dernekleri hızla çoğaldı. Dağa gidemeyenler için Edo'nun içinde, tepesine Fuji'den getirilmiş lav taşları konan küçük yapay tepeler, "Fujizuka"lar yapıldı. Bu minyatür Fuji'ye tırmanmanın asıl dağa tırmanmakla aynı sevabı getirdiğine inanılırdı. Bunlardan bazıları bugün Tokyo'da hâlâ ayaktadır.
 
 Şinto inancında dağın tanrıçası Konohanasakuya-hime, yani "Çiçek Açan Ağaçların Prensesi"dir. Dağın eteğindeki ve zirvesindeki Sengen mabetleri ona adanmıştır.
 

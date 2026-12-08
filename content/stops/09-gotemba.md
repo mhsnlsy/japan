@@ -26,7 +26,7 @@ Japon ve uluslararası markaların yanında spor giyim, outdoor ekipmanı ve Jap
 
 Gotemba, Fuji'ye tırmanmanın en zorlu yolunun başlangıç noktasıdır. Fuji'nin dört ana patikası arasında en uzunu Gotemba patikasıdır. Bunun sebebi, patikanın beşinci istasyonunun deniz seviyesinden sadece 1.400 metre yükseklikte olmasıdır; diğer patikaların başlangıç noktaları çok daha yüksektedir. Gotemba'dan zirveye çıkan bir dağcı yaklaşık 2.300 metre tırmanmak zorundadır.
 
-Bu patika aynı zamanda çok eskidir. Bugünkü Gotemba patikasının atası olan Suyama yolunun 1486'da kullanıldığı eski belgelerden bilinir. 1707'deki Hoei patlaması bu yolu kül ve taşlarla tamamen kapladı; yol ancak 1780'de yeniden açılabildi. Patika, bugün de Hoei patlamasının açtığı kraterin yanından geçer.
+Bu patika aynı zamanda çok eskidir. Bugünkü Gotemba patikasının atası olan Suyama yolunun 1486'da kullanıldığı eski belgelerden bilinir. 1707'deki Hoei püskürmesi bu yolu kül ve taşlarla tamamen kapladı; yol ancak 1780'de yeniden açılabildi. Patika, bugün de Hoei püskürmesinin açtığı kraterin yanından geçer.
 
 Gotemba patikasının en ünlü bölümü inişteki "Osunabashiri", yani "büyük kum koşusu"dur. Yaklaşık beş kilometre uzunluğundaki bu geniş yamaç, gevşek volkanik kum ve çakılla kaplıdır. Dağcılar burada adeta koşarak, kumun üzerinde kayarak dağın üçte birini çok kısa sürede iner. Tozdan korunmak için gözlük, maske ve tozluk önerilir.
 

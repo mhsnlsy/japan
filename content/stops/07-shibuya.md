@@ -47,6 +47,5 @@ Shibuya istasyonu Tokyo'nun en karmaşık istasyonlarından biridir, çok sayıd
 - [nippon.com: Hachikō, the Faithful Dog](https://www.nippon.com/en/japan-glances/jg00137/hachiko-the-faithful-dog.html)
 - [Wikipedia: Hachikō](https://en.wikipedia.org/wiki/Hachik%C5%8D)
 - [Tokyo Weekender: Hachiko'nun sahibi Hidesaburo Ueno](https://www.tokyoweekender.com/2022/05/spotlight-hidesaburo-ueno-hachikos-master/)
-- [Tokyo Weekender: Hachiko'nun sahibi Hidesaburo Ueno](https://www.tokyoweekender.com/2022/05/spotlight-hidesaburo-ueno-hachikos-master/)
 - [Nippon.com: Sadık köpek Hachiko](https://www.nippon.com/en/japan-glances/jg00137/)
 - [Gulf News (AFP): Hachiko yüz yaşında](https://gulfnews.com/world/asia/japans-ever-faithful-dog-hachiko-turns-100-1.1699500387198)

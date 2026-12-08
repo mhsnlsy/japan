@@ -30,13 +30,13 @@ Kulenin 350 ve 450 metredeki iki seyir terasından bütün Tokyo görünür; hav
 
 ## Yakından bakış
 
-Skytree'nin neden bu kadar ince olduğunu hiç düşündünüz mü? Cevap arsanın şeklindedir. Kulenin yapıldığı arsa doğudan batıya yaklaşık 400 metre, kuzeyden güneye ise en geniş yerinde sadece 100 metredir. Bir kule ne kadar geniş tabanlıysa o kadar kolay yükselir. 333 metrelik Tokyo Kulesi'nin taban genişliği 95 metredir. Skytree aynı oranı tutturmak isteseydi 181 metre genişliğinde bir tabana ihtiyaç duyacaktı; bu arsaya sığmazdı.
+Skytree'nin neden bu kadar ince olduğunu hiç düşündünüz mü? Cevap arsanın şeklindedir. Kulenin yapıldığı arsa doğudan batıya yaklaşık 400 metre, kuzeyden güneye ise en geniş yerinde sadece 100 metredir. Bir kule ne kadar geniş tabanlıysa o kadar kolay yükselir. 333 metrelik Tokyo Kulesi'nin taban genişliği 95 metredir. Skytree aynı oranı tutturmak isteseydi 181 metre genişliğinde bir tabana ihtiyaç duyacaktı; bu arsaya sığmazdı. Çözüm üç ayaklı tabandı: Üç ayak, dar bir alanda bile kendiliğinden dengeli durur.
 
-Mühendisler çözümü üçgen bir tabanda buldu. Kule yerde üç ayaklı bir sehpa gibi başlar ve yükseldikçe yuvarlak bir silindire dönüşür. Üç ayak, dar bir alanda bile doğal bir denge sağlar. Bu yüzden Skytree'ye farklı yönlerden baktığınızda biçimi değişiyor gibi görünür: Bir açıdan hafif bombeli, bir açıdan içe kavisli.
+Merkez direğin nasıl çalıştığına biraz daha yakından bakalım. Direk, yerden 125 metreye kadar kuleye sabitlenmiştir. Üst bölümü ise kuleye kaynaklı değildir; serbestçe sallanabilir. Direk ile çevresindeki kirişler arasında yağlı amortisörler vardır. Deprem sırasında direğin üst bölümü bir denge ağırlığı gibi çalışır ve kulenin gövdesiyle farklı zamanlamada sallanarak titreşimi söndürür.
 
-Kulenin ortasındaki merkez direk, sekiz metre çapında ve 375 metre yüksekliğinde betonarme bir silindirdir. Alt bölümü, yerden 125 metreye kadar kuleye sabitlenmiştir; üst bölümü ise serbesttir ve aradaki yağlı amortisörler sayesinde depremde kuleyle zıt yönde sallanarak titreşimi azaltır.
+2011 depremi geldiğinde kule henüz inşaat hâlindeydi. Sistem beklendiği gibi çalıştı ve kule zarar görmedi. Depremden sadece bir hafta sonra işçiler paratoneri kulenin tepesine yerleştirdi ve Skytree 634 metrelik son yüksekliğine ulaştı.
 
-Skytree'nin tasarımı yaklaşık dört yıl, inşaatı ise üç yıl sekiz ay sürdü ve projede toplam 585 bin kişi çalıştı. Kule bugün dünyanın en yüksek kulesi olarak Guinness Rekorlar Kitabı'nda kayıtlıdır. Seyir katları 350 ve 450 metrededir.
+Skytree'nin tasarımı yaklaşık dört yıl, inşaatı ise üç yıl sekiz ay sürdü ve projede toplam 585 bin kişi çalıştı. Kule bugün dünyanın en yüksek kulesi olarak Guinness Rekorlar Kitabı'nda kayıtlıdır.
 
 ## Pratik
 
@@ -49,5 +49,5 @@ Asakusa tarafında, Azuma Köprüsü yakınından eski tapınak çatılarıyla y
 - [nippon.com: A Tokyo Skytree Tour](https://nippon.com/en/views/b01101)
 - [Wikipedia: Tokyo Skytree](https://en.wikipedia.org/wiki/Tokyo_Skytree)
 - [Nippon.com: Tokyo Skytree turu](https://www.nippon.com/en/articles/-/12382)
-- [Tokyo Büyükşehir Belediyesi: Skytree'yi taşıyan depreme dayanıklılık teknolojileri](https://www.tokyoupdates.metro.tokyo.lg.jp/en/post-1153)
 - [Guinness World Records: En yüksek kule](https://www.guinnessworldrecords.com/world-records/68955-tallest-tower)
+- [Nippon.com: Skytree ve merkez direk teknolojisi](https://www.nippon.com/en/articles/-/17014)
