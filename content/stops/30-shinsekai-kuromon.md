@@ -10,20 +10,31 @@ lng: 135.5063
 
 ## Tarih
 
-Shinsekai, "Yeni Dünya" demektir. Bu mahalle 1903'te burada düzenlenen ulusal sanayi fuarından sonra kuruldu. 1912'de mahallenin ortasına, üstü Paris'teki Eyfel Kulesi'ne, altı Zafer Takı'na benzetilmiş bir kule dikildi. Kuleye "göğe ulaşan yapı" anlamında Tsutenkaku adı verildi. Mahallenin güney yarısı New York'u, kuzey yarısı Paris'i taklit edecek şekilde planlanmıştı. Yani Shinsekai, Japonya'nın Batı'ya duyduğu hayranlığın bir vitriniydi.
+Shinsekai, "Yeni Dünya" demektir. Hikâyesi 1903'te burada düzenlenen Beşinci Ulusal Sanayi Fuarı ile başlar. Fuar alanının doğu yarısı Tennoji Parkı oldu, batı yarısına ise bir şirket yepyeni bir eğlence semti kurdu. Semt 1912'de açıldı. Kuzey yarısı Paris'i, güney yarısı New York'taki Coney Island eğlence parkını örnek alacak şekilde planlanmıştı. Güneyde Luna Park adlı bir lunapark vardı. Yani Shinsekai, Japonya'nın Batı'ya duyduğu hayranlığın bir vitriniydi.
 
-İlk kule 1943'te bir yangında hasar gördü ve savaş sırasında metali için söküldü. Halk kuleyi geri istedi ve bugünkü ikinci Tsutenkaku 1956'da yeniden yapıldı. Yüksekliği yüz metreyi aşar.
+Semtin ortasına, üstü Eyfel Kulesi'ne, altı Paris'teki Zafer Takı'na benzetilmiş 64 metrelik bir kule dikildi. Kuleye "göğe ulaşan yapı" anlamında Tsutenkaku adı verildi. Kule, havadan bir teleferikle Luna Park'a bağlanıyordu ve geceleri o dönemin en yeni elektrik ışıklarıyla parlıyordu. Şehrin refahının ve modernliğinin simgesiydi.
 
-Kuromon Çarşısı'nın kökeni 1822'ye kadar gider. Bölgedeki Enmyoji Tapınağı'nın kapısının yakınında balık tüccarları ticaret yapmaya başladı. Tapınağın kapısı siyah olduğu için çarşıya "Kuromon", yani "siyah kapı" dendi. Tapınak 1912'deki büyük Namba yangınında yandı ve bir daha yapılmadı, ama isim kaldı. Çarşı savaşta da yandı ve yeniden kuruldu.
+Luna Park 1923'te kapandı. 1943'te kule bir yangında hasar gördü; savaş yıllarında onarılmak yerine sökülüp çeliği askeri amaçlarla kullanıldı. Osaka on yılı aşkın süre kulesiz kaldı. Savaştan sonra mahalle halkı, umudun ve yeniden doğuşun simgesi olarak kulenin yeniden yapılması için kampanya başlattı. Bugünkü ikinci Tsutenkaku 1956'da tamamlandı. Tasarımcısı, iki yıl sonra Tokyo Kulesi'ni yapacak olan mühendis Tachu Naito'ydu. Yeni kule 103 metre yüksekliğindedir ve ana seyir terası 91 metrededir. Kule 2007'de Japonya'nın kayıtlı kültür varlıkları arasına alındı.
+
+Kuromon Çarşısı'nın kökeni 1820'lere gider. Bölgedeki Enmyoji Tapınağı'nın kapısının yakınında balık tüccarları ticaret yapmaya başladı. Tapınağın kapısı siyah olduğu için çarşıya "Kuromon", yani "siyah kapı" dendi. Tapınak 1912'deki büyük Minami yangınında yandı ve bir daha yapılmadı, ama isim kaldı. Çarşı savaşta da yandı ve yeniden kuruldu.
 
 ## Bugün
 
-Shinsekai bugün Osaka'nın en nostaljik mahallesidir. Renkli dev tabelalar, ucuz kushikatsu lokantaları ve eski oyun salonları 1950'lerin havasını yaşatır. Kulenin içinde, ayaklarını uzatıp oturan ve ayak tabanını ovanın şans getirdiğine inanılan Billiken adlı küçük bir şans tanrısı heykeli vardır.
+Shinsekai bugün Osaka'nın en nostaljik mahallesidir. Renkli dev tabelalar, ucuz kushikatsu lokantaları, eski oyun salonları ve Japon satrancı oynanan küçük kulüpler 1950'lerin ve 1960'ların havasını yaşatır. Semt bir dönem Osaka'nın en yoksul ve en tehlikeli bölgesi olarak anıldı; güneyindeki Nishinari, hâlâ Japonya'nın en yoksul mahallelerinden biridir. Son yıllarda turizm mahalleyi yeniden canlandırdı.
 
-Kuromon yaklaşık 580 metre uzunluğunda kapalı bir çarşıdır ve "Osaka'nın mutfağı" diye anılır. Yüz elliyi aşkın dükkânında taze balık, deniz ürünleri, meyve ve wagyu satılır; birçok tezgâh ürünleri yerinde pişirip sunar.
+Kulenin beşinci katındaki seyir terasında, ayaklarını uzatıp oturan ve gülümseyen Billiken adlı küçük bir şans tanrısı heykeli vardır. Billiken aslında 1908'de bir Amerikalı kadın sanatçının rüyasında görüp çizdiği bir figürdür; 1910'larda Japonya'ya geldi ve Luna Park'ta bir tapınağa yerleştirildi. Park kapanınca heykel kayboldu. 1979'da eski bir fotoğraftan yeni bir kopyası yapıldı. Ayak tabanlarını ovanın şans getirdiğine inanıldığı için o heykel aşındı; bugünkü üçüncü Billiken 2012'de, Shinsekai'nin yüzüncü yılında yapıldı.
+
+Kuromon yaklaşık 580 metre uzunluğunda kapalı bir çarşıdır ve "Osaka'nın mutfağı" diye anılır. Yüz elliyi aşkın dükkânında taze balık, deniz ürünleri, meyve ve wagyu satılır. Bir zamanlar Osaka'nın restoranlarına ve aşçılarına mal satan bir yerdi; bugün birçok tezgâh ürünleri yerinde pişirip turistlere sunar.
 
 ## Pratik
 
 Kuromon'da ızgara deniz tarağı, taze istiridye, suşi ve şişte wagyu tadabilirsiniz. Fiyatlar turistlere göre yükselmiştir; birkaç tezgâha bakmadan almayın. Dükkânların çoğu sabah onda açılır ve akşam erken kapanır, en iyi zaman öğlen saatleridir.
 
-Shinsekai akşam daha canlıdır. Kushikatsu yerken ortak sos kabına ısırılmış parçayı ikinci kez batırmayın.
+Shinsekai akşam daha canlıdır. Kushikatsu yerken ortak sos kabına ısırılmış parçayı ikinci kez batırmayın. Kuleye çıkmak isteyenler için Tsutenkaku'da açık havada yürünen bir platform ve kule gövdesinden aşağı inen bir kaydırak da vardır.
+
+## Kaynaklar
+
+- [Japonya Ulaştırma Bakanlığı, çok dilli açıklama veritabanı: Tsutenkaku](https://www.mlit.go.jp/tagengo-db/en/R4-00629.html)
+- [Osaka Turizm Bürosu: Tsutenkaku ve Billiken](https://osaka-info.jp/experience/en/osaka/spot/332)
+- [JNTO, Japan Travel: Tsutenkaku](https://www.japan.travel/spot/36/)
+- [Wikipedia: Shinsekai](https://en.wikipedia.org/wiki/Shinsekai)

@@ -10,22 +10,30 @@ lng: 135.4906
 
 ## Tarih
 
-Umeda Sky Building 1993'te tamamlandı. Kyoto İstasyonu'nu da tasarlayan mimar Hiroshi Hara'nın eseridir. Bina, kırk katlı iki kulenin tepede bir platformla birleşmesinden oluşur ve yaklaşık 173 metre yüksekliğindedir.
+Umeda Sky Building Mart 1993'te tamamlandı ve aynı yılın temmuzunda açıldı. Kyoto İstasyonu'nu da tasarlayan mimar Hiroshi Hara'nın eseridir. Bina, kırk katlı iki kulenin tepede bir platformla birleşmesinden oluşur ve yaklaşık 173 metre yüksekliğindedir.
 
-Binanın asıl ilginç hikâyesi yapım tekniğidir. Tepedeki dev bağlantı platformu yerde, iki kulenin arasında monte edildi. Daha sonra kablolarla yavaşça yukarı çekildi ve iki kulenin tepesine yerleştirildi. Bu işlem, o dönemin mühendislik gösterilerinden biriydi.
+Mimar Hara, binayı "geleceğin şehri"ne dair bir fikir olarak tasarladı. Gökdelenlerin tepede birbirine bağlandığı, insanların havada yürüyerek bir binadan diğerine geçtiği bir şehir hayal ediyordu. Başlangıçta proje dört kulenin birbirine bağlanması olarak düşünülmüştü, ama ekonomik koşullar yüzünden iki kuleye indirildi. Umeda Sky bu hayalin bir örneği olarak kaldı.
 
-Mimar Hara, binayı "geleceğin şehri"ne dair bir fikir olarak tasarladı. Gökdelenlerin tepede birbirine bağlandığı, insanların havada yürüyerek bir binadan diğerine geçtiği bir şehir hayal ediyordu. Umeda Sky bu hayalin bir örneği olarak kaldı.
+Binanın asıl ilginç hikâyesi yapım tekniğidir. Önce iki kule yükseldi. Tepedeki dev bağlantı platformu ise yerde, iki kulenin arasında monte edildi. Daha sonra dört çelik halat ve hidrolik krikolarla, birkaç gün içinde yavaşça 173 metre yukarı çekildi ve iki kulenin tepesine sabitlendi. Daha önce hiç denenmemiş bu yöntem, o dönemin mühendislik gösterilerinden biriydi. Binayı yapanlar Japonya'nın en büyük inşaat şirketleriydi; bina konut şirketi Sekisui House'a aittir.
+
+Platformun adı "Kuchu Teien", yani "Gökteki Bahçe"dir. Mimar, adını eski çağların "asma bahçeleri" fikrinden aldı. Seyir terasına çıkış üçüncü kattaki bir "kalkış kapısı"ndan başlar; duvarlarda gökyüzü hakkında sözler ve antik zigguratlardan piramitlere, insanlığın göğe uzanma hayallerini anlatan panolar vardır.
 
 ## Bugün
 
-Umeda, Osaka'nın kuzey merkezidir. Osaka ve Umeda istasyonları, büyük mağazalar, ofis kuleleri ve kilometrelerce uzunluktaki yer altı alışveriş koridorları buradadır. Yer altı labirenti o kadar karmaşıktır ki Osakalılar bile zaman zaman kaybolur.
+Umeda, Osaka'nın kuzey merkezidir. Osaka ve Umeda istasyonları, büyük mağazalar, ofis kuleleri ve kilometrelerce uzunluktaki yer altı alışveriş koridorları buradadır. Yer altı labirenti o kadar karmaşıktır ki Osakalılar bile zaman zaman kaybolur. İstasyonun hemen kuzeyindeki eski yük garı alanında, Grand Green Osaka adlı büyük bir park ve yeni bir mahalle yükseliyor.
 
-Binanın en üstündeki "Floating Garden", yani Yüzen Bahçe adlı seyir terası açık havadır ve 360 derece Osaka manzarası sunar. Açık havada, rüzgârda, şehrin üstünde yürümek çok farklı bir deneyimdir. Gün batımında ve akşam şehir ışıkları yanınca manzara en güzel hâlini alır.
+Binanın en üstündeki "Floating Garden", yani Yüzen Bahçe adlı seyir terasının en üst katı açık havadır ve 360 derece Osaka manzarası sunar. Açık havada, rüzgârda, şehrin üstünde yürümek çok farklı bir deneyimdir. Batı tarafında yüksek bina olmadığı için gün batımı en iyi buradan izlenir. Akşam şehir ışıkları yanınca manzara en güzel hâlini alır. Terasta çiftlerin kilit astığı bir "yeminler çiti" vardır ve burası evlilik teklifleri için de popülerdir.
 
-Binanın bodrum katında Takimi Koji adlı, 1920'lerin Osaka sokaklarını canlandıran nostaljik bir yemek sokağı vardır.
+Binanın bodrum katında Takimi Koji adlı, yirminci yüzyılın başlarındaki Osaka sokaklarını canlandıran nostaljik bir yemek sokağı vardır. Yani bina, tepesinde geleceği, bodrumunda geçmişi anlatır.
 
 ## Pratik
 
-Kuleler arasındaki boşlukta havada asılı gibi duran, cam tüp içindeki yürüyen merdiven binanın en çok fotoğraflanan noktasıdır. Yükseklik korkusu olanlar bu merdiveni kullanmadan asansörle çıkabilir.
+Kuleler arasındaki boşlukta havada asılı gibi duran, cam tüp içindeki yürüyen merdiven binanın en çok fotoğraflanan noktasıdır. Bu merdiven son birkaç katı çıkar. Yükseklik korkusu olanlar bu merdiveni kullanmadan asansörle çıkabilir.
 
-Terasta rüzgâr sert olabilir; şapka ve şal gibi eşyalarınıza dikkat edin. Bodrum kattaki yemek sokağı öğle yemeği için uygundur. Bugün otelden bavullarımızla çıkıyoruz, bir daha otele dönmeyeceğiz; odada bir şey unutmadığınızdan emin olun.
+Terasa giriş ücretlidir; yetişkinler için yaklaşık iki bin yendir. Terasta rüzgâr sert olabilir; şapka ve şal gibi eşyalarınıza dikkat edin. Bodrum kattaki yemek sokağı öğle yemeği için uygundur. Binaya Osaka İstasyonu'ndan yürüyerek yaklaşık yedi dakikada, bir yer altı geçidinden ulaşılır. Bugün otelden bavullarımızla çıkıyoruz, bir daha otele dönmeyeceğiz; odada bir şey unutmadığınızdan emin olun.
+
+## Kaynaklar
+
+- [Nippon.com: Umeda Sky Building](https://www.nippon.com/en/articles/-/12649)
+- [Japonya Ulaştırma Bakanlığı, çok dilli açıklama veritabanı: Kuchu Teien Gözlem Terası (PDF)](https://www.mlit.go.jp/tagengo-db/common/001654500.pdf)
+- [Wikipedia: Umeda Sky Building](https://en.wikipedia.org/wiki/Umeda_Sky_Building)
