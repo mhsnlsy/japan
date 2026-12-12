@@ -33,6 +33,19 @@ class ScheduleTest {
         assertEquals((0 until 50).toList(), Schedule.order(50, false, 42L))
     }
 
+    @Test fun photosRotateWithinInterval() {
+        val five = 5 * 60_000L
+        assertEquals(0, Schedule.photoIndex(0L, 0L, five, 4))
+        assertEquals(0, Schedule.photoIndex(0L, 74_999L, five, 4))
+        assertEquals(1, Schedule.photoIndex(0L, 75_000L, five, 4))
+        assertEquals(3, Schedule.photoIndex(0L, five - 1, five, 4))
+        assertEquals(3, Schedule.photoIndex(0L, five + 10, five, 4)) // sınır aşıldıysa son fotoğrafta kalır
+        assertEquals(0, Schedule.photoIndex(0L, 100_000L, five, 1))
+        assertEquals(75_000L, Schedule.nextPhotoAt(0L, 10L, five, 4))
+        assertEquals(five, Schedule.nextPhotoAt(0L, 230_000L, five, 4))
+        assertEquals(five, Schedule.nextPhotoAt(0L, 10L, five, 1))
+    }
+
     @Test fun night() {
         assertTrue(Schedule.isNight(23)); assertTrue(Schedule.isNight(2)); assertTrue(Schedule.isNight(6))
         assertFalse(Schedule.isNight(7)); assertFalse(Schedule.isNight(15)); assertFalse(Schedule.isNight(22))
@@ -64,11 +77,12 @@ class ScheduleTest {
     @Test fun bundledListIsComplete() {
         val f = listOf(File("src/main/assets/yerler.json"), File("app/src/main/assets/yerler.json")).first { it.exists() }
         val places = Places.parse(f.readText())
-        assertEquals(50, places.size)
-        assertEquals(50, places.map { it.id }.toSet().size)
+        assertEquals(70, places.size)
+        assertEquals(70, places.map { it.id }.toSet().size)
         for (p in places) {
-            val photo = p.photo ?: error("fotoğrafsız yer: ${p.id}")
-            assertTrue("eksik dosya: ${photo.asset}", File(f.parentFile, photo.asset).exists())
+            assertTrue("${p.id}: en az 3 fotoğraf olmalı (${p.photos.size})", p.photos.size >= 3)
+            assertEquals("${p.id}: aynı fotoğraf iki kez", p.photos.size, p.photos.map { it.asset }.toSet().size)
+            for (photo in p.photos) assertTrue("eksik dosya: ${photo.asset}", File(f.parentFile, photo.asset).exists())
             assertTrue(p.text.length > 100)
         }
     }

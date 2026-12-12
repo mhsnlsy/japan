@@ -21,7 +21,7 @@ concurrency:
 jobs:
   foto:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -31,32 +31,42 @@ jobs:
         run: command -v convert || (sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick)
       - name: Fotoğrafları bul ve indir
         run: node ekran/scripts/fotograflari_bul.mjs
-      - name: Küçült (en fazla 1920 piksel) ve uygulamaya koy
+      - name: Aday tabloları (aday modu)
+        if: hashFiles('ekran/data/aday-modu') != ''
         run: |
           set -euo pipefail
-          out=ekran/app/src/main/assets/foto
-          mkdir -p "$out"
-          ids=$(python3 -c "import json;print(' '.join(p['id'] for p in json.load(open('ekran/app/src/main/assets/yerler.json')) if p.get('foto')))")
-          for f in "$out"/*.jpg; do
-            [ -e "$f" ] || continue
-            id=$(basename "$f" .jpg)
-            case " $ids " in *" $id "*) ;; *) git rm -q --cached "$f" 2>/dev/null || true; rm -f "$f";; esac
+          mkdir -p .github/tmp/aday
+          cp ekran/build-foto/aday/adaylar.json .github/tmp/aday/
+          for d in ekran/build-foto/aday/*/; do
+            id=$(basename "$d")
+            montage "$d"*.jpg -label '%t' -geometry 300x200+3+3 -tile 5x -background '#222' -fill white -pointsize 18 ".github/tmp/aday/$id.jpg"
           done
-          for id in $ids; do
-            convert "ekran/build-foto/$id.jpg" -auto-orient -resize '1920x1920>' -strip -interlace JPEG -quality 80 "$out/$id.jpg"
-          done
-          du -sh "$out"
-      - name: Kontrol için küçük resim tablosu
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A .github/tmp/aday
+          git commit -m "tmp: fotoğraf adayları" && git push
+      - name: Küçült (en fazla 1600 piksel) ve uygulamaya koy
+        if: hashFiles('ekran/data/aday-modu') == ''
         run: |
-          mkdir -p kontrol
-          montage ekran/app/src/main/assets/foto/*.jpg -label '%t' -geometry 300x200+4+4 -tile 8x -background '#222' -fill white kontrol/temas.jpg || true
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ekran-foto-kontrol
-          path: kontrol/temas.jpg
-          if-no-files-found: ignore
-          retention-days: 7
+          set -euo pipefail
+          assets=ekran/app/src/main/assets
+          mkdir -p "$assets/foto"
+          # Listede artık olmayan fotoğrafları sil
+          python3 - <<'PY'
+          import json, os, subprocess
+          a = "ekran/app/src/main/assets"
+          keep = {f["dosya"] for e in json.load(open(a + "/yerler.json")) for f in e["fotolar"]}
+          for name in os.listdir(a + "/foto"):
+              if "foto/" + name not in keep:
+                  os.remove(a + "/foto/" + name)
+          PY
+          while read -r f; do
+            [ -n "$f" ] || continue
+            convert "ekran/build-foto/${f#foto/}" -auto-orient -resize '1600x1600>' -strip -interlace JPEG -quality 74 "$assets/$f"
+          done < ekran/build-foto/yeni.txt
+          echo "Fotoğraf sayısı: $(ls "$assets/foto" | wc -l)"; du -sh "$assets/foto"
       - name: Depoya kaydet
+        if: hashFiles('ekran/data/aday-modu') == ''
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

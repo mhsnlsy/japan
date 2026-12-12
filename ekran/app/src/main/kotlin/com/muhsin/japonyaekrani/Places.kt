@@ -10,7 +10,8 @@ data class Place(
     val where: String,
     val year: String,
     val text: String,
-    val photo: Photo?,
+    /** Yer ekrandayken arkada sırayla dönen fotoğraflar (ilki ana fotoğraf). */
+    val photos: List<Photo>,
 )
 
 data class Photo(val asset: String, val author: String, val license: String, val page: String)
@@ -21,7 +22,8 @@ object Places {
         val out = ArrayList<Place>(arr.length())
         for (i in 0 until arr.length()) {
             val o = arr.getJSONObject(i)
-            val f = o.optJSONObject("foto")
+            val arr2 = o.optJSONArray("fotolar")
+            val raw = if (arr2 != null) (0 until arr2.length()).map { arr2.getJSONObject(it) } else listOfNotNull(o.optJSONObject("foto"))
             out += Place(
                 id = o.getString("id"),
                 name = o.getString("ad"),
@@ -29,7 +31,7 @@ object Places {
                 where = o.optString("yer"),
                 year = o.optString("yil"),
                 text = o.optString("metin"),
-                photo = f?.let {
+                photos = raw.map {
                     Photo(
                         asset = it.getString("dosya"),
                         author = it.optString("yazar", "Bilinmiyor"),
