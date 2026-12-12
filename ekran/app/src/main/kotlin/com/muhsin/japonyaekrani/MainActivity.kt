@@ -433,7 +433,8 @@ class MainActivity : Activity() {
             if (fits(p.text, sp)) { pages = listOf(p.text); break }
             if (sp > base * 0.9f) { sp = max(base * 0.9f, sp - 0.5f); continue }
             val split = Schedule.paginate(Schedule.sentences(p.text)) { fits(it + "  (9/9)", sp) }
-            if (split != null || sp <= 12f) { pages = split ?: listOf(p.text); break }
+            // Her sayfa bir fotoğrafla gelir: sayfa sayısı fotoğraf sayısını geçerse bazı sayfalar hiç görünmez.
+            if ((split != null && split.size <= max(1, p.photos.size)) || sp <= 12f) { pages = split ?: listOf(p.text); break }
             sp -= 1f // tek cümle bile sığmıyor: biraz daha küçült
         }
         body.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp)
