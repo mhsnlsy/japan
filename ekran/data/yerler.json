@@ -636,11 +636,12 @@
   "yil": "1707 (ana salon)",
   "metin": "7. yüzyılda kurulduğu kabul edilen tapınak, Japonya'ya gelen ilk Buda heykeli olduğuna inanılan gizli bir heykeli barındırır; heykel kimseye gösterilmez, yerine konan kopya yaklaşık her yedi yılda bir halka açılır. Bugünkü ana salon 1707'de yapıldı ve ulusal hazinedir. Mezhep ayırmayan tapınak, yüzyıllardır her kesimden hacıyı kabul eder.",
   "wiki": "Zenkō-ji",
-  "kategori_ara": "Zenkō-ji Nagano",
   "ara_ek": [
-   "Zenkoji Nagano main hall",
-   "Zenkoji Nagano Sanmon"
-  ]
+   "Zenkoji Nagano Sanmon",
+   "Zenkoji Nagano snow",
+   "Zenkoji Nagano main hall"
+  ],
+  "kategori": "Category:Main Hall, Zenkoji"
  },
  {
   "id": "goryokaku",
