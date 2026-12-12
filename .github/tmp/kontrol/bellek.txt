@@ -1,0 +1,30 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 196963 Realtime: 196963
+
+** MEMINFO in pid 6525 [com.muhsin.japonyaekrani] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    23810    23760       32       21    25032    33196    27994     1304
+  Dalvik Heap     1089     1012       52       81     2192     5169     2585     2584
+ Dalvik Other     1112     1072        8        2     1392                           
+        Stack      924      924        0        0      928                           
+       Ashmem        9        0        0        0      544                           
+    Other dev       19        4       12        0      328                           
+     .so mmap     4254      256     1216        2    36396                           
+    .jar mmap     3762        0     1616        0    36012                           
+    .apk mmap      135        0       48        0     1280                           
+    .ttf mmap      617        0      552        0      812                           
+    .dex mmap        7        0        0        0      776                           
+    .oat mmap       21        0        0        0     1716                           
+    .art mmap     8119     5764     1720       65    22120                           
+   Other mmap     1834        8      916        0     4136                           
+      Unknown     2840     2832        4        0     3208                           
+        TOTAL    48723    35632     6176      171   136872    38365    30579     3888
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:     8496                          24312
+         Native Heap:    23760                          25032
+                Code:     3688                          77060
