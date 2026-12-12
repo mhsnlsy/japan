@@ -318,14 +318,24 @@ class MainActivity : Activity() {
             override fun onSingleTapConfirmed(e: MotionEvent): Boolean { toggleControls(); return true }
             override fun onDoubleTap(e: MotionEvent): Boolean { photoOnly = !photoOnly; applyNight(); return true }
             override fun onLongPress(e: MotionEvent) { openSettings() }
-            override fun onFling(e1: MotionEvent?, e2: MotionEvent, vx: Float, vy: Float): Boolean {
-                val start = e1 ?: return false
-                val dx = e2.x - start.x
-                if (abs(dx) > dp(60f) && abs(dx) > abs(e2.y - start.y)) { go(if (dx < 0) 1 else -1); return true }
-                return false
-            }
         })
-        root.setOnTouchListener { _, ev -> detector.onTouchEvent(ev) }
+        // Kaydırma: hız ne olursa olsun parmak kalkınca yatay mesafeye bakılır (yavaş kaydırma ve ağır karelerde de çalışsın)
+        var downX = 0f; var downY = 0f
+        root.setOnTouchListener { _, ev ->
+            when (ev.actionMasked) {
+                MotionEvent.ACTION_DOWN -> { downX = ev.x; downY = ev.y }
+                MotionEvent.ACTION_UP -> {
+                    val dx = ev.x - downX; val dy = ev.y - downY
+                    if (abs(dx) > dp(60f) && abs(dx) > abs(dy) * 1.5f) {
+                        go(if (dx < 0) 1 else -1)
+                        val cancel = MotionEvent.obtain(ev).apply { action = MotionEvent.ACTION_CANCEL }
+                        detector.onTouchEvent(cancel); cancel.recycle()
+                        return@setOnTouchListener true
+                    }
+                }
+            }
+            detector.onTouchEvent(ev)
+        }
 
         root.setOnApplyWindowInsetsListener { _, insets ->
             val cut = if (Build.VERSION.SDK_INT >= 28) insets.displayCutout else null
