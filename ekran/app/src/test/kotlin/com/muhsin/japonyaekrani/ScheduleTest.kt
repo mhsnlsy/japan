@@ -38,6 +38,16 @@ class ScheduleTest {
         assertFalse(Schedule.isNight(7)); assertFalse(Schedule.isNight(15)); assertFalse(Schedule.isNight(22))
     }
 
+    @Test fun cropLoss() {
+        // Yatay telefon (2400x1080) + 3:2 yatay fotoğraf: kırp (yaklaşık %32 gider)
+        assertTrue(Schedule.cropLoss(1920, 1280, 2400, 1080) < 0.5)
+        // Yatay telefon + dikey fotoğraf: sığdır
+        assertTrue(Schedule.cropLoss(1280, 1920, 2400, 1080) > 0.5)
+        // Dikey telefon + yatay fotoğraf: sığdır
+        assertTrue(Schedule.cropLoss(1920, 1280, 1080, 2400) > 0.5)
+        assertEquals(0.0, Schedule.cropLoss(0, 0, 1, 1), 0.0)
+    }
+
     @Test fun weatherParsing() {
         val now = Weather.parseNow("""{"ok":true,"station":{"temperature_2m_c":10.8,"humidity_percent":81,"feels_like_c":9.4,"status":"live"}}""")!!
         assertEquals(10.8, now.temp, 1e-9)

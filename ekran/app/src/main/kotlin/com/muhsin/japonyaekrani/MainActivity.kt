@@ -73,6 +73,7 @@ class MainActivity : Activity() {
     // Görünümler
     private lateinit var root: FrameLayout
     private lateinit var photoFront: ImageView
+    private lateinit var photoBlur: ImageView
     private lateinit var photoBack: ImageView
     private lateinit var shadeTop: View
     private lateinit var shadeBottom: View
@@ -214,8 +215,11 @@ class MainActivity : Activity() {
 
     private fun buildViews() {
         root = FrameLayout(this).apply { setBackgroundColor(Color.BLACK) }
+        // En altta bulanık kopya: fotoğraf ekrana kırpılmadan sığdırıldığında boş kalan kenarları doldurur.
+        photoBlur = photoView().apply { alpha = 0.55f }
+        if (Build.VERSION.SDK_INT >= 31) photoBlur.setRenderEffect(android.graphics.RenderEffect.createBlurEffect(30f, 30f, android.graphics.Shader.TileMode.CLAMP))
         photoBack = photoView(); photoFront = photoView()
-        root.addView(photoBack); root.addView(photoFront)
+        root.addView(photoBlur); root.addView(photoBack); root.addView(photoFront)
 
         shadeTop = View(this).apply {
             background = GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, intArrayOf(0xB3000000.toInt(), 0x00000000))
@@ -395,21 +399,31 @@ class MainActivity : Activity() {
         val asset = p?.photo?.asset ?: return
         val dm = resources.displayMetrics
         val targetW = dm.widthPixels; val targetH = dm.heightPixels
+        val land = isLandscape()
         io.execute {
-            val bmp = runCatching { decode(asset, targetW, targetH) }.getOrNull()
+            val bmp = runCatching { decode(asset, targetW, targetH) }.getOrNull() ?: return@execute
+            val small = runCatching { Bitmap.createScaledBitmap(bmp, max(1, bmp.width / 12), max(1, bmp.height / 12), true) }.getOrNull()
+            // Kırpınca resmin yarıdan fazlası gidecekse kırpma: sığdır, kenarları bulanık kopya doldursun.
+            val fit = Schedule.cropLoss(bmp.width, bmp.height, targetW, targetH) > 0.5
+            val scale = if (!fit) ImageView.ScaleType.CENTER_CROP else if (land) ImageView.ScaleType.FIT_END else ImageView.ScaleType.FIT_CENTER
             ui.post {
-                if (bmp == null || current()?.photo?.asset != asset) return@post
+                if (current()?.photo?.asset != asset) return@post
                 val level = if (night) 0.22f else 1f
                 photoFront.animate().cancel()
+                photoBlur.setImageBitmap(small)
+                photoBlur.visibility = if (fit) View.VISIBLE else View.INVISIBLE
                 if (!animate) {
+                    photoFront.scaleType = scale
                     photoFront.setImageBitmap(bmp)
                     photoFront.alpha = level
                     photoBack.setImageDrawable(null)
                     return@post
                 }
                 // Çapraz geçiş: eski resim alttaki görünüme kopyalanır, yeni resim üstte belirir.
+                photoBack.scaleType = photoFront.scaleType
                 photoBack.setImageDrawable(photoFront.drawable)
                 photoBack.alpha = level
+                photoFront.scaleType = scale
                 photoFront.setImageBitmap(bmp)
                 photoFront.alpha = 0f
                 photoFront.animate().alpha(level).setDuration(1400).withEndAction { photoBack.setImageDrawable(null) }.start()
@@ -492,6 +506,7 @@ class MainActivity : Activity() {
         photoFront.animate().cancel()
         photoBack.setImageDrawable(null)
         photoFront.animate().alpha(if (night) 0.22f else 1f).setDuration(1500).start()
+        photoBlur.animate().alpha(if (night) 0.12f else 0.55f).setDuration(1500).start()
         shadeBottom.animate().alpha(if (photoOnly && !night) 0.35f else 1f).setDuration(600).start()
         val top = if (night) 0.5f else 1f
         clock.alpha = top; dateLine.alpha = top; tokyoLine.alpha = top; wxBox.alpha = top

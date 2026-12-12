@@ -31,4 +31,12 @@ object Schedule {
         if (startHour == endHour) false
         else if (startHour > endHour) hour >= startHour || hour < endHour
         else hour in startHour until endHour
+
+    /** Resim ekrana kırpılarak doldurulursa kaybolan alan oranı (0 = hiç, 0,7 = %70'i gider). */
+    fun cropLoss(imgW: Int, imgH: Int, screenW: Int, screenH: Int): Double {
+        if (imgW <= 0 || imgH <= 0 || screenW <= 0 || screenH <= 0) return 0.0
+        val a = imgW.toDouble() / imgH
+        val b = screenW.toDouble() / screenH
+        return 1.0 - minOf(a / b, b / a)
+    }
 }
