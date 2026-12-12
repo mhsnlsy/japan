@@ -370,7 +370,13 @@
   "metin": "Hida dağlarının arasındaki Takayama'nın Sanmachi bölgesinde Edo döneminden kalma ahşap tüccar evleri, sake imalathaneleri ve dükkânlar sıralanır; sake evlerinin kapısında sedir dallarından yapılmış top asılıdır. İlkbahar ve sonbaharda düzenlenen Takayama Matsuri'nin süslü arabaları, 2016'da UNESCO somut olmayan miras listesine giren festivaller arasındadır.",
   "wiki": "Takayama, Gifu",
   "ara": "Sanmachi Takayama old town",
-  "ara_once": true
+  "ara_once": true,
+  "kategori_ara": "Sanmachi Takayama",
+  "ara_ek": [
+   "Takayama old town street",
+   "Takayama Sanmachi suji",
+   "Takayama Gifu old houses"
+  ]
  },
  {
   "id": "sanjusangendo",
@@ -629,7 +635,12 @@
   "yer": "Nagano",
   "yil": "1707 (ana salon)",
   "metin": "7. yüzyılda kurulduğu kabul edilen tapınak, Japonya'ya gelen ilk Buda heykeli olduğuna inanılan gizli bir heykeli barındırır; heykel kimseye gösterilmez, yerine konan kopya yaklaşık her yedi yılda bir halka açılır. Bugünkü ana salon 1707'de yapıldı ve ulusal hazinedir. Mezhep ayırmayan tapınak, yüzyıllardır her kesimden hacıyı kabul eder.",
-  "wiki": "Zenkō-ji"
+  "wiki": "Zenkō-ji",
+  "kategori_ara": "Zenkō-ji Nagano",
+  "ara_ek": [
+   "Zenkoji Nagano main hall",
+   "Zenkoji Nagano Sanmon"
+  ]
  },
  {
   "id": "goryokaku",

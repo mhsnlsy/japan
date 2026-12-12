@@ -1,152 +1,409 @@
 {
  "fuji": [
-  "File:View of Mount Fuji from Ōwakudani 20211202.jpg"
+  "File:View of Mount Fuji from Ōwakudani 20211202.jpg",
+  "File:Mount Fuji at sunset, March 2025.jpg",
+  "File:Lake Kawaguchiko Sakura Mount Fuji 4.JPG",
+  "File:Kodaki fuji frm shojinko refurb.jpg"
  ],
  "kinkakuji": [
-  "File:Golden Pavilion Kinkaku-ji water mirror 2024.jpg"
+  "File:Shariden, Kinkaku-ji, Kyoto, North View 20190416 1.jpg",
+  "File:Water reflection of Kinkaku-ji Temple a sunny day, Kyoto, Japan.jpg",
+  "File:Kinkaku-ji in November 2016 -03.jpg",
+  "File:Water reflection of Kinkaku-ji Temple with blue sky and white clouds, Kyoto, Japan.jpg"
+ ],
+ "shibuya": [
+  "File:Tokyo Shibuya Scramble Crossing 2018-10-09.jpg",
+  "File:1 shibuya crossing 2012.jpg",
+  "File:Shibuya scramble crossing during Halloween 2023, actually less crowded than usual, high police presence 2.jpg",
+  "File:Shibuya Crossing from the southeast (20230805171919).jpg"
  ],
  "sensoji": [
-  "File:Sensoji 2023.jpg"
+  "File:Sensoji 2023.jpg",
+  "File:Cloudy Sensō-ji.jpg",
+  "File:Sensō-ji temple in Asakusa, Tokyo (15309040195).jpg",
+  "File:2024-10-20 Tokyo, Sensō-ji 5.jpg"
  ],
  "himeji": [
-  "File:Himeji castle in may 2015.jpg"
+  "File:Himeji castle in may 2015.jpg",
+  "File:Japan 040416 Himeji Castle 005.jpg",
+  "File:Himeji Castle in the afternoon light.jpg",
+  "File:Himeji Castle The Keep Towers.jpg"
+ ],
+ "rainbow": [
+  "File:Rainbow_Bridge_(Tokyo)_at_night_8.jpg",
+  "File:Rainbow Bridge, Tokyo 20201112.jpg",
+  "File:レインボーブリッジ (47172553112).jpg",
+  "File:Rainbow Bridge, Tokyo, South view from Odaiba 20190419 1.jpg"
  ],
  "todaiji": [
-  "File:Tōdai-ji Kon-dō.jpg"
+  "File:Tōdai-ji Kon-dō.jpg",
+  "File:20190121 Tōdai-ji Great Buddha Hall-1.jpg",
+  "File:Aerial perspective of Tōdai-ji Buddhist Temple.jpg",
+  "File:20190121 Tōdai-ji Great Buddha-1.jpg"
  ],
  "itsukushima": [
-  "File:海上なる厳島神社の鳥居.jpg"
+  "File:Itsukushima Gate.jpg",
+  "File:20100723 Miyajima Itsukushima 5189.jpg",
+  "File:Haraiden of Marōdo Shrine and Floating Torii Gate, Itsukushima Shinto Shrine, Miyajima, 20240816 1707 4004.jpg",
+  "File:20181111 Itsukushima Shrine torii-2.jpg"
  ],
  "skytree": [
+  "File:Tokyo Skytree 20170208.jpg",
+  "File:Tokyo Skytree at Dusk, Asakusa.jpg",
+  "File:JP-Tokyo-Tokyo-Skytree-Night.jpg",
   "File:Tokyo Skytree 2014 Ⅲ.jpg"
  ],
+ "ulusal-meclis": [
+  "File:National_Diet_Building_02.jpg",
+  "File:National Diet Building - Tokyo, Japan - DSC06736.JPG",
+  "File:National Diet Building P5030133.jpg",
+  "File:National Diet Building Staircase P5030210.jpg"
+ ],
  "fushimi-inari": [
-  "File:Torii path with lantern at Fushimi Inari Taisha Shrine, Kyoto, Japan.jpg"
+  "File:Torii path with lantern at Fushimi Inari Taisha Shrine, Kyoto, Japan.jpg",
+  "File:Double torii path at Fushimi Inari Taisha Shrine, Kyoto, Japan.jpg",
+  "File:Romon, Fushimi Inari-taisha, Kyoto, West view 20190416 1.jpg",
+  "File:20181110 Fushimi Inari Torii 12.jpg"
  ],
  "matsumoto": [
-  "File:Matsumoto Castle Keep Tower.jpg"
+  "File:Matsumoto Castle Keep Tower.jpg",
+  "File:Matsumoto Castle06bs4592.jpg",
+  "File:130608 Matsumoto Castle Matsumoto Nagano pref Japan01bs5.jpg",
+  "File:Matsumoto castle 3.jpg"
+ ],
+ "arashiyama": [
+  "File:2021 Sagano Bamboo forest in Arashiyama, Kyoto, Japan.jpg",
+  "File:Bamboo forest 01.jpg",
+  "File:Arashiyama, Chikurin-no-michi (Bamboo Grove Road) -1 (December 2015) - panoramio.jpg",
+  "File:Arashiyama-Bamboo-Grove-Sunset.jpg"
  ],
  "horyuji": [
-  "File:Horyu-ji11s3200.jpg"
+  "File:Horyu-ji11s3200.jpg",
+  "File:Horyu-ji10s3200.jpg",
+  "File:Horyu-ji02s3200.jpg"
  ],
  "genbaku": [
-  "File:Genbaku Dome04-r.JPG"
+  "File:Genbaku Dome04-r.JPG",
+  "File:Hiroshima Peace Memorial (Genbaku Dome), 20240817 1036 4219.jpg",
+  "File:Atomic Bomb Dome and Motoyaso River, Hiroshima, Northwest view 20190417 1.jpg",
+  "File:Hiroshima Peace Memorial Park cenotaph.jpg"
  ],
  "kiyomizu": [
-  "File:Kiyomizu.jpg"
+  "File:Kiyomizu.jpg",
+  "File:Kiyomizu-dera, Kyoto, November 2016 -01.jpg",
+  "File:Kiyomizu-dera at sunset 20260922.jpg",
+  "File:Kiyomizu-dera - Pagode Sanjuno-to et hall Kyo-do.jpg"
+ ],
+ "yasaka": [
+  "File:Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_(Hokan-ji_Temple),_Kyoto,_Japan.jpg",
+  "File:Kyoto (16042885718).jpg",
+  "File:Hokan-ji, Goju-no-to (Five-storied Pagoda) -1 (March 2016) - panoramio.jpg",
+  "File:Ryozen Kannon in Kyoto.jpg"
  ],
  "kamakura-daibutsu": [
-  "File:Templo Kōtoku-in, Kamakura - 2026 - 05.jpg"
+  "File:Templo Kōtoku-in, Kamakura - 2026 - 05.jpg",
+  "File:The Great Buddha of Kōtoku-in (Kamakura Daibutsu).jpg",
+  "File:The Great Buddha of Kōtoku-in.jpg",
+  "File:Templo Kōtoku-in, Kamakura - 2026 - 04.jpg"
  ],
  "nijo": [
-  "File:NinomaruPalace.jpg"
+  "File:NinomaruPalace.jpg",
+  "File:Nijo Castle 171206 (24263278197).jpg",
+  "File:Nijo Castle 2023.jpg",
+  "File:Gardens of Nijō Castle 20130921.jpg"
+ ],
+ "nishi-honganji": [
+  "File:170216_Nishi_Honganji_Kyoto_Japan03s4.jpg",
+  "File:Kyoto Kyoto Tower Blick auf Nishi Hongan-ji 2.jpg",
+  "File:Kyoto Nishi Hongan-ji Hof 3.jpg",
+  "File:Kyoto Nishi Hongan-ji Hof 4.jpg"
  ],
  "nikko-toshogu": [
-  "File:200801 Nikko Tosho-gu Nikko Japan03s3.jpg"
+  "File:200801 Nikko Tosho-gu Nikko Japan03s3.jpg",
+  "File:Nikko Toshogu Yomeimon Gate 2024.jpg",
+  "File:Kamijinko, Tōshō-gū, Nikko, South view 20190423 1.jpg",
+  "File:Nakajinko, Tōshō-gū, Nikko, South view 20190423 1.jpg"
  ],
  "osaka-kalesi": [
-  "File:Osaka Castle 03bs3200.jpg"
+  "File:Osaka Castle 03bs3200.jpg",
+  "File:Osaka Castle and walls.jpg",
+  "File:Osaka Castle Outer Moat and Osaka Business Park, November 2016.jpg",
+  "File:Osaka castle 3.jpg"
  ],
  "shirakawago": [
-  "File:Ogi Shirakawa-gō, Gifu, Japan.jpg"
+  "File:Ogi Shirakawa-gō, Gifu, Japan.jpg",
+  "File:Shirakawa-gō and Gokayama 2007.JPG",
+  "File:Shirakawa in winter; Gifu Prefecture; February 2018 (05).jpg",
+  "File:Gokayama traditional houses, Toyama Prefecture; September 2019 (07).jpg"
+ ],
+ "dotonbori": [
+  "File:Osaka_Dotonbori_Ebisu_Bridge.jpg",
+  "File:Dotonbori ao 02.jpg",
+  "File:Canal Dōtonbori 道頓堀 - Flickr - uphillblok.jpg",
+  "File:Dotonbori ao 01.jpg"
  ],
  "tokyo-istasyonu": [
-  "File:Tokyo-STA Marunouchi-Entrance 2023.jpg"
+  "File:Tokyo-STA Marunouchi-Entrance 2023.jpg",
+  "File:Marunouchi Central Plaza with blue sky, Tokyo station and Shin-Marunouchi Building, panoramic view from JP Tower, Tokyo, Japan.jpg",
+  "File:Tokyo Station 12.jpg",
+  "File:Tokyo Station (Marunouchi Building) 1.jpg"
  ],
  "ise": [
-  "File:Naiku 04.jpg"
+  "File:Naiku 04.jpg",
+  "File:Ise Grand Shrine, Mie Prefecture; February 2015 (05).jpg",
+  "File:Ise-Shrine Geku-Kazenomiya.jpg",
+  "File:Ise-Shrine Geku-Gate.jpg"
+ ],
+ "hikone": [
+  "File:Hikone_Castle_November_2016_-02.jpg",
+  "File:Hikone castle5537.JPG",
+  "File:Hikone Castle cour intérieure.jpg",
+  "File:Hikone Castle cour.jpg"
  ],
  "ginkakuji": [
-  "File:Ginkakuji Kyoto03-r.jpg"
+  "File:Ginkakuji Kyoto03-r.jpg",
+  "File:Ginkaku-ji Temple, Kyoto, 20240820 1050 4995.jpg",
+  "File:Ginshadan Garden, Ginkaku-ji Temple, Kyoto, 20240820 1042 4979.jpg",
+  "File:Sunlight through clouds and view of Ginkaku-ji Temple from above, Kyoto, Japan.jpg"
  ],
  "meiji-jingu": [
+  "File:Courtyard of Meiji Shrine 20190717.jpg",
+  "File:Meiji-jingū 512.jpg",
+  "File:Meiji-jingū grand torii d'entrée.jpg",
   "File:Meiji Jingu 2023-3.jpg"
  ],
  "kasuga": [
-  "File:Kasuga-taisha11bs3200.jpg"
+  "File:Kasuga-taisha11bs3200.jpg",
+  "File:Kasuga Taisha Shrine @ Nara.jpg",
+  "File:Kasuga-taisha, ichinotorii.jpg",
+  "File:Kasuga-taisha HDSR IMG 3592.jpg"
+ ],
+ "inuyama": [
+  "File:Castle_in_Inuyama.JPG",
+  "File:Inuyama Castle (Inuyama Aichi) VLux5 hdsr 09.jpg",
+  "File:Inuyama Castle (Inuyama Aichi) VLux5 hdsr 32.jpg",
+  "File:Inuyama Castle (Inuyama Aichi) VLux5 hdsr 12.jpg"
  ],
  "akashi": [
-  "File:明石海峡大橋 - panoramio (1) (cropped).jpg"
+  "File:明石海峡大橋 - panoramio (1) (cropped).jpg",
+  "File:Akashi Big Bridge.jpg",
+  "File:Akashi Bridge.JPG",
+  "File:Awajishima Island from Bridge World Akashi.jpg"
  ],
  "kenrokuen": [
-  "File:Stone lantern Kenrokuen.jpg"
+  "File:Stone lantern Kenrokuen.jpg",
+  "File:View towards Hanami-bashi with sakura, Kenroku-en, Kanazawa, 2016.jpg",
+  "File:Kenroku-en 20170131-1.jpg",
+  "File:Kenroku-en - Kenrokuen644.jpg"
+ ],
+ "matsue": [
+  "File:080720_Matsue_Castle_Matsue_Shimane_pref_Japan01s.jpg",
+  "File:Matsue castle keep DSC02052.jpg",
+  "File:Shimane-Matsue Castle-xl.jpg",
+  "File:Matsue Castle Keep Tower 20170126-1.jpg"
  ],
  "tokyo-kulesi": [
-  "File:Tokyo Tower 2023.jpg"
+  "File:Tokyo Tower as seen from Mori Tower.jpg",
+  "File:Tokyo Tower, Minato City.jpg",
+  "File:Tokyo Tower Shinkoin.jpg",
+  "File:Tokyo Tower with Taiwan flag illumination.jpg"
  ],
  "byodoin": [
-  "File:Phoenix Hall, Byodo-in, November 2016 -01.jpg"
+  "File:Phoenix Hall, Byodo-in, November 2016 -01.jpg",
+  "File:Byōdō-in (UJI, Kyoto) hdsr Pond S5 21.jpg",
+  "File:Byōdō-in, Phoenix Hall.jpg",
+  "File:Byōdō-in (UJI, Kyoto) hdsr Temple S5 200.jpg"
  ],
  "nagoya-kalesi": [
-  "File:Burg Nagoya Mai 2026.jpg"
+  "File:Nagoya Castle(Larger).jpg",
+  "File:Burg Nagoya Mai 2026.jpg",
+  "File:Nagoya Castle(Edit2).jpg",
+  "File:180405 Tenshu and Honmaru Goten of Nagoya castle 2.jpg"
+ ],
+ "hirosaki": [
+  "File:Hirosaki-castle_Aomori_with_Sakura_blossoms.jpg",
+  "File:Hirosaki Castle Keep Tower 20220508.jpg",
+  "File:Hirosaki Castle Keep Tower at night 20260420b.jpg",
+  "File:Cherry blossoms along the moat of Hirosaki Castle at night 20260420f.jpg"
  ],
  "ryoanji": [
-  "File:Kare-sansui zen garden, Ryōan-ji, Kyoto 20190416 1.jpg"
+  "File:Kare-sansui zen garden, Ryōan-ji, Kyoto 20190416 1.jpg",
+  "File:Ryōan-ji karesansui.jpg",
+  "File:Ryōan-ji étang.jpg",
+  "File:Ryōan-ji Hojo.jpg"
  ],
  "izumo": [
-  "File:Izumo-taisha14bs4592.jpg"
+  "File:Izumo-taisha14bs4592.jpg",
+  "File:Haiden of Izumo-taisha-1.JPG",
+  "File:Izumo Taisha 20170126-2.jpg",
+  "File:Izumo Taisha torii at entrance from street.jpg"
  ],
  "sanjusangendo": [
-  "File:Sanjusangendo 2022.jpg"
+  "File:Sanjusangendo 2022.jpg",
+  "File:Sanjūsangen-dō hondō 5700.jpg",
+  "File:Sanjūsangen-dō bâtiment mon 5699.jpg",
+  "File:Sanjūsangen-dō hondō 8.jpg"
  ],
  "nachi": [
+  "File:Three-storied Pagoda of Seiganto-ji and Nachi Falls 201808.jpg",
+  "File:Nachi Falls 201908-2.jpg",
+  "File:Nachikatsuura Nachi Falls 07.jpg",
   "File:Kumano Kodo World heritage Nachi-no-taki 熊野古道 那智大滝10.JPG"
  ],
  "nihonbashi": [
-  "File:Nihonbashi 12.jpg"
+  "File:Nihonbashi 12.jpg",
+  "File:Tokiwa Bridge (Nihonbashi River) 210529h.jpg",
+  "File:Tokiwa Bridge (Nihonbashi River) 210529g.jpg",
+  "File:Tokiwa Bridge (Nihonbashi River) 200921a.jpg"
+ ],
+ "hashima": [
+  "File:Battle-Ship_Island_Nagasaki_Japan.jpg",
+  "File:Hashima, Nagasaki, Japan, 20240814 1428 3432.jpg",
+  "File:Hashima, Nagasaki, Japan, 20240814 1428 3426.jpg",
+  "File:Hashima, Nagasaki, Japan, 20240814 1513 3478.jpg"
  ],
  "kumamoto": [
-  "File:Kumamoto Castle Keep Tower 20221022-3.jpg"
+  "File:Kumamoto Castle Keep Tower 20221022-3.jpg",
+  "File:Kumamoto Castle 06s5s4272.jpg",
+  "File:Kumamoto castle (Chuo-ku, Kumamoto) VLux5 hdsr kt14.jpg",
+  "File:Kumamoto castle (Chuo-ku, Kumamoto) VLux5 hdsr kt19.jpg"
  ],
  "tsurugaoka": [
-  "File:TsurugaokaHachiman-M8867.jpg"
+  "File:Tsurugaoka Hachimangu 001.jpg",
+  "File:Chōzuya - Tsurugaoka Hachiman-gū - Kamakura, Kanagawa, Japan - DSC08312.JPG",
+  "File:Tsurugaoka Hachimangu.jpg",
+  "File:Tsurugaoka hachimangu, 01.JPG"
+ ],
+ "sakurajima": [
+  "File:Sakurajima view.jpg",
+  "File:Sakurajima (Kagoshima) VLux5 hdsr pk01.jpg",
+  "File:2025-03-01 Sakurajima and Sakura.jpg",
+  "File:2025-09-08 Sakurajima Sunrise.jpg"
  ],
  "koyasan": [
-  "File:Danjogaran Koyasan12n3200.jpg"
+  "File:Danjogaran Koyasan12n3200.jpg",
+  "File:Koyasan (Mount Koya) cemetery 1.jpg",
+  "File:Mount Kōya (Kōya-san), Wakayama Prefecture; April 2012 (08).jpg",
+  "File:高野山 一乗院1 Koyasan (Mount Koya) - panoramio.jpg"
  ],
  "chureito": [
-  "File:Chureito Pagoda and Mount Fuji 2023-03-07.jpg"
+  "File:Chureito Pagoda and Mount Fuji 2023-03-07.jpg",
+  "File:12-Chureito-pagoda-and-Mount-Fuji-Japan (29677439878).jpg",
+  "File:Chureito Pagoda Fujiyoshida Shi Japan Travel Photography (241678489).jpeg",
+  "File:Fuji, assorted - FujiAssorted6854.jpg"
  ],
  "toji": [
-  "File:Toji 2015.JPG"
+  "File:Toji 2015.JPG",
+  "File:Tō-ji, Kyōto (Yozakura).jpg",
+  "File:Tō-ji Kyō-ō-gokoku-ji IMG 2661.jpg",
+  "File:Tō-ji Kyō-ō-gokoku-ji IMG 2698.jpg"
+ ],
+ "aso": [
+  "File:Mt.Aso and caldera01.jpg",
+  "File:Mount Aso trail (53000373199).jpg",
+  "File:Mount Aso (15462201315).jpg",
+  "File:Mount Aso trail (53000220381).jpg"
  ],
  "korakuen": [
-  "File:250505 Korakuen Okayama Japan06s3.jpg"
+  "File:250505 Korakuen Okayama Japan06s3.jpg",
+  "File:Okayama Korakuen Garden01.jpg",
+  "File:Kōraku-en (Kōraku garden), Okayama Prefecture; April 2017 (02).jpg",
+  "File:Kōraku-en (Kōraku garden), Okayama Prefecture; April 2017 (04).jpg"
  ],
  "heian-jingu": [
-  "File:Heian-jingū daigokuden.jpg"
+  "File:Heian-jingū hdsr IMG 6896.jpg",
+  "File:Heian-jingū daigokuden.jpg",
+  "File:Taihei-kaku, Heian-jingū, Kyoto, 20240820 1006 4972.jpg",
+  "File:Heian-jingū hdsr IMG 6895.jpg"
+ ],
+ "kegon": [
+  "File:Kegon Taki.jpg",
+  "File:Lake_chuzenji_and_kegon_waterfall.jpg",
+  "File:紅葉の華厳の滝.jpg",
+  "File:Kegon Falls 華厳滝.jpg"
  ],
  "oura": [
-  "File:Oura Cathedral 20180623.jpg"
+  "File:Nhà thờ chính tòa Oura.jpg",
+  "File:Oura Church view - panoramio.jpg",
+  "File:Oura Church in Tobu World Square.jpg",
+  "File:Former the archbishop hall of the Roman Catholic Archdiocese of Nagasaki01s3.jpg"
  ],
  "hakone-jinja": [
-  "File:Hakonejinja -01.jpg"
+  "File:Hakone Shrine from Lake Ashi, May 2017.jpg",
+  "File:Gate of the Hakone shrine, facing the lake Ashinoko - Flickr - odako1.jpg",
+  "File:Hakone Shrine Haiden.jpg",
+  "File:Shrine - Hakone-jinja - Hakone, Japan - DSC05837.jpg"
  ],
  "chusonji": [
-  "File:230728 Chusonji Hiraizumi Iwate pref Japan01s3.jpg"
+  "File:230728 Chusonji Hiraizumi Iwate pref Japan01s3.jpg",
+  "File:Chuson-ji Kyozo 201806.jpg",
+  "File:Chuson-ji Belfry 01.jpg",
+  "File:天台宗東北大本山中尊寺覆堂20240120-P1037633.jpg"
+ ],
+ "matsushima": [
+  "File:Matsushima miyagi z.JPG",
+  "File:Kanejima 20201227.jpg",
+  "File:松島海岸 - panoramio.jpg",
+  "File:Unnamed Road, Uratosabusawa, Shiogama-shi, Miyagi-ken 985-0194, Japan - panoramio.jpg"
  ],
  "tsutenkaku": [
-  "File:New Tsutenkaku, Osaka.jpg"
+  "File:Shinsekai street view toward Tsūtenkaku at night in Osaka, Japan.jpg",
+  "File:New Tsutenkaku in 201409 003.JPG",
+  "File:Tsutenkaku, Osaka.jpg",
+  "File:Tsutenkaku-Hondori Shopping Street and Tsutenkaku Tower at night 4.jpg"
  ],
  "shuri": [
-  "File:Naha Okinawa Japan Shuri-Castle-01.jpg"
+  "File:Naha Okinawa Japan Shuri-Castle-01.jpg",
+  "File:Naha Shuri Castle32bs5s4592.jpg",
+  "File:Naha Shuri Castle16s5s3200.jpg",
+  "File:Ryutan and Shuri Castle 01.JPG"
+ ],
+ "sapporo-saat": [
+  "File:Sapporo Clock Tower Hokkaido Japan 2.jpg",
+  "File:Sapporo Clock Tower 20110719.jpg",
+  "File:Sapporo Clock Tower (16144265946).jpg",
+  "File:Sapporo Clock Tower 20090112.jpg"
  ],
  "kintaikyo": [
+  "File:20100724 Iwakuni 5235.jpg",
+  "File:Iwakuni, ponte kintai-kyo, 00.jpg",
+  "File:Kintai Bridge 2014-11-15 (100897085).jpg",
   "File:Kintaikyox2.jpg"
  ],
  "kofukuji": [
-  "File:Kofukuji12st5s3200.jpg"
+  "File:Kofukuji12st5s3200.jpg",
+  "File:Kōfuku-ji HDSR IMG 3451.jpg",
+  "File:Kōfuku-ji nanendō.jpg",
+  "File:Kōfuku-ji HDSR IMG 3470.jpg"
  ],
  "kazamidori": [
-  "File:Kobe kitano thomas house07 2816.jpg"
+  "File:Kobe kitano thomas house07 2816.jpg",
+  "File:Kobe City Thomas House.jpg",
+  "File:View of Thomas House from Kitano Temman Shrine in Kitano-cho, Kobe 2.JPG",
+  "File:Thomas House 20150920.jpg"
+ ],
+ "otaru": [
+  "File:Otaru Canal HDR1.jpg",
+  "File:Otaru Canal 20140817.jpg",
+  "File:Otaru Canal Center.jpg",
+  "File:Otaru - Otaru181.jpg"
  ],
  "imparatorluk-sarayi": [
+  "File:Nijubashi Bridge. Tokyo. (42521677522).jpg",
+  "File:Nijubashi bridge at the imperial palace in tokyo, japan - panoramio.jpg",
+  "File:Nijubashi bridge Edo castle Tokyo Japan by Don Ramey Logan.jpg",
   "File:Imperial Palace Tokyo Nijubashi Bridge.JPG"
  ],
  "tenryuji": [
-  "File:Tenryuji Kyoto.jpg"
+  "File:Tenryuji Kyoto.jpg",
+  "File:Tenryu-ji Temple in Kyoto.jpg",
+  "File:Tourists at Tenryu-ji, Kyoto.jpg",
+  "File:Tenryū-ji Mar 2025 40.jpg"
  ],
  "goryokaku": [
-  "File:Hakodate Goryokaku Panorama 1.JPG"
+  "File:Hakodate Goryokaku Panorama 1.JPG",
+  "File:Hokkaido-Goryokaku Fort in Autumn-xl.jpg",
+  "File:五稜郭公園20191102-IMG 6657.jpg",
+  "File:Hokkaido-Goryokaku Fort in winter-xl.jpg"
  ]
 }

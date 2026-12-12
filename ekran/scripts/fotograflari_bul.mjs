@@ -24,6 +24,8 @@ const RAW = ROOT + "/build-foto";
 // Aday modu (ekran/data/aday-modu dosyası varsa): her yer için en iyi adayların küçük resimlerini indirir,
 // elle seçmek için. Uygulamanın listesine dokunmaz.
 const ADAY = existsSync(ROOT + "/data/aday-modu");
+// Aday modunda dosyada yer kimlikleri yazılıysa yalnız onlar işlenir
+const ADAY_IDS = ADAY ? readFileSync(ROOT + "/data/aday-modu", "utf8").split(/\s+/).filter(Boolean) : [];
 const adaylar = {};
 mkdirSync(RAW, { recursive: true });
 mkdirSync(ASSETS + "/foto", { recursive: true });
@@ -140,6 +142,7 @@ const problems = [];
 const out = [];
 const toDownload = [];
 for (const p of places) {
+  if (ADAY && ADAY_IDS.length && !ADAY_IDS.includes(p.id)) continue;
   const page = pages[p.id];
   const qid = page && page.pageprops && page.pageprops.wikibase_item;
   if (!page) problems.push(p.id + ": Vikipedi maddesi yok (" + p.wiki + ")");
@@ -149,6 +152,12 @@ for (const p of places) {
 
   // Ek adaylar: Commons kategorisi (en güvenilir) ve arama
   let cat = p.kategori || null;
+  if (!cat && p.kategori_ara) {
+    const cs = await api("commons.wikimedia.org", { action: "query", list: "search", srnamespace: "14", srlimit: "8", srsearch: p.kategori_ara });
+    const names = (cs.query.search || []).map(h => h.title);
+    console.log(p.id + " kategori adayları: " + names.join(" | "));
+    if (names[0]) cat = names[0];
+  }
   if (!cat && qid) {
     const wd = await api("www.wikidata.org", { action: "wbgetclaims", entity: qid, property: "P373" });
     const c = wd.claims && wd.claims.P373 && wd.claims.P373[0];
@@ -157,6 +166,7 @@ for (const p of places) {
   }
   const fromCat = cat ? await categoryFiles(cat) : [];
   const fromSearch = await search(p.ara || p.wiki, ADAY ? 50 : 30);
+  for (const q of p.ara_ek || []) for (const t of await search(q, ADAY ? 40 : 20)) if (!fromSearch.includes(t)) fromSearch.push(t);
   const candInfo = await infos([...ordered, ...fromCat, ...fromSearch]);
   const byTitle = Object.fromEntries(candInfo.map(i => [i.title, i]));
   const catSet = new Set(fromCat), searchRank = Object.fromEntries(fromSearch.map((t, k) => [t, k]));
@@ -191,7 +201,8 @@ for (const p of places) {
   const score = i => i.quality + Math.min(i.w * i.h / 1e7, 3) * 6 + (catSet.has(i.title) ? 12 : 0)
     + (i.title in searchRank ? Math.max(0, 10 - searchRank[i.title] / 2) : 0)
     + (i.w / i.h >= 1.3 && i.w / i.h <= 2.2 ? 10 : i.w / i.h < 1 ? -15 : 0);
-  for (const strict of [true, false]) {
+  const pinnedEnough = (PINNED[p.id] || []).length >= MIN_PER_PLACE;
+  for (const strict of (pinnedEnough ? [] : [true, false])) {
     const pool = candInfo.filter(i => usable(i, strict) && !picked.some(x => x.title === i.title)).sort((a, b) => score(b) - score(a));
     for (const i of pool) {
       if (picked.length >= PER_PLACE) break;
