@@ -7,8 +7,9 @@ adb install -r "$APK"
 adb shell settings put system screen_off_timeout 1800000
 adb shell settings put global time_zone Europe/Istanbul || true
 adb shell setprop persist.sys.timezone Europe/Istanbul || true
+adb shell settings put secure immersive_mode_confirmations confirmed
 adb logcat -c
-adb shell am start -n com.muhsin.japonyaekrani/.MainActivity
+adb shell am start -n com.muhsin.japonyaekrani/.MainActivity --ez gece false
 sleep 25
 adb exec-out screencap -p > kontrol/1-dikey.png
 # Sonraki yere geç (sola kaydır)
@@ -38,9 +39,16 @@ adb shell input keyevent KEYCODE_BACK
 sleep 2
 # Uygulamayı kapatıp aç: yer korunmalı
 adb shell am force-stop com.muhsin.japonyaekrani
-adb shell am start -n com.muhsin.japonyaekrani/.MainActivity
+adb shell am start -n com.muhsin.japonyaekrani/.MainActivity --ez gece false
 sleep 8
 adb exec-out screencap -p > kontrol/8-yeniden-acilis.png
+adb shell am force-stop com.muhsin.japonyaekrani
+adb shell am start -n com.muhsin.japonyaekrani/.MainActivity
+sleep 8
+adb exec-out screencap -p > kontrol/10-gece.png
+adb shell am force-stop com.muhsin.japonyaekrani
+adb shell am start -n com.muhsin.japonyaekrani/.MainActivity --ez gece false
+sleep 8
 # Çift dokun: yalnız fotoğraf
 adb shell input tap 1200 500; adb shell input tap 1200 500
 sleep 3

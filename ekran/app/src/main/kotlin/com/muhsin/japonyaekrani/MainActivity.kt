@@ -64,6 +64,8 @@ class MainActivity : Activity() {
     private var daysFetchedAt = 0L
 
     private var night = false
+    /** Deneme için: "gece" adlı false değerli bir intent ekstrası gece karartmasını bu açılışta kapatır. */
+    private var nightAllowed = true
     private var photoOnly = false
     private var safeLeft = 0
     private var safeTop = 0
@@ -117,6 +119,7 @@ class MainActivity : Activity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         prefs = getSharedPreferences("ekran", Context.MODE_PRIVATE)
+        nightAllowed = intent?.getBooleanExtra("gece", true) ?: true
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         if (Build.VERSION.SDK_INT >= 27) setShowWhenLocked(true)
         if (Build.VERSION.SDK_INT >= 28) {
@@ -197,7 +200,7 @@ class MainActivity : Activity() {
             if (now - nowFetchedAt > 10 * 60_000L) refreshNow()
             if (now - daysFetchedAt > 60 * 60_000L) refreshDays()
         }
-        val n = prefs.getBoolean("nightDim", true) && Schedule.isNight(Calendar.getInstance().get(Calendar.HOUR_OF_DAY))
+        val n = nightAllowed && prefs.getBoolean("nightDim", true) && Schedule.isNight(Calendar.getInstance().get(Calendar.HOUR_OF_DAY))
         if (n != night) { night = n; applyNight() }
     }
 
