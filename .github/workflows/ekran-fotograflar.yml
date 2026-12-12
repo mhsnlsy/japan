@@ -27,6 +27,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
+      - name: ImageMagick
+        run: command -v convert || (sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick)
       - name: Fotoğrafları bul ve indir
         run: node ekran/scripts/fotograflari_bul.mjs
       - name: Küçült (en fazla 1920 piksel) ve uygulamaya koy
