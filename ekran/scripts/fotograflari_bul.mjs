@@ -14,6 +14,7 @@ const UA = "japonya-ekrani/1.0 (https://github.com/mhsnlsy/japan)";
 const WIDTH = 1920;
 const RAW = ROOT + "/build-foto";
 mkdirSync(RAW, { recursive: true });
+mkdirSync(ROOT + "/app/src/main/assets/foto", { recursive: true });
 
 async function api(host, params) {
   const url = new URL("https://" + host + "/w/api.php");
@@ -32,7 +33,9 @@ const BAD = /plan|map|karte|drawing|diagram|logo|seal|emblem|coat|layout|svg|uki
 
 async function search(query) {
   const doc = await api("commons.wikimedia.org", { action: "query", list: "search", srnamespace: "6", srlimit: "20", srsearch: query + " filetype:bitmap" });
-  return (doc.query.search || []).map(h => h.title).filter(t => /\.jpe?g$/i.test(t) && !BAD.test(t));
+  // Aramada eski baskı ve gravürleri de ele: yalnız fotoğraf isteniyor.
+  const OLD = /LCCN|MET DP|Hokusai|Hiroshige|ukiyo|from the series|woodcut|engraving|postcard|herinneringen|\bRP-P-|Mask request|Alcohol spray/i;
+  return (doc.query.search || []).map(h => h.title).filter(t => /\.jpe?g$/i.test(t) && !BAD.test(t) && !OLD.test(t));
 }
 
 const problems = [];
