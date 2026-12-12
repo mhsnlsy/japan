@@ -21,7 +21,7 @@ concurrency:
 jobs:
   foto:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -34,28 +34,22 @@ jobs:
       - name: Küçült (en fazla 1920 piksel) ve uygulamaya koy
         run: |
           set -euo pipefail
-          out=ekran/app/src/main/assets/foto
-          mkdir -p "$out"
-          ids=$(python3 -c "import json;print(' '.join(p['id'] for p in json.load(open('ekran/app/src/main/assets/yerler.json')) if p.get('foto')))")
-          for f in "$out"/*.jpg; do
-            [ -e "$f" ] || continue
-            id=$(basename "$f" .jpg)
-            case " $ids " in *" $id "*) ;; *) git rm -q --cached "$f" 2>/dev/null || true; rm -f "$f";; esac
-          done
-          for id in $ids; do
-            convert "ekran/build-foto/$id.jpg" -auto-orient -resize '1920x1920>' -strip -interlace JPEG -quality 80 "$out/$id.jpg"
-          done
-          du -sh "$out"
-      - name: Kontrol için küçük resim tablosu
-        run: |
-          mkdir -p kontrol
-          montage ekran/app/src/main/assets/foto/*.jpg -label '%t' -geometry 300x200+4+4 -tile 8x -background '#222' -fill white kontrol/temas.jpg || true
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ekran-foto-kontrol
-          path: kontrol/temas.jpg
-          if-no-files-found: ignore
-          retention-days: 7
+          assets=ekran/app/src/main/assets
+          mkdir -p "$assets/foto"
+          # Listede artık olmayan fotoğrafları sil
+          python3 - <<'PY'
+          import json, os, subprocess
+          a = "ekran/app/src/main/assets"
+          keep = {f["dosya"] for e in json.load(open(a + "/yerler.json")) for f in e["fotolar"]}
+          for name in os.listdir(a + "/foto"):
+              if "foto/" + name not in keep:
+                  os.remove(a + "/foto/" + name)
+          PY
+          while read -r f; do
+            [ -n "$f" ] || continue
+            convert "ekran/build-foto/${f#foto/}" -auto-orient -resize '1920x1920>' -strip -interlace JPEG -quality 76 "$assets/$f"
+          done < ekran/build-foto/yeni.txt
+          echo "Fotoğraf sayısı: $(ls "$assets/foto" | wc -l)"; du -sh "$assets/foto"
       - name: Depoya kaydet
         run: |
           git config user.name "github-actions[bot]"
