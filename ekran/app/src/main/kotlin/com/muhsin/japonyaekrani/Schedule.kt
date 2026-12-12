@@ -23,6 +23,19 @@ object Schedule {
         return newPos to (startedAt + steps * intervalMs)
     }
 
+    /** Yer ekrandayken kaçıncı fotoğrafın gösterileceği: aralık fotoğraf sayısına eşit bölünür. */
+    fun photoIndex(startedAt: Long, now: Long, intervalMs: Long, photoCount: Int): Int {
+        if (photoCount <= 1 || intervalMs <= 0 || now <= startedAt) return 0
+        return (((now - startedAt) * photoCount) / intervalMs).toInt().coerceIn(0, photoCount - 1)
+    }
+
+    /** Bir sonraki fotoğraf ya da yer değişiminin zamanı. */
+    fun nextPhotoAt(startedAt: Long, now: Long, intervalMs: Long, photoCount: Int): Long {
+        val n = photoCount.coerceAtLeast(1)
+        val i = photoIndex(startedAt, now, intervalMs, n)
+        return startedAt + ((i + 1) * intervalMs) / n
+    }
+
     fun step(pos: Int, delta: Int, count: Int): Int =
         if (count <= 0) 0 else (((pos + delta) % count) + count) % count
 

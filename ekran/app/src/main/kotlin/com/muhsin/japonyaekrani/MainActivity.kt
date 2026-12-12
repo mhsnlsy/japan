@@ -42,8 +42,9 @@ import kotlin.math.min
 import kotlin.random.Random
 
 /**
- * Masa üstü dijital çerçeve: Japonya'dan bir yerin fotoğrafı, kısa bilgisi, saat ve İstanbul hava durumu.
- * Yer belirli aralıklarla (varsayılan 10 dk) değişir. Yatay ve dikey ekranda çalışır.
+ * Masa üstü dijital çerçeve: Japonya'dan bir yerin fotoğrafları, kısa bilgisi, saat ve İstanbul hava durumu.
+ * Yer belirli aralıklarla (varsayılan 5 dk) değişir; yer ekrandayken arkada o yerin fotoğrafları sırayla döner.
+ * Yatay ve dikey ekranda çalışır.
  * Dokun: düğmeler. Sağa/sola kaydır: önceki/sonraki. Çift dokun: yalnız fotoğraf. Uzun bas: ayarlar.
  */
 class MainActivity : Activity() {
@@ -57,6 +58,7 @@ class MainActivity : Activity() {
     private var order: List<Int> = emptyList()
     private var pos = 0
     private var startedAt = 0L
+    private var photoIdx = 0
 
     private var weatherNow: Now? = null
     private var weatherDays: Map<String, DayRange> = emptyMap()
@@ -112,6 +114,17 @@ class MainActivity : Activity() {
             ui.postDelayed(this, 4 * 60_000L)
         }
     }
+    /** Fotoğraf dönüşü ve yer değişimi: bir sonraki sınırda uyanır. */
+    private val photoTick = object : Runnable {
+        override fun run() {
+            onPhotoTick()
+            val now = System.currentTimeMillis()
+            val n = current()?.photos?.size ?: 1
+            val next = Schedule.nextPhotoAt(startedAt, now, intervalMs(), n)
+            ui.postDelayed(this, (next - now).coerceIn(1_000L, intervalMs()) + 80L)
+        }
+    }
+    private var zoom: android.animation.ObjectAnimator? = null
     private val hideControls = Runnable { controls.animate().alpha(0f).withEndAction { controls.visibility = View.GONE }.setDuration(300).start() }
 
     // ---------------------------------------------------------------- yaşam döngüsü
@@ -119,6 +132,10 @@ class MainActivity : Activity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         prefs = getSharedPreferences("ekran", Context.MODE_PRIVATE)
+        if (prefs.getInt("ayarSurumu", 1) < 2) {
+            // 2. sürüm: varsayılan aralık 10 dakikadan 5 dakikaya indi; eski varsayılanı taşıma.
+            prefs.edit().remove("intervalMin").putInt("ayarSurumu", 2).apply()
+        }
         nightAllowed = intent?.getBooleanExtra("gece", true) ?: true
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         if (Build.VERSION.SDK_INT >= 27) setShowWhenLocked(true)
@@ -145,12 +162,15 @@ class MainActivity : Activity() {
         showPlace(animate = false)
         ui.removeCallbacks(tick); ui.post(tick)
         ui.removeCallbacks(shift); ui.postDelayed(shift, 4 * 60_000L)
+        ui.removeCallbacks(photoTick); ui.post(photoTick)
     }
 
     override fun onPause() {
         super.onPause()
         ui.removeCallbacks(tick)
         ui.removeCallbacks(shift)
+        ui.removeCallbacks(photoTick)
+        zoom?.cancel()
         save()
     }
 
@@ -167,13 +187,13 @@ class MainActivity : Activity() {
     override fun onConfigurationChanged(newConfig: Configuration) {
         super.onConfigurationChanged(newConfig)
         layoutForOrientation()
-        loadPhoto(current(), animate = false)
+        loadPhoto(currentPhoto(), animate = false)
         renderWeather()
     }
 
     // ---------------------------------------------------------------- zamanlama
 
-    private fun intervalMs(): Long = prefs.getInt("intervalMin", 10).coerceAtLeast(1) * 60_000L
+    private fun intervalMs(): Long = prefs.getInt("intervalMin", 5).coerceAtLeast(1) * 60_000L
 
     private fun rebuildOrder() {
         var seed = prefs.getLong("seed", 0L)
@@ -193,7 +213,6 @@ class MainActivity : Activity() {
     private fun save() { prefs.edit().putInt("pos", pos).putLong("startedAt", startedAt).apply() }
 
     private fun onTick() {
-        if (catchUp()) showPlace(animate = true)
         renderClock()
         val now = System.currentTimeMillis()
         if (prefs.getBoolean("weather", true)) {
@@ -204,15 +223,25 @@ class MainActivity : Activity() {
         if (n != night) { night = n; applyNight() }
     }
 
+    /** Sınırda: süre dolduysa yeni yere geç, değilse aynı yerin sıradaki fotoğrafına. */
+    private fun onPhotoTick() {
+        if (catchUp()) { showPlace(animate = true); return }
+        val p = current() ?: return
+        val i = Schedule.photoIndex(startedAt, System.currentTimeMillis(), intervalMs(), p.photos.size)
+        if (i != photoIdx) { photoIdx = i; renderCredit(); loadPhoto(currentPhoto(), animate = true) }
+    }
+
     private fun go(delta: Int) {
         if (order.isEmpty()) return
         pos = Schedule.step(pos, delta, order.size)
         startedAt = System.currentTimeMillis() // elle seçilen yer de tam aralık kadar ekranda kalsın
         save()
         showPlace(animate = true)
+        ui.removeCallbacks(photoTick); ui.postDelayed(photoTick, 1_000L)
     }
 
     private fun current(): Place? = if (order.isEmpty()) null else places[order[pos]]
+    private fun currentPhoto(): Photo? = current()?.photos?.getOrNull(photoIdx)
 
     // ---------------------------------------------------------------- görünüm
 
@@ -388,9 +417,10 @@ class MainActivity : Activity() {
         title.text = p.name
         meta.text = listOf(p.nameJa, p.year).filter { it.isNotBlank() }.joinToString("  ·  ")
         body.text = p.text
-        credit.text = p.photo?.let { "Fotoğraf: ${it.author} · ${it.license} · Wikimedia Commons" } ?: ""
+        photoIdx = Schedule.photoIndex(startedAt, System.currentTimeMillis(), intervalMs(), p.photos.size)
+        renderCredit()
         counter.text = "${pos + 1}/${order.size}"
-        loadPhoto(p, animate)
+        loadPhoto(currentPhoto(), animate)
         if (animate) {
             card.alpha = 0f
             card.animate().alpha(if (night || photoOnly) 0f else 1f).setDuration(900).start()
@@ -398,8 +428,15 @@ class MainActivity : Activity() {
         root.post { fitBody() }
     }
 
-    private fun loadPhoto(p: Place?, animate: Boolean) {
-        val asset = p?.photo?.asset ?: return
+    private fun renderCredit() {
+        val p = current() ?: return
+        val f = currentPhoto()
+        val n = if (p.photos.size > 1) "${photoIdx + 1}/${p.photos.size} · " else ""
+        credit.text = f?.let { "Fotoğraf $n${it.author} · ${it.license} · Wikimedia Commons" } ?: ""
+    }
+
+    private fun loadPhoto(photo: Photo?, animate: Boolean) {
+        val asset = photo?.asset ?: return
         val dm = resources.displayMetrics
         val targetW = dm.widthPixels; val targetH = dm.heightPixels
         val land = isLandscape()
@@ -410,7 +447,7 @@ class MainActivity : Activity() {
             val fit = Schedule.cropLoss(bmp.width, bmp.height, targetW, targetH) > 0.5
             val scale = if (!fit) ImageView.ScaleType.CENTER_CROP else if (land) ImageView.ScaleType.FIT_END else ImageView.ScaleType.FIT_CENTER
             ui.post {
-                if (current()?.photo?.asset != asset) return@post
+                if (currentPhoto()?.asset != asset) return@post
                 val level = if (night) 0.22f else 1f
                 photoFront.animate().cancel()
                 photoBlur.setImageBitmap(small)
@@ -420,18 +457,35 @@ class MainActivity : Activity() {
                     photoFront.setImageBitmap(bmp)
                     photoFront.alpha = level
                     photoBack.setImageDrawable(null)
+                    startZoom(fit)
                     return@post
                 }
                 // Çapraz geçiş: eski resim alttaki görünüme kopyalanır, yeni resim üstte belirir.
                 photoBack.scaleType = photoFront.scaleType
                 photoBack.setImageDrawable(photoFront.drawable)
+                photoBack.scaleX = photoFront.scaleX; photoBack.scaleY = photoFront.scaleY
                 photoBack.alpha = level
                 photoFront.scaleType = scale
                 photoFront.setImageBitmap(bmp)
                 photoFront.alpha = 0f
                 photoFront.animate().alpha(level).setDuration(1400).withEndAction { photoBack.setImageDrawable(null) }.start()
+                startZoom(fit)
             }
         }
+    }
+
+    /** Fotoğraf ekrandayken çok yavaş yakınlaşır: ekran canlı kalır, aynı pikseller sabit yanmaz. Sığdırılan resimde yapılmaz. */
+    private fun startZoom(fit: Boolean) {
+        zoom?.cancel()
+        photoFront.scaleX = 1f; photoFront.scaleY = 1f
+        if (fit) return
+        val n = current()?.photos?.size?.coerceAtLeast(1) ?: 1
+        val dur = (intervalMs() / n).coerceIn(20_000L, 15 * 60_000L)
+        zoom = android.animation.ObjectAnimator.ofPropertyValuesHolder(
+            photoFront,
+            android.animation.PropertyValuesHolder.ofFloat(View.SCALE_X, 1f, 1.06f),
+            android.animation.PropertyValuesHolder.ofFloat(View.SCALE_Y, 1f, 1.06f),
+        ).apply { duration = dur; interpolator = android.view.animation.LinearInterpolator(); start() }
     }
 
     private fun decode(asset: String, reqW: Int, reqH: Int): Bitmap? {
@@ -533,12 +587,12 @@ class MainActivity : Activity() {
 
     private fun openSettings() {
         ui.removeCallbacks(hideControls)
-        val intervals = intArrayOf(5, 10, 15, 30, 60)
-        val interval = prefs.getInt("intervalMin", 10)
+        val intervals = intArrayOf(3, 5, 10, 15, 30, 60)
+        val interval = prefs.getInt("intervalMin", 5)
         val orient = prefs.getString("orientation", "auto")
         val orientLabel = mapOf("auto" to "Otomatik", "land" to "Yatay", "port" to "Dikey")[orient] ?: "Otomatik"
         val items = arrayOf(
-            "Değişim aralığı: $interval dakika",
+            "Yer değişimi: $interval dakika (fotoğraflar arada döner)",
             "Sıra: " + if (prefs.getBoolean("shuffled", false)) "Karışık" else "Listedeki sırayla",
             "Gece karartması (23:00–07:00): " + if (prefs.getBoolean("nightDim", true)) "Açık" else "Kapalı",
             "Hava durumu: " + if (prefs.getBoolean("weather", true)) "Açık" else "Kapalı",
@@ -550,10 +604,11 @@ class MainActivity : Activity() {
             .setItems(items) { _, which ->
                 when (which) {
                     0 -> AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
-                        .setTitle("Değişim aralığı")
+                        .setTitle("Yer değişimi")
                         .setSingleChoiceItems(intervals.map { "$it dakika" }.toTypedArray(), intervals.indexOf(interval).coerceAtLeast(0)) { d, i ->
                             prefs.edit().putInt("intervalMin", intervals[i]).apply()
                             startedAt = System.currentTimeMillis(); save(); d.dismiss()
+                            showPlace(animate = false); ui.removeCallbacks(photoTick); ui.post(photoTick)
                         }.show()
                     1 -> {
                         val cur = order.getOrNull(pos)
@@ -581,7 +636,7 @@ class MainActivity : Activity() {
                                 applyOrientationSetting(); d.dismiss()
                             }.show()
                     }
-                    5 -> current()?.photo?.page?.takeIf { it.startsWith("https://commons.wikimedia.org/") }?.let {
+                    5 -> currentPhoto()?.page?.takeIf { it.startsWith("https://commons.wikimedia.org/") }?.let {
                         runCatching { startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(it))) }
                     }
                 }

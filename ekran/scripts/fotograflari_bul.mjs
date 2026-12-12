@@ -18,9 +18,13 @@ const PINNED = JSON.parse(readFileSync(ROOT + "/data/foto-secim.json", "utf8"));
 const REJECT = new Set(existsSync(ROOT + "/data/foto-ret.json") ? JSON.parse(readFileSync(ROOT + "/data/foto-ret.json", "utf8")) : []);
 const PER_PLACE = 4;      // her yer için hedeflenen fotoğraf sayısı
 const MIN_PER_PLACE = 3;  // bunun altı uyarı
-const WIDTH = 1920;
+const WIDTH = 1600;
 const UA = "japonya-ekrani/1.1 (https://github.com/mhsnlsy/japan)";
 const RAW = ROOT + "/build-foto";
+// Aday modu (ekran/data/aday-modu dosyası varsa): her yer için en iyi adayların küçük resimlerini indirir,
+// elle seçmek için. Uygulamanın listesine dokunmaz.
+const ADAY = existsSync(ROOT + "/data/aday-modu");
+const adaylar = {};
 mkdirSync(RAW, { recursive: true });
 mkdirSync(ASSETS + "/foto", { recursive: true });
 
@@ -152,10 +156,30 @@ for (const p of places) {
     if (v) cat = "Category:" + v;
   }
   const fromCat = cat ? await categoryFiles(cat) : [];
-  const fromSearch = await search(p.ara || p.wiki, 30);
+  const fromSearch = await search(p.ara || p.wiki, ADAY ? 50 : 30);
   const candInfo = await infos([...ordered, ...fromCat, ...fromSearch]);
   const byTitle = Object.fromEntries(candInfo.map(i => [i.title, i]));
   const catSet = new Set(fromCat), searchRank = Object.fromEntries(fromSearch.map((t, k) => [t, k]));
+
+  if (ADAY) {
+    const cscore = i => i.quality * 1.5 + (i.title in searchRank ? Math.max(0, 25 - searchRank[i.title] / 2) : 0) + (catSet.has(i.title) ? 8 : 0)
+      + (i.w / i.h >= 1.3 && i.w / i.h <= 2.2 ? 10 : i.w / i.h < 1 ? -20 : 0) + Math.min(i.w * i.h / 1e7, 3) * 3;
+    const pool = candInfo.filter(i => usable(i, false)).sort((a, b) => cscore(b) - cscore(a));
+    const list = [...new Set([...ordered, ...pool.map(i => i.title)])].slice(0, 20);
+    adaylar[p.id] = list;
+    mkdirSync(RAW + "/aday/" + p.id, { recursive: true });
+    for (let k = 0; k < list.length; k++) {
+      const u = "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(list[k].replace(/^File:/, "")) + "?width=330";
+      for (let attempt = 1; attempt <= 5; attempt++) {
+        const r = await fetch(u, { headers: { "User-Agent": UA } });
+        if (r.ok) { writeFileSync(RAW + "/aday/" + p.id + "/" + String(k).padStart(2, "0") + ".jpg", Buffer.from(await r.arrayBuffer())); break; }
+        await sleep(attempt * 3000);
+      }
+      await sleep(150);
+    }
+    console.log(p.id + ": " + list.length + " aday");
+    continue;
+  }
 
   const picked = [];
   const authors = new Set();
@@ -186,6 +210,12 @@ for (const p of places) {
   }
   out.push({ id: p.id, ad: p.ad, ja: p.ja, yer: p.yer, yil: p.yil, metin: p.metin, fotolar });
   console.log(p.id + " (" + (cat || "kategori yok") + "): " + fotolar.map(f => f.commons.replace(/^File:/, "")).join(" | "));
+}
+
+if (ADAY) {
+  writeFileSync(RAW + "/aday/adaylar.json", JSON.stringify(adaylar, null, 1) + "\n");
+  for (const p of problems) console.log("UYARI " + p);
+  process.exit(0);
 }
 
 // İndirme (Wikimedia'yı yormadan, tek tek)
