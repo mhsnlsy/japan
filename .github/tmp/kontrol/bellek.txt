@@ -1,0 +1,30 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 139813 Realtime: 139813
+
+** MEMINFO in pid 6241 [com.muhsin.japonyaekrani] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    38294    38252       32       28    39320    45088    40155     1064
+  Dalvik Heap     5224     5144       40      136     6016     5113     2589     2524
+ Dalvik Other     1078     1036       12        4     1332                           
+        Stack      920      920        0        0      924                           
+       Ashmem        9        0        0        0      544                           
+    Other dev        4        4        0        0      316                           
+     .so mmap     3401      264      864        3    36528                           
+    .jar mmap     3261        0     1172        0    35960                           
+    .apk mmap       67        0        0        0     1412                           
+    .ttf mmap      447        0      344        0      852                           
+    .dex mmap        6        0        0        0      696                           
+    .oat mmap       21        0        0        0     1636                           
+    .art mmap     7728     5744     1464       65    22044                           
+   Other mmap     2551        8     2372        0     4216                           
+      Unknown     2822     2820        0        2     3196                           
+        TOTAL    66071    54192     6300      238   154992    50201    42744     3588
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    12352                          28060
+         Native Heap:    38252                          39320
+                Code:     2644                          77140
