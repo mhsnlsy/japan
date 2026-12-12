@@ -10,7 +10,8 @@ Telefonu masa üstünde dijital çerçeveye çeviren Android uygulaması. Japony
 - **Dokun:** önceki / sonraki / ayarlar düğmeleri görünür, birkaç saniye sonra kaybolur.
 - **Sağa / sola kaydır:** önceki / sonraki yer.
 - **Çift dokun:** yazıları gizle, yalnız fotoğraf.
-- **Uzun bas:** ayarlar (yer değişim aralığı, karışık sıra, gece karartması, hava durumu, ekran yönü).
+- **Uzun bas:** ayarlar (yer değişim aralığı, yazı boyutu, karışık sıra, gece karartması, hava durumu, ekran yönü).
+- **Yazı boyutu:** Küçük, Orta, Büyük (varsayılan), Çok büyük, En büyük. Bilgi metni seçilen boyutta sığmazsa cümle sınırından sayfalara bölünür; sayfa fotoğrafla birlikte değişir (köşede 1/2 gibi).
 - **Gece (23:00–07:00):** fotoğraf ve parlaklık kısılır, yalnız saat kalır.
 - Ekran uygulama açıkken kapanmaz. Aynı piksellerin yanmaması için yazılar birkaç dakikada bir hafifçe kayar.
 

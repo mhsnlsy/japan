@@ -52,4 +52,29 @@ object Schedule {
         val b = screenW.toDouble() / screenH
         return 1.0 - minOf(a / b, b / a)
     }
+
+    private val sentenceBreak = Regex("(?<=[a-zçğıöşüâîû0-9)\"'”’][.!?…])\\s+(?=[A-ZÇĞİÖŞÜ0-9\"“‘(])")
+
+    /** Metni cümlelere böler; "M.Ö. 660" ya da "3. yüzyıl" gibi yerlerde bölmez. */
+    fun sentences(text: String): List<String> =
+        text.trim().split(sentenceBreak).map { it.trim() }.filter { it.isNotEmpty() }
+
+    /**
+     * Cümleleri sığan en uzun sayfalara toplar. Tek bir cümle bile sığmıyorsa null döner
+     * (çağıran yazıyı küçültüp yeniden dener).
+     */
+    fun paginate(sentences: List<String>, fits: (String) -> Boolean): List<String>? {
+        val pages = mutableListOf<String>()
+        var cur = ""
+        for (s in sentences) {
+            val cand = if (cur.isEmpty()) s else "$cur $s"
+            if (fits(cand)) { cur = cand; continue }
+            if (cur.isEmpty()) return null
+            pages.add(cur)
+            if (!fits(s)) return null
+            cur = s
+        }
+        if (cur.isNotEmpty()) pages.add(cur)
+        return pages
+    }
 }

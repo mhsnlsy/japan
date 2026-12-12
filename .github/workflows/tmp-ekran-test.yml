@@ -1,0 +1,75 @@
+name: tmp Japonya Ekranı emülatör denemesi
+
+on:
+  push:
+    branches: [japonya-ekrani-yazi]
+    paths:
+      - "ekran/**"
+      - ".github/tmp/**"
+      - ".github/workflows/tmp-ekran-test.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tmp-ekran-test
+  cancel-in-progress: true
+
+jobs:
+  emu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fotoğraflar var mı
+        id: hazir
+        run: |
+          n=$(ls ekran/app/src/main/assets/foto/*.jpg 2>/dev/null | wc -l)
+          echo "foto=$n"; echo "n=$n" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-java@v4
+        if: steps.hazir.outputs.n != '0'
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+        if: steps.hazir.outputs.n != '0'
+        with:
+          gradle-version: "8.13"
+      - name: APK derle
+        if: steps.hazir.outputs.n != '0'
+        working-directory: ekran
+        run: gradle --no-daemon :app:assembleDebug && ls -la app/build/outputs/apk/debug/
+      - name: KVM
+        if: steps.hazir.outputs.n != '0'
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Emülatörde ekran görüntüleri
+        if: steps.hazir.outputs.n != '0'
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: false
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash .github/tmp/ekran-test.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ekran-ekran-goruntuleri
+          path: kontrol/
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Görüntüleri dala kaydet
+        if: always()
+        run: |
+          [ -d kontrol ] || exit 0
+          rm -rf .github/tmp/kontrol && mkdir -p .github/tmp/kontrol && cp -r kontrol/. .github/tmp/kontrol/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A .github/tmp/kontrol
+          git commit -q -m "tmp: emülatör görüntüleri" || exit 0
+          git pull -q --rebase && git push -q

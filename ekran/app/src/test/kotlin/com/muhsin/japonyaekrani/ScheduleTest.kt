@@ -86,4 +86,27 @@ class ScheduleTest {
             assertTrue(p.text.length > 100)
         }
     }
+
+    @Test fun splitsSentencesButNotAbbreviations() {
+        val t = "Tapınak M.Ö. 660'ta kuruldu. 3. yüzyılda büyüdü! Bugün açık mı? Evet."
+        assertEquals(listOf("Tapınak M.Ö. 660'ta kuruldu.", "3. yüzyılda büyüdü!", "Bugün açık mı?", "Evet."), Schedule.sentences(t))
+    }
+
+    @Test fun paginatesByLength() {
+        val s = listOf("aaaa.", "bbbb.", "cccc.")
+        assertEquals(listOf("aaaa. bbbb.", "cccc."), Schedule.paginate(s) { it.length <= 11 })
+        assertEquals(listOf("aaaa. bbbb. cccc."), Schedule.paginate(s) { true })
+        assertEquals(null, Schedule.paginate(s) { it.length <= 3 })
+    }
+
+    @Test fun everyPlaceTextSplits() {
+        val json = listOf(File("src/main/assets/yerler.json"), File("app/src/main/assets/yerler.json")).firstOrNull { it.exists() } ?: return
+        val texts = Regex("\"metin\"\\s*:\\s*\"((?:[^\"\\\\]|\\\\.)*)\"").findAll(json.readText()).map { it.groupValues[1] }.toList()
+        assertTrue(texts.size >= 70)
+        for (t in texts) {
+            val parts = Schedule.sentences(t)
+            assertTrue(t, parts.isNotEmpty())
+            assertEquals(t.trim().replace(Regex("\\s+"), " "), parts.joinToString(" ").replace(Regex("\\s+"), " "))
+        }
+    }
 }
