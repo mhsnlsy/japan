@@ -1,0 +1,34 @@
+package com.muhsin.japonyaekrani
+
+import kotlin.random.Random
+
+/** Hangi yerin ne zaman gösterileceği. Saf hesap: test edilebilir, Android'e bağlı değil. */
+object Schedule {
+    /** Gösterim sırası: sırayla ya da kuruluma özgü sabit bir karışık sıra. */
+    fun order(count: Int, shuffled: Boolean, seed: Long): List<Int> {
+        val base = (0 until count).toList()
+        return if (shuffled) base.shuffled(Random(seed)) else base
+    }
+
+    /**
+     * Son değişimden bu yana geçen süreye göre sıradaki konumu bulur.
+     * Dönen çift: (yeni konum, bu konumun başladığı an). Saat geri alınmışsa yeni bir başlangıç sayılır.
+     */
+    fun advance(pos: Int, startedAt: Long, now: Long, intervalMs: Long, count: Int): Pair<Int, Long> {
+        if (count <= 0) return 0 to now
+        val safePos = ((pos % count) + count) % count
+        if (now < startedAt || intervalMs <= 0) return safePos to now
+        val steps = (now - startedAt) / intervalMs
+        val newPos = ((safePos + steps) % count).toInt()
+        return newPos to (startedAt + steps * intervalMs)
+    }
+
+    fun step(pos: Int, delta: Int, count: Int): Int =
+        if (count <= 0) 0 else (((pos + delta) % count) + count) % count
+
+    /** Gece karartması: başlangıç saatinden bitiş saatine (gece yarısını aşabilir). */
+    fun isNight(hour: Int, startHour: Int = 23, endHour: Int = 7): Boolean =
+        if (startHour == endHour) false
+        else if (startHour > endHour) hour >= startHour || hour < endHour
+        else hour in startHour until endHour
+}

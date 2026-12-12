@@ -1,0 +1,600 @@
+package com.muhsin.japonyaekrani
+
+import android.app.Activity
+import android.app.AlertDialog
+import android.content.Context
+import android.content.SharedPreferences
+import android.content.pm.ActivityInfo
+import android.content.res.Configuration
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import android.graphics.Color
+import android.graphics.Typeface
+import android.graphics.drawable.GradientDrawable
+import android.os.Build
+import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
+import android.text.TextUtils
+import android.util.TypedValue
+import android.view.GestureDetector
+import android.view.Gravity
+import android.view.MotionEvent
+import android.view.View
+import android.view.ViewGroup
+import android.view.WindowInsets
+import android.view.WindowInsetsController
+import android.view.WindowManager
+import android.widget.Button
+import android.widget.FrameLayout
+import android.widget.ImageView
+import android.widget.LinearLayout
+import android.widget.TextView
+import java.text.SimpleDateFormat
+import java.util.Calendar
+import java.util.Date
+import java.util.Locale
+import java.util.TimeZone
+import java.util.concurrent.Executors
+import kotlin.math.abs
+import kotlin.math.max
+import kotlin.math.min
+import kotlin.random.Random
+
+/**
+ * Masa üstü dijital çerçeve: Japonya'dan bir yerin fotoğrafı, kısa bilgisi, saat ve İstanbul hava durumu.
+ * Yer belirli aralıklarla (varsayılan 10 dk) değişir. Yatay ve dikey ekranda çalışır.
+ * Dokun: düğmeler. Sağa/sola kaydır: önceki/sonraki. Çift dokun: yalnız fotoğraf. Uzun bas: ayarlar.
+ */
+class MainActivity : Activity() {
+
+    private val tr = Locale("tr", "TR")
+    private val ui = Handler(Looper.getMainLooper())
+    private val io = Executors.newSingleThreadExecutor()
+    private lateinit var prefs: SharedPreferences
+
+    private var places: List<Place> = emptyList()
+    private var order: List<Int> = emptyList()
+    private var pos = 0
+    private var startedAt = 0L
+
+    private var weatherNow: Now? = null
+    private var weatherDays: Map<String, DayRange> = emptyMap()
+    private var nowFetchedAt = 0L
+    private var daysFetchedAt = 0L
+
+    private var night = false
+    private var photoOnly = false
+    private var safeLeft = 0
+    private var safeTop = 0
+    private var safeRight = 0
+    private var safeBottom = 0
+
+    // Görünümler
+    private lateinit var root: FrameLayout
+    private lateinit var photoFront: ImageView
+    private lateinit var photoBack: ImageView
+    private lateinit var shadeTop: View
+    private lateinit var shadeBottom: View
+    private lateinit var pad: FrameLayout
+    private lateinit var clock: TextView
+    private lateinit var dateLine: TextView
+    private lateinit var tokyoLine: TextView
+    private lateinit var wxBox: LinearLayout
+    private lateinit var wxTemp: TextView
+    private lateinit var wxLine: TextView
+    private lateinit var wxDays: TextView
+    private lateinit var card: LinearLayout
+    private lateinit var kicker: TextView
+    private lateinit var title: TextView
+    private lateinit var meta: TextView
+    private lateinit var body: TextView
+    private lateinit var credit: TextView
+    private lateinit var controls: LinearLayout
+    private lateinit var counter: TextView
+
+    private val tick = object : Runnable {
+        override fun run() {
+            onTick()
+            val now = System.currentTimeMillis()
+            ui.postDelayed(this, 60_000L - (now % 60_000L) + 50L)
+        }
+    }
+    private val shift = object : Runnable {
+        override fun run() {
+            // Piksel kaydırma: aynı pikseller saatlerce yanmasın (AMOLED ekran izi).
+            val r = dp(6f)
+            pad.translationX = Random.nextInt(-r, r + 1).toFloat()
+            pad.translationY = Random.nextInt(-r, r + 1).toFloat()
+            ui.postDelayed(this, 4 * 60_000L)
+        }
+    }
+    private val hideControls = Runnable { controls.animate().alpha(0f).withEndAction { controls.visibility = View.GONE }.setDuration(300).start() }
+
+    // ---------------------------------------------------------------- yaşam döngüsü
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        prefs = getSharedPreferences("ekran", Context.MODE_PRIVATE)
+        window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+        if (Build.VERSION.SDK_INT >= 27) setShowWhenLocked(true)
+        if (Build.VERSION.SDK_INT >= 28) {
+            window.attributes = window.attributes.apply {
+                layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES
+            }
+        }
+        places = runCatching { Places.parse(assets.open("yerler.json").bufferedReader().use { it.readText() }) }.getOrDefault(emptyList())
+        buildViews()
+        setContentView(root)
+        applyOrientationSetting()
+        rebuildOrder()
+        pos = prefs.getInt("pos", 0)
+        startedAt = prefs.getLong("startedAt", System.currentTimeMillis())
+        catchUp()
+        showPlace(animate = false)
+    }
+
+    override fun onResume() {
+        super.onResume()
+        hideSystemBars()
+        catchUp()
+        showPlace(animate = false)
+        ui.removeCallbacks(tick); ui.post(tick)
+        ui.removeCallbacks(shift); ui.postDelayed(shift, 4 * 60_000L)
+    }
+
+    override fun onPause() {
+        super.onPause()
+        ui.removeCallbacks(tick)
+        ui.removeCallbacks(shift)
+        save()
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        io.shutdownNow()
+    }
+
+    override fun onWindowFocusChanged(hasFocus: Boolean) {
+        super.onWindowFocusChanged(hasFocus)
+        if (hasFocus) hideSystemBars()
+    }
+
+    override fun onConfigurationChanged(newConfig: Configuration) {
+        super.onConfigurationChanged(newConfig)
+        layoutForOrientation()
+        loadPhoto(current(), animate = false)
+        renderWeather()
+    }
+
+    // ---------------------------------------------------------------- zamanlama
+
+    private fun intervalMs(): Long = prefs.getInt("intervalMin", 10).coerceAtLeast(1) * 60_000L
+
+    private fun rebuildOrder() {
+        var seed = prefs.getLong("seed", 0L)
+        if (seed == 0L) { seed = Random.nextLong(1, Long.MAX_VALUE); prefs.edit().putLong("seed", seed).apply() }
+        order = Schedule.order(places.size, prefs.getBoolean("shuffled", false), seed)
+    }
+
+    /** Uygulama kapalıyken ya da ekran arkadayken geçen süreyi telafi eder. */
+    private fun catchUp(): Boolean {
+        val (p, s) = Schedule.advance(pos, startedAt, System.currentTimeMillis(), intervalMs(), order.size)
+        val changed = p != pos
+        pos = p; startedAt = s
+        if (changed) save()
+        return changed
+    }
+
+    private fun save() { prefs.edit().putInt("pos", pos).putLong("startedAt", startedAt).apply() }
+
+    private fun onTick() {
+        if (catchUp()) showPlace(animate = true)
+        renderClock()
+        val now = System.currentTimeMillis()
+        if (prefs.getBoolean("weather", true)) {
+            if (now - nowFetchedAt > 10 * 60_000L) refreshNow()
+            if (now - daysFetchedAt > 60 * 60_000L) refreshDays()
+        }
+        val n = prefs.getBoolean("nightDim", true) && Schedule.isNight(Calendar.getInstance().get(Calendar.HOUR_OF_DAY))
+        if (n != night) { night = n; applyNight() }
+    }
+
+    private fun go(delta: Int) {
+        if (order.isEmpty()) return
+        pos = Schedule.step(pos, delta, order.size)
+        startedAt = System.currentTimeMillis() // elle seçilen yer de tam aralık kadar ekranda kalsın
+        save()
+        showPlace(animate = true)
+    }
+
+    private fun current(): Place? = if (order.isEmpty()) null else places[order[pos]]
+
+    // ---------------------------------------------------------------- görünüm
+
+    private fun buildViews() {
+        root = FrameLayout(this).apply { setBackgroundColor(Color.BLACK) }
+        photoBack = photoView(); photoFront = photoView()
+        root.addView(photoBack); root.addView(photoFront)
+
+        shadeTop = View(this).apply {
+            background = GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, intArrayOf(0xB3000000.toInt(), 0x00000000))
+        }
+        shadeBottom = View(this).apply {
+            background = GradientDrawable(GradientDrawable.Orientation.BOTTOM_TOP, intArrayOf(0xE6000000.toInt(), 0x99000000.toInt(), 0x00000000))
+        }
+        root.addView(shadeTop, FrameLayout.LayoutParams(-1, 0, Gravity.TOP))
+        root.addView(shadeBottom, FrameLayout.LayoutParams(-1, 0, Gravity.BOTTOM))
+
+        pad = FrameLayout(this)
+        root.addView(pad, FrameLayout.LayoutParams(-1, -1))
+
+        // Sol üst: saat
+        val clockBox = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        clock = text(64f, Color.WHITE, bold = false).apply { typeface = Typeface.create("sans-serif-light", Typeface.NORMAL); includeFontPadding = false }
+        dateLine = text(17f, 0xE6FFFFFF.toInt())
+        tokyoLine = text(15f, 0xB3FFFFFF.toInt())
+        clockBox.addView(clock); clockBox.addView(dateLine); clockBox.addView(tokyoLine)
+        pad.addView(clockBox, FrameLayout.LayoutParams(-2, -2, Gravity.TOP or Gravity.START))
+
+        // Sağ üst: hava
+        wxBox = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; gravity = Gravity.END }
+        wxTemp = text(44f, Color.WHITE).apply { typeface = Typeface.create("sans-serif-light", Typeface.NORMAL); includeFontPadding = false; gravity = Gravity.END }
+        wxLine = text(15f, 0xE6FFFFFF.toInt()).apply { gravity = Gravity.END }
+        wxDays = text(15f, 0xCCFFFFFF.toInt()).apply { gravity = Gravity.END }
+        wxBox.addView(wxTemp); wxBox.addView(wxLine); wxBox.addView(wxDays)
+        wxBox.visibility = View.GONE
+        pad.addView(wxBox, FrameLayout.LayoutParams(-2, -2, Gravity.TOP or Gravity.END))
+
+        // Alt: yer kartı
+        card = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        kicker = text(13f, 0xFFF4B6B6.toInt(), bold = true).apply { letterSpacing = 0.14f; isAllCaps = true }
+        title = text(38f, Color.WHITE, bold = true).apply { typeface = Typeface.create(Typeface.SERIF, Typeface.BOLD); setLineSpacing(0f, 1.02f) }
+        meta = text(17f, 0xE6FFFFFF.toInt())
+        body = text(18f, 0xF2FFFFFF.toInt()).apply { setLineSpacing(0f, 1.25f) }
+        card.addView(kicker)
+        card.addView(title, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(2f) })
+        card.addView(meta, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(2f) })
+        card.addView(body, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(10f) })
+        pad.addView(card, FrameLayout.LayoutParams(-1, -2, Gravity.BOTTOM or Gravity.START))
+
+        credit = text(11f, 0x99FFFFFF.toInt()).apply { maxLines = 1; ellipsize = TextUtils.TruncateAt.END; gravity = Gravity.END }
+        pad.addView(credit, FrameLayout.LayoutParams(-2, -2, Gravity.BOTTOM or Gravity.END))
+
+        // Üst orta: düğmeler (dokununca görünür)
+        controls = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
+            background = GradientDrawable().apply { setColor(0xCC111111.toInt()); cornerRadius = dp(24f).toFloat() }
+            setPadding(dp(8f), dp(4f), dp(8f), dp(4f))
+            visibility = View.GONE
+            alpha = 0f
+        }
+        counter = text(14f, 0xCCFFFFFF.toInt()).apply { setPadding(dp(10f), 0, dp(10f), 0) }
+        controls.addView(button("‹ Önceki") { go(-1); pokeControls() })
+        controls.addView(counter)
+        controls.addView(button("Sonraki ›") { go(1); pokeControls() })
+        controls.addView(button("Ayarlar") { openSettings() })
+        pad.addView(controls, FrameLayout.LayoutParams(-2, -2, Gravity.TOP or Gravity.CENTER_HORIZONTAL))
+
+        val detector = GestureDetector(this, object : GestureDetector.SimpleOnGestureListener() {
+            override fun onDown(e: MotionEvent) = true
+            override fun onSingleTapConfirmed(e: MotionEvent): Boolean { toggleControls(); return true }
+            override fun onDoubleTap(e: MotionEvent): Boolean { photoOnly = !photoOnly; applyNight(); return true }
+            override fun onLongPress(e: MotionEvent) { openSettings() }
+            override fun onFling(e1: MotionEvent?, e2: MotionEvent, vx: Float, vy: Float): Boolean {
+                val start = e1 ?: return false
+                val dx = e2.x - start.x
+                if (abs(dx) > dp(60f) && abs(dx) > abs(e2.y - start.y)) { go(if (dx < 0) 1 else -1); return true }
+                return false
+            }
+        })
+        root.setOnTouchListener { _, ev -> detector.onTouchEvent(ev) }
+
+        root.setOnApplyWindowInsetsListener { _, insets ->
+            val cut = if (Build.VERSION.SDK_INT >= 28) insets.displayCutout else null
+            safeLeft = cut?.safeInsetLeft ?: 0; safeTop = cut?.safeInsetTop ?: 0
+            safeRight = cut?.safeInsetRight ?: 0; safeBottom = cut?.safeInsetBottom ?: 0
+            layoutForOrientation()
+            insets
+        }
+        layoutForOrientation()
+    }
+
+    private fun photoView() = ImageView(this).apply {
+        scaleType = ImageView.ScaleType.CENTER_CROP
+        layoutParams = FrameLayout.LayoutParams(-1, -1)
+    }
+
+    private fun text(sp: Float, color: Int, bold: Boolean = false) = TextView(this).apply {
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, sp)
+        setTextColor(color)
+        if (bold) setTypeface(typeface, Typeface.BOLD)
+        setShadowLayer(dp(4f).toFloat(), 0f, dp(1f).toFloat(), 0xCC000000.toInt())
+    }
+
+    private fun button(label: String, action: () -> Unit) = Button(this).apply {
+        text = label
+        isAllCaps = false
+        setTextColor(Color.WHITE)
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+        background = null
+        setOnClickListener { action() }
+    }
+
+    private fun isLandscape() = resources.configuration.orientation == Configuration.ORIENTATION_LANDSCAPE
+
+    /** Yatayda kart sol altta dar bir sütun, dikeyde tam genişlik; yazı boyutları ekrana göre. */
+    private fun layoutForOrientation() {
+        val land = isLandscape()
+        val m = dp(if (land) 26f else 20f)
+        pad.setPadding(m + safeLeft, m + safeTop, m + safeRight, dp(16f) + safeBottom)
+
+        val dm = resources.displayMetrics
+        val big = min(dm.widthPixels, dm.heightPixels) / dm.density >= 600 // tablet
+
+        clock.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (big) 84f else if (land) 58f else 62f)
+        wxTemp.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (big) 56f else if (land) 40f else 44f)
+        title.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (big) 48f else if (land) 32f else 34f)
+        meta.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (big) 20f else 16f)
+
+        val cardLp = card.layoutParams as FrameLayout.LayoutParams
+        cardLp.width = if (land) (dm.widthPixels * 0.58f).toInt().coerceAtMost(dp(820f)) else ViewGroup.LayoutParams.MATCH_PARENT
+        cardLp.bottomMargin = dp(22f)
+        card.layoutParams = cardLp
+        val creditLp = credit.layoutParams as FrameLayout.LayoutParams
+        creditLp.width = if (land) (dm.widthPixels * 0.36f).toInt() else ViewGroup.LayoutParams.MATCH_PARENT
+        credit.layoutParams = creditLp
+
+        root.post {
+            val h = root.height.takeIf { it > 0 } ?: dm.heightPixels
+            shadeTop.layoutParams = (shadeTop.layoutParams as FrameLayout.LayoutParams).apply { height = (h * 0.34f).toInt() }
+            shadeBottom.layoutParams = (shadeBottom.layoutParams as FrameLayout.LayoutParams).apply { height = (h * if (land) 0.75f else 0.62f).toInt() }
+            fitBody()
+        }
+    }
+
+    /** Uzun metin kartı saatin üstüne taşırmasın: sığana kadar gövde yazısını küçült. */
+    private fun fitBody() {
+        val dm = resources.displayMetrics
+        val big = min(dm.widthPixels, dm.heightPixels) / dm.density >= 600
+        var sp = if (big) 24f else if (isLandscape()) 17f else 18f
+        val cardWidth = if (isLandscape()) (card.layoutParams.width) else (pad.width - pad.paddingLeft - pad.paddingRight)
+        if (cardWidth <= 0 || pad.height <= 0) return
+        val topBlock = max(clock.height + dateLine.height + tokyoLine.height, if (wxBox.visibility == View.VISIBLE) wxBox.height else 0)
+        val available = pad.height - pad.paddingTop - pad.paddingBottom - topBlock - dp(28f) - (card.layoutParams as FrameLayout.LayoutParams).bottomMargin
+        while (true) {
+            body.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp)
+            card.measure(View.MeasureSpec.makeMeasureSpec(cardWidth, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED))
+            if (card.measuredHeight <= available || sp <= 12f) break
+            sp -= 0.5f
+        }
+    }
+
+    private fun showPlace(animate: Boolean) {
+        val p = current()
+        if (p == null) {
+            title.text = "Liste boş"
+            return
+        }
+        kicker.text = "Japonya · ${p.where}"
+        title.text = p.name
+        meta.text = listOf(p.nameJa, p.year).filter { it.isNotBlank() }.joinToString("  ·  ")
+        body.text = p.text
+        credit.text = p.photo?.let { "Fotoğraf: ${it.author} · ${it.license} · Wikimedia Commons" } ?: ""
+        counter.text = "${pos + 1}/${order.size}"
+        loadPhoto(p, animate)
+        if (animate) {
+            card.alpha = 0f
+            card.animate().alpha(if (night || photoOnly) 0f else 1f).setDuration(900).start()
+        }
+        root.post { fitBody() }
+    }
+
+    private fun loadPhoto(p: Place?, animate: Boolean) {
+        val asset = p?.photo?.asset ?: return
+        val dm = resources.displayMetrics
+        val targetW = dm.widthPixels; val targetH = dm.heightPixels
+        io.execute {
+            val bmp = runCatching { decode(asset, targetW, targetH) }.getOrNull()
+            ui.post {
+                if (bmp == null || current()?.photo?.asset != asset) return@post
+                val level = if (night) 0.22f else 1f
+                photoFront.animate().cancel()
+                if (!animate) {
+                    photoFront.setImageBitmap(bmp)
+                    photoFront.alpha = level
+                    photoBack.setImageDrawable(null)
+                    return@post
+                }
+                // Çapraz geçiş: eski resim alttaki görünüme kopyalanır, yeni resim üstte belirir.
+                photoBack.setImageDrawable(photoFront.drawable)
+                photoBack.alpha = level
+                photoFront.setImageBitmap(bmp)
+                photoFront.alpha = 0f
+                photoFront.animate().alpha(level).setDuration(1400).withEndAction { photoBack.setImageDrawable(null) }.start()
+            }
+        }
+    }
+
+    private fun decode(asset: String, reqW: Int, reqH: Int): Bitmap? {
+        val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+        assets.open(asset).use { BitmapFactory.decodeStream(it, null, bounds) }
+        var sample = 1
+        while (bounds.outWidth / (sample * 2) >= reqW && bounds.outHeight / (sample * 2) >= reqH) sample *= 2
+        val opts = BitmapFactory.Options().apply { inSampleSize = sample; inPreferredConfig = Bitmap.Config.ARGB_8888 }
+        return assets.open(asset).use { BitmapFactory.decodeStream(it, null, opts) }
+    }
+
+    private fun renderClock() {
+        val now = Date()
+        clock.text = SimpleDateFormat("HH:mm", tr).format(now)
+        dateLine.text = SimpleDateFormat("d MMMM EEEE", tr).format(now)
+        tokyoLine.text = "Tokyo " + SimpleDateFormat("HH:mm", tr).apply { timeZone = TimeZone.getTimeZone("Asia/Tokyo") }.format(now)
+    }
+
+    // ---------------------------------------------------------------- hava
+
+    private fun dayKeys(): List<String> {
+        val f = SimpleDateFormat("yyyy-MM-dd", Locale.US).apply { timeZone = TimeZone.getTimeZone("Europe/Istanbul") }
+        val now = System.currentTimeMillis()
+        return listOf(f.format(Date(now)), f.format(Date(now + 86_400_000L)))
+    }
+
+    private fun refreshNow() {
+        nowFetchedAt = System.currentTimeMillis()
+        io.execute {
+            val n = Weather.fetchNow()
+            ui.post { if (n != null) weatherNow = n; renderWeather() }
+        }
+    }
+
+    private fun refreshDays() {
+        daysFetchedAt = System.currentTimeMillis()
+        val keys = dayKeys()
+        io.execute {
+            val d = Weather.fetchDays(keys)
+            ui.post { if (d.isNotEmpty()) weatherDays = d; renderWeather() }
+        }
+    }
+
+    private fun renderWeather() {
+        val n = weatherNow
+        if (!prefs.getBoolean("weather", true) || (n == null && weatherDays.isEmpty())) {
+            wxBox.visibility = View.GONE
+            return
+        }
+        wxBox.visibility = View.VISIBLE
+        wxTemp.text = n?.let { Weather.deg(it.temp) } ?: ""
+        wxTemp.visibility = if (n == null) View.GONE else View.VISIBLE
+        val parts = mutableListOf("İstanbul")
+        n?.feels?.let { parts += "Hissedilen ${Weather.deg(it)}" }
+        n?.humidity?.let { parts += "Nem %${Math.round(it)}" }
+        if (n != null && !n.live) parts += "eski veri"
+        wxLine.text = parts.joinToString(" · ")
+        val keys = dayKeys()
+        val days = listOfNotNull(
+            weatherDays[keys[0]]?.let { "Bugün ${Weather.deg(it.min)} / ${Weather.deg(it.max)}" },
+            if (isLandscape() || resources.displayMetrics.widthPixels / resources.displayMetrics.density >= 380)
+                weatherDays[keys[1]]?.let { "Yarın ${Weather.deg(it.min)} / ${Weather.deg(it.max)}" } else null,
+        )
+        wxDays.text = days.joinToString(" · ")
+        wxDays.visibility = if (days.isEmpty()) View.GONE else View.VISIBLE
+        root.post { fitBody() }
+    }
+
+    // ---------------------------------------------------------------- gece, düğmeler, ayarlar
+
+    private fun applyNight() {
+        val hideText = night || photoOnly
+        card.animate().alpha(if (hideText) 0f else 1f).setDuration(600).start()
+        credit.animate().alpha(if (hideText) 0f else 1f).setDuration(600).start()
+        photoFront.animate().cancel()
+        photoBack.setImageDrawable(null)
+        photoFront.animate().alpha(if (night) 0.22f else 1f).setDuration(1500).start()
+        shadeBottom.animate().alpha(if (photoOnly && !night) 0.35f else 1f).setDuration(600).start()
+        val top = if (night) 0.5f else 1f
+        clock.alpha = top; dateLine.alpha = top; tokyoLine.alpha = top; wxBox.alpha = top
+        // Gece ekran parlaklığını da en aza indir (yalnız bu uygulama açıkken geçerli).
+        window.attributes = window.attributes.apply {
+            screenBrightness = if (night) 0.02f else WindowManager.LayoutParams.BRIGHTNESS_OVERRIDE_NONE
+        }
+    }
+
+    private fun toggleControls() {
+        if (controls.visibility == View.VISIBLE) { ui.removeCallbacks(hideControls); hideControls.run(); return }
+        controls.visibility = View.VISIBLE
+        controls.animate().alpha(1f).setDuration(200).start()
+        pokeControls()
+    }
+
+    private fun pokeControls() {
+        ui.removeCallbacks(hideControls)
+        ui.postDelayed(hideControls, 6_000L)
+    }
+
+    private fun openSettings() {
+        ui.removeCallbacks(hideControls)
+        val intervals = intArrayOf(5, 10, 15, 30, 60)
+        val interval = prefs.getInt("intervalMin", 10)
+        val orient = prefs.getString("orientation", "auto")
+        val orientLabel = mapOf("auto" to "Otomatik", "land" to "Yatay", "port" to "Dikey")[orient] ?: "Otomatik"
+        val items = arrayOf(
+            "Değişim aralığı: $interval dakika",
+            "Sıra: " + if (prefs.getBoolean("shuffled", false)) "Karışık" else "Listedeki sırayla",
+            "Gece karartması (23:00–07:00): " + if (prefs.getBoolean("nightDim", true)) "Açık" else "Kapalı",
+            "Hava durumu: " + if (prefs.getBoolean("weather", true)) "Açık" else "Kapalı",
+            "Ekran yönü: $orientLabel",
+            "Fotoğrafın Commons sayfası",
+        )
+        AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+            .setTitle("Japonya Ekranı · sürüm " + packageManager.getPackageInfo(packageName, 0).versionName)
+            .setItems(items) { _, which ->
+                when (which) {
+                    0 -> AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                        .setTitle("Değişim aralığı")
+                        .setSingleChoiceItems(intervals.map { "$it dakika" }.toTypedArray(), intervals.indexOf(interval).coerceAtLeast(0)) { d, i ->
+                            prefs.edit().putInt("intervalMin", intervals[i]).apply()
+                            startedAt = System.currentTimeMillis(); save(); d.dismiss()
+                        }.show()
+                    1 -> {
+                        val cur = order.getOrNull(pos)
+                        prefs.edit().putBoolean("shuffled", !prefs.getBoolean("shuffled", false)).apply()
+                        rebuildOrder()
+                        pos = cur?.let { order.indexOf(it) }?.coerceAtLeast(0) ?: 0
+                        save(); showPlace(animate = false)
+                    }
+                    2 -> {
+                        prefs.edit().putBoolean("nightDim", !prefs.getBoolean("nightDim", true)).apply()
+                        night = prefs.getBoolean("nightDim", true) && Schedule.isNight(Calendar.getInstance().get(Calendar.HOUR_OF_DAY))
+                        applyNight()
+                    }
+                    3 -> {
+                        prefs.edit().putBoolean("weather", !prefs.getBoolean("weather", true)).apply()
+                        nowFetchedAt = 0; daysFetchedAt = 0
+                        renderWeather(); onTick()
+                    }
+                    4 -> {
+                        val keys = arrayOf("auto", "land", "port")
+                        AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                            .setTitle("Ekran yönü")
+                            .setSingleChoiceItems(arrayOf("Otomatik (telefonu çevirince döner)", "Hep yatay", "Hep dikey"), keys.indexOf(orient).coerceAtLeast(0)) { d, i ->
+                                prefs.edit().putString("orientation", keys[i]).apply()
+                                applyOrientationSetting(); d.dismiss()
+                            }.show()
+                    }
+                    5 -> current()?.photo?.page?.takeIf { it.startsWith("https://commons.wikimedia.org/") }?.let {
+                        runCatching { startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(it))) }
+                    }
+                }
+            }
+            .setNegativeButton("Kapat", null)
+            .setOnDismissListener { hideSystemBars() }
+            .show()
+    }
+
+    private fun applyOrientationSetting() {
+        requestedOrientation = when (prefs.getString("orientation", "auto")) {
+            "land" -> ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+            "port" -> ActivityInfo.SCREEN_ORIENTATION_SENSOR_PORTRAIT
+            else -> ActivityInfo.SCREEN_ORIENTATION_FULL_SENSOR
+        }
+    }
+
+    private fun hideSystemBars() {
+        if (Build.VERSION.SDK_INT >= 30) {
+            window.setDecorFitsSystemWindows(false)
+            window.insetsController?.let {
+                it.hide(WindowInsets.Type.statusBars() or WindowInsets.Type.navigationBars())
+                it.systemBarsBehavior = WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+            }
+        } else {
+            @Suppress("DEPRECATION")
+            window.decorView.systemUiVisibility = (View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY or View.SYSTEM_UI_FLAG_FULLSCREEN
+                or View.SYSTEM_UI_FLAG_HIDE_NAVIGATION or View.SYSTEM_UI_FLAG_LAYOUT_STABLE
+                or View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN or View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION)
+        }
+    }
+
+    private fun dp(v: Float): Int = TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, v, resources.displayMetrics).toInt()
+}

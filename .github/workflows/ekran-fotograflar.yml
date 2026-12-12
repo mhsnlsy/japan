@@ -1,0 +1,62 @@
+name: Japonya Ekranı fotoğrafları
+
+# ekran/data/yerler.json değişince (main dışındaki dallarda) her yer için özgür lisanslı
+# fotoğrafı Wikimedia Commons'tan bulur, küçültür ve uygulamanın içine koyar.
+on:
+  push:
+    branches-ignore: [main]
+    paths:
+      - "ekran/data/**"
+      - "ekran/scripts/**"
+      - ".github/workflows/ekran-fotograflar.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ekran-foto-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  foto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Fotoğrafları bul ve indir
+        run: node ekran/scripts/fotograflari_bul.mjs
+      - name: Küçült (en fazla 1920 piksel) ve uygulamaya koy
+        run: |
+          set -euo pipefail
+          out=ekran/app/src/main/assets/foto
+          mkdir -p "$out"
+          ids=$(python3 -c "import json;print(' '.join(p['id'] for p in json.load(open('ekran/app/src/main/assets/yerler.json')) if p.get('foto')))")
+          for f in "$out"/*.jpg; do
+            [ -e "$f" ] || continue
+            id=$(basename "$f" .jpg)
+            case " $ids " in *" $id "*) ;; *) git rm -q --cached "$f" 2>/dev/null || true; rm -f "$f";; esac
+          done
+          for id in $ids; do
+            convert "ekran/build-foto/$id.jpg" -auto-orient -resize '1920x1920>' -strip -interlace JPEG -quality 80 "$out/$id.jpg"
+          done
+          du -sh "$out"
+      - name: Kontrol için küçük resim tablosu
+        run: |
+          mkdir -p kontrol
+          montage ekran/app/src/main/assets/foto/*.jpg -label '%t' -geometry 300x200+4+4 -tile 8x -background '#222' -fill white kontrol/temas.jpg || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ekran-foto-kontrol
+          path: kontrol/temas.jpg
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Depoya kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A ekran/app/src/main/assets
+          if git diff --cached --quiet; then echo "Değişiklik yok."; else git commit -m "Japonya Ekranı: fotoğrafları güncelle" && git push; fi
