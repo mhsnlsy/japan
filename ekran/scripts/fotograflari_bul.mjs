@@ -177,6 +177,7 @@ for (const p of places) {
     const pool = candInfo.filter(i => usable(i, false)).sort((a, b) => cscore(b) - cscore(a));
     const list = [...new Set([...ordered, ...pool.map(i => i.title)])].slice(0, 20);
     adaylar[p.id] = list;
+    console.log(p.id + ": kategori " + fromCat.length + ", arama " + fromSearch.length + ", uygun " + pool.length + " (" + (cat || "-") + ")");
     mkdirSync(RAW + "/aday/" + p.id, { recursive: true });
     for (let k = 0; k < list.length; k++) {
       const u = "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(list[k].replace(/^File:/, "")) + "?width=330";
