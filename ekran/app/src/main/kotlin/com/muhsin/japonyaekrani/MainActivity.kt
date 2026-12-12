@@ -437,7 +437,7 @@ class MainActivity : Activity() {
             sp -= 1f // tek cümle bile sığmıyor: biraz daha küçült
         }
         body.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp)
-        bodyPages = pages
+        bodyPages = pages ?: listOf(p.text)
         renderBody()
     }
 
