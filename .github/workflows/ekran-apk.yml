@@ -1,0 +1,67 @@
+name: Japonya Ekranı APK
+
+on:
+  push:
+    paths:
+      - "ekran/**"
+      - ".github/workflows/ekran-apk.yml"
+  pull_request:
+    paths:
+      - "ekran/**"
+      - ".github/workflows/ekran-apk.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ekran-apk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Test, derle ve yayınla
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.13"
+
+      - name: Birim testleri
+        working-directory: ekran
+        run: gradle --no-daemon :app:testDebugUnitTest
+
+      - name: APK derle
+        working-directory: ekran
+        run: |
+          gradle --no-daemon :app:assembleDebug
+          cp app/build/outputs/apk/debug/app-debug.apk Japonya-Ekrani.apk
+          ls -la Japonya-Ekrani.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Japonya-Ekrani-APK
+          path: ekran/Japonya-Ekrani.apk
+          if-no-files-found: error
+          retention-days: 30
+
+      # Sabit indirme bağlantısı: telefondan GitHub'a giriş yapmadan indirilebilir. Yalnız main'den güncellenir.
+      - name: Son sürümü yayınla
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release delete ekran-latest --yes --cleanup-tag --repo "$GITHUB_REPOSITORY" || true
+          gh release create ekran-latest ekran/Japonya-Ekrani.apk \
+            --repo "$GITHUB_REPOSITORY" \
+            --target "$GITHUB_SHA" \
+            --title "Japonya Ekranı (son sürüm)" \
+            --notes "Telefonu masa üstü dijital çerçeveye çeviren Android uygulaması: Japonya'dan 50 yer, fotoğraf ve kısa bilgiyle, belirli aralıklarla (varsayılan 10 dakika) değişir. Kurulum: ekran/README.md"
+          echo "APK: https://github.com/$GITHUB_REPOSITORY/releases/download/ekran-latest/Japonya-Ekrani.apk"

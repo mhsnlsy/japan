@@ -1,0 +1,752 @@
+[
+ {
+  "id": "fuji",
+  "ad": "Fuji Dağı",
+  "ja": "富士山",
+  "yer": "Shizuoka ve Yamanashi",
+  "yil": "Son patlama 1707",
+  "metin": "3.776 metreyle Japonya'nın en yüksek dağı olan Fuji, simetrik konisiyle ülkenin simgesidir. Son kez 1707'deki Hoei patlamasıyla püskürdü; o gün düşen kül Edo'ya, bugünkü Tokyo'ya kadar ulaştı. Yüzyıllardır kutsal sayılan dağ, Hokusai'nin ünlü baskı dizilerine ilham verdi ve 2013'te bir kültür mirası olarak UNESCO listesine girdi.",
+  "foto": {
+   "dosya": "foto/fuji.jpg",
+   "commons": "File:View of Mount Fuji from Ōwakudani 20211202.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+   "yazar": "Suicasmo",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "kinkakuji",
+  "ad": "Kinkakuji (Altın Köşk)",
+  "ja": "金閣寺",
+  "yer": "Kyoto",
+  "yil": "1397",
+  "metin": "Şogun Ashikaga Yoshimitsu, 1397'de satın aldığı köşkü emeklilik konutu yaptı; ölümünden sonra köşk bir Zen tapınağına dönüştü. Üst iki katı altın varakla kaplıdır. 1950'de genç bir keşiş tarafından yakıldı; bu olay Mishima'nın Altın Köşk romanına konu oldu. Bugünkü yapı 1955'te aslına uygun olarak yeniden inşa edildi.",
+  "foto": {
+   "dosya": "foto/kinkakuji.jpg",
+   "commons": "File:Golden Pavilion Kinkaku-ji water mirror 2024.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg",
+   "yazar": "Nacaru",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "sensoji",
+  "ad": "Sensoji",
+  "ja": "浅草寺",
+  "yer": "Tokyo, Asakusa",
+  "yil": "645",
+  "metin": "Rivayete göre 628'de iki balıkçı kardeş Sumida Nehri'nde ağlarına takılan küçük bir Kannon heykeli buldu; tapınak bu heykel için kuruldu ve geleneğe göre 645'te bugünkü hâlini aldı. Tokyo'nun en eski tapınağıdır. Dev kırmızı fenerli Kaminarimon kapısından ana salona Nakamise alışveriş yolu uzanır. Ana salon 1945 bombardımanında yandı ve 1958'de yeniden yapıldı.",
+  "foto": {
+   "dosya": "foto/sensoji.jpg",
+   "commons": "File:Sensoji 2023.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Sensoji_2023.jpg",
+   "yazar": "Akonnchiroll",
+   "lisans": "CC0"
+  }
+ },
+ {
+  "id": "himeji",
+  "ad": "Himeji Kalesi",
+  "ja": "姫路城",
+  "yer": "Himeji, Hyogo",
+  "yil": "1609",
+  "metin": "Beyaz sıvalı duvarları yüzünden Beyaz Balıkçıl Kalesi diye anılır. Bugünkü biçimini 1609'da Ikeda Terumasa'nın genişletmesiyle aldı. Savaşlardan, depremlerden ve İkinci Dünya Savaşı bombardımanından büyük ölçüde zarar görmeden çıktı; özgün iç kalesini koruyan on iki Japon kalesinin en büyüğüdür. 1993'te Japonya'nın ilk UNESCO mirasları arasına girdi.",
+  "foto": {
+   "dosya": "foto/himeji.jpg",
+   "commons": "File:Himeji castle in may 2015.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg",
+   "yazar": "Nikos Kitsakis",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "todaiji",
+  "ad": "Todaiji",
+  "ja": "東大寺",
+  "yer": "Nara",
+  "yil": "752",
+  "metin": "İmparator Shomu, salgın ve kıtlıklarla sarsılan ülkeyi Budizm'le korumak için bu \"Büyük Doğu Tapınağı\"nı kurdurdu. İçindeki yaklaşık 15 metrelik bronz Büyük Buda, 752'de görkemli bir törenle kutsandı. Heykelin salonu iki kez yandı; bugünkü salon 1709'da, öncekinin üçte ikisi genişliğinde yapıldı ve yine de dünyanın en büyük ahşap yapılarından biridir.",
+  "foto": {
+   "dosya": "foto/todaiji.jpg",
+   "commons": "File:Tōdai-ji Kon-dō.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:T%C5%8Ddai-ji_Kon-d%C5%8D.jpg",
+   "yazar": "Wiiii",
+   "lisans": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "itsukushima",
+  "ad": "Itsukushima Tapınağı",
+  "ja": "嚴島神社",
+  "yer": "Miyajima, Hiroshima",
+  "yil": "1168",
+  "metin": "Geleneğe göre 593'te kurulan Şinto tapınağı, bugünkü düzenini 1168'de güçlü komutan Taira no Kiyomori'nin desteğiyle aldı. Salonları denizin üstünde kazıklara oturur; met olduğunda tapınak suyun üzerinde yüzüyor gibi görünür. Sudaki yaklaşık 16 metrelik büyük torii kapısı 1875'ten kalmadır ve zemine gömülü değildir, kendi ağırlığıyla durur.",
+  "foto": {
+   "dosya": "foto/itsukushima.jpg",
+   "commons": "File:海上なる厳島神社の鳥居.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E4%B8%8A%E3%81%AA%E3%82%8B%E5%8E%B3%E5%B3%B6%E7%A5%9E%E7%A4%BE%E3%81%AE%E9%B3%A5%E5%B1%85.jpg",
+   "yazar": "加茂川の民2",
+   "lisans": "CC0"
+  }
+ },
+ {
+  "id": "skytree",
+  "ad": "Tokyo Skytree",
+  "ja": "東京スカイツリー",
+  "yer": "Tokyo, Sumida",
+  "yil": "2012",
+  "metin": "2012'de açılan yayın kulesi 634 metre yüksekliğindedir ve dünyanın en yüksek kulesidir. Sayının okunuşu Japoncada Tokyo çevresinin eski adı olan Musashi'yi çağrıştırır. Depreme karşı, beş katlı ahşap pagodalardan esinlenen ve shinbashira denen merkezi bir beton sütun tasarımı kullanılır. 350 ve 450 metrede iki seyir katı vardır.",
+  "foto": {
+   "dosya": "foto/skytree.jpg",
+   "commons": "File:Tokyo Skytree 2014 Ⅲ.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_2014_%E2%85%A2.jpg",
+   "yazar": "Kakidai",
+   "lisans": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "fushimi-inari",
+  "ad": "Fushimi Inari Taisha",
+  "ja": "伏見稲荷大社",
+  "yer": "Kyoto",
+  "yil": "711",
+  "metin": "Pirinç ve bereket kamisi Inari'ye adanan binlerce tapınağın merkezidir; kuruluşu 711'e dayanır. Inari Dağı'na tırmanan patikalar, işletmelerin ve ailelerin bağışladığı binlerce turuncu torii kapısıyla bir tünele dönüşür. Her kapının arkasında bağışçının adı ve tarihi yazar. Tapınakta sık görülen tilki heykelleri Inari'nin habercileri sayılır.",
+  "foto": {
+   "dosya": "foto/fushimi-inari.jpg",
+   "commons": "File:Torii path with lantern at Fushimi Inari Taisha Shrine, Kyoto, Japan.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg",
+   "yazar": "Basile Morin",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "matsumoto",
+  "ad": "Matsumoto Kalesi",
+  "ja": "松本城",
+  "yer": "Matsumoto, Nagano",
+  "yil": "1590'lar",
+  "metin": "Siyah ahşap kaplaması yüzünden Karga Kalesi diye anılır. Beş katlı iç kalesi 1590'larda inşa edildi ve özgün hâliyle duran en eski iç kalelerden biridir. Ova üzerinde, düz zemine kurulmuş nadir kalelerdendir; savunmasını hendeklere ve duvarlara dayandırır. 1630'larda barış döneminin rahatlığını yansıtan bir ay seyir köşkü eklendi. Ulusal Hazine'dir.",
+  "foto": {
+   "dosya": "foto/matsumoto.jpg",
+   "commons": "File:Matsumoto Castle Keep Tower.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Matsumoto_Castle_Keep_Tower.jpg",
+   "yazar": "Lightning toothed whale ( 稲妻ノ歯鯨 ) This photo was taken with Canon EOS 500D",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "horyuji",
+  "ad": "Horyuji",
+  "ja": "法隆寺",
+  "yer": "Ikaruga, Nara",
+  "yil": "607",
+  "metin": "607'de Prens Shotoku tarafından kurulan tapınağın ana salonu ve beş katlı pagodası, dünyada ayakta kalan en eski ahşap yapılar arasında sayılır. Tapınak 670'te yandı ve 7. yüzyılın sonunda yeniden yapıldı; bugünkü yapılar o dönemden kalmadır. Japon Budizminin ilk dönemine ait heykel ve resimleri barındırır. 1993'te Japonya'nın ilk UNESCO mirasları arasına girdi.",
+  "foto": {
+   "dosya": "foto/horyuji.jpg",
+   "commons": "File:Horyu-ji11s3200.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Horyu-ji11s3200.jpg",
+   "yazar": "663highland",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "genbaku",
+  "ad": "Hiroşima Barış Anıtı (Atom Bombası Kubbesi)",
+  "ja": "原爆ドーム",
+  "yer": "Hiroşima",
+  "yil": "1915",
+  "metin": "Çek mimar Jan Letzel'in tasarladığı bina 1915'te Hiroşima Sanayi Teşvik Salonu olarak açıldı. 6 Ağustos 1945 sabahı atom bombası hemen hemen tepesinde patladı; içindeki herkes öldü ama duvarlarının bir bölümü ve kubbe iskeleti ayakta kaldı. Kalıntı, olduğu gibi korunarak barış ve nükleer silahsızlanma simgesine dönüştü. 1996'da UNESCO listesine girdi.",
+  "foto": {
+   "dosya": "foto/genbaku.jpg",
+   "commons": "File:Genbaku Dome04-r.JPG",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Genbaku_Dome04-r.JPG",
+   "yazar": "Oilstreet",
+   "lisans": "CC BY 2.5"
+  }
+ },
+ {
+  "id": "kiyomizu",
+  "ad": "Kiyomizu-dera",
+  "ja": "清水寺",
+  "yer": "Kyoto",
+  "yil": "778",
+  "metin": "778'de kurulan tapınağın adı \"saf su\" demektir ve aşağıdaki Otowa şelalesinden gelir. Bugünkü ana salon 1633'te Tokugawa Iemitsu döneminde yeniden yapıldı. Salonun yamaca taşan ahşap terası yaklaşık 13 metre yüksekliktedir ve tek bir çivi kullanılmadan kurulmuş dev kirişlere oturur. Japoncada cesur bir karar için \"Kiyomizu'nun terasından atlamak\" denir.",
+  "foto": {
+   "dosya": "foto/kiyomizu.jpg",
+   "commons": "File:Kiyomizu.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Kiyomizu.jpg",
+   "yazar": "Jordy Meow",
+   "lisans": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "kamakura-daibutsu",
+  "ad": "Kamakura Büyük Buda",
+  "ja": "鎌倉大仏",
+  "yer": "Kamakura, Kanagawa",
+  "yil": "1252",
+  "metin": "Kotoku-in tapınağındaki bronz Amida Buda heykelinin dökümüne 1252'de başlandı. Kaidesiyle birlikte yaklaşık 13 metre yüksekliktedir. Heykel bir zamanlar ahşap bir salonun içindeydi; salon fırtınalarda ve 1498'deki tsunamide yıkıldı ve o günden beri Buda açık havada oturuyor. Ziyaretçiler heykelin içine girip dökümün izlerini görebilir.",
+  "foto": {
+   "dosya": "foto/kamakura-daibutsu.jpg",
+   "commons": "File:Templo Kōtoku-in, Kamakura - 2026 - 05.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Templo_K%C5%8Dtoku-in,_Kamakura_-_2026_-_05.jpg",
+   "yazar": "ProtoplasmaKid",
+   "lisans": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "nijo",
+  "ad": "Nijo Kalesi",
+  "ja": "二条城",
+  "yer": "Kyoto",
+  "yil": "1603",
+  "metin": "Tokugawa Ieyasu, 1603'te Kyoto'daki imparatorluk sarayının yakınına bu kaleyi yaptırdı. Ninomaru Sarayı'nın koridorlarında üzerine basıldıkça kuş gibi öten \"bülbül zeminler\" vardır. 1867'de son şogun Tokugawa Yoshinobu, iktidarı imparatora geri verdiğini bu sarayda açıkladı; böylece 260 yılı aşan Tokugawa dönemi kapandı.",
+  "foto": {
+   "dosya": "foto/nijo.jpg",
+   "commons": "File:NinomaruPalace.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:NinomaruPalace.jpg",
+   "yazar": "Bilinmiyor",
+   "lisans": "Public domain"
+  }
+ },
+ {
+  "id": "nikko-toshogu",
+  "ad": "Nikko Toshogu",
+  "ja": "日光東照宮",
+  "yer": "Nikko, Tochigi",
+  "yil": "1617",
+  "metin": "Tokugawa şogunluğunun kurucusu Ieyasu'nun ruhuna adanan tapınak 1617'de kuruldu; torunu Iemitsu 1636'da onu bugünkü gösterişli hâline getirdi. Binlerce renkli oymayla kaplı Yomeimon kapısına \"gün batımına kadar bakılsa doyulmaz\" denir. Ünlü \"kötüyü görme, duyma, söyleme\" üç maymun oyması da buradadır. 1999'da UNESCO listesine girdi.",
+  "foto": {
+   "dosya": "foto/nikko-toshogu.jpg",
+   "commons": "File:200801 Nikko Tosho-gu Nikko Japan03s3.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:200801_Nikko_Tosho-gu_Nikko_Japan03s3.jpg",
+   "yazar": "663highland",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "osaka-kalesi",
+  "ad": "Osaka Kalesi",
+  "ja": "大阪城",
+  "yer": "Osaka",
+  "yil": "1583",
+  "metin": "Toyotomi Hideyoshi, Japonya'yı birleştirme döneminde 1583'te bu kalenin yapımını başlattı. Kale 1615'teki kuşatmada Tokugawa güçlerine düştü ve yandı; Tokugawalar yeniden yaptı, iç kale ise 1665'te yıldırımla yandı. Bugünkü iç kale 1931'de halkın bağışlarıyla betonarme olarak inşa edildi. Dev taş duvarları ve hendekleri Tokugawa döneminden kalmadır.",
+  "foto": {
+   "dosya": "foto/osaka-kalesi.jpg",
+   "commons": "File:Osaka Castle 03bs3200.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg",
+   "yazar": "663highland",
+   "lisans": "CC BY 2.5"
+  }
+ },
+ {
+  "id": "shirakawago",
+  "ad": "Shirakawa-go",
+  "ja": "白川郷",
+  "yer": "Gifu",
+  "yil": "UNESCO 1995",
+  "metin": "Dağlarla çevrili bu köydeki evlere, dik sazdan çatıları dua eden ellere benzediği için gassho-zukuri denir. Dik çatılar yoğun karın kaymasını sağlar; geniş çatı katları ise eskiden ipekböceği yetiştirmek için kullanılırdı. Çatılar birkaç on yılda bir köylülerin ortak emeğiyle yenilenir. Komşu Gokayama köyleriyle birlikte 1995'te UNESCO listesine girdi.",
+  "foto": {
+   "dosya": "foto/shirakawago.jpg",
+   "commons": "File:Ogi Shirakawa-gō, Gifu, Japan.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Ogi_Shirakawa-g%C5%8D,_Gifu,_Japan.jpg",
+   "yazar": "663highland",
+   "lisans": "CC BY 2.5"
+  }
+ },
+ {
+  "id": "tokyo-istasyonu",
+  "ad": "Tokyo İstasyonu Marunouchi Binası",
+  "ja": "東京駅丸の内駅舎",
+  "yer": "Tokyo, Chiyoda",
+  "yil": "1914",
+  "metin": "Mimar Tatsuno Kingo'nun tasarladığı kırmızı tuğla bina 1914'te açıldı ve Meiji döneminin Batı'ya açılışının simgelerinden oldu. 1945 bombardımanında kubbeleri ve üst katı yandı; savaştan sonra iki katlı ve sade bir çatıyla onarıldı. 2012'de tamamlanan büyük restorasyonla üç katı ve iki kubbesi özgün hâline kavuştu.",
+  "foto": {
+   "dosya": "foto/tokyo-istasyonu.jpg",
+   "commons": "File:Tokyo-STA Marunouchi-Entrance 2023.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Tokyo-STA_Marunouchi-Entrance_2023.jpg",
+   "yazar": "MaedaAkihiko",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "ise",
+  "ad": "Ise Büyük Tapınağı",
+  "ja": "伊勢神宮",
+  "yer": "Ise, Mie",
+  "yil": "Her 20 yılda yeniden",
+  "metin": "Güneş tanrıçası Amaterasu'ya adanan İç Tapınak, Japonya'nın en kutsal Şinto mekânı sayılır. Ana salonlar her 20 yılda bir yan parseldeki boş alana aynı biçimde yeniden yapılır; Shikinen Sengu denen bu gelenek yüzyıllardır sürer ve son kez 2013'te gerçekleşti. Böylece eski marangozluk teknikleri kuşaktan kuşağa aktarılmış olur. İmparatorluk ailesinin kutsal aynasının burada saklandığına inanılır.",
+  "foto": {
+   "dosya": "foto/ise.jpg",
+   "commons": "File:Naiku 04.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Naiku_04.jpg",
+   "yazar": "N yotarou",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "ginkakuji",
+  "ad": "Ginkakuji (Gümüş Köşk)",
+  "ja": "銀閣寺",
+  "yer": "Kyoto",
+  "yil": "1482",
+  "metin": "Şogun Ashikaga Yoshimasa, 1482'de dedesi Yoshimitsu'nun Altın Köşk'ünü örnek alarak bu emeklilik konutunu yaptırmaya başladı; ölümünden sonra köşk Zen tapınağı oldu. Adına rağmen hiçbir zaman gümüşle kaplanmadı. Yoshimasa'nın çevresinde çay töreni, çiçek düzenleme ve sade zevk anlayışı gelişti. Bahçesindeki tepesi düzleştirilmiş kum koni Kogetsudai diye anılır.",
+  "foto": {
+   "dosya": "foto/ginkakuji.jpg",
+   "commons": "File:Ginkakuji Kyoto03-r.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Ginkakuji_Kyoto03-r.jpg",
+   "yazar": "Oilstreet",
+   "lisans": "CC BY 2.5"
+  }
+ },
+ {
+  "id": "meiji-jingu",
+  "ad": "Meiji Jingu",
+  "ja": "明治神宮",
+  "yer": "Tokyo, Shibuya",
+  "yil": "1920",
+  "metin": "Japonya'yı modernleştiren İmparator Meiji ve eşi İmparatoriçe Shoken'e adanan Şinto tapınağı 1920'de açıldı. Çevresindeki orman, ülkenin dört bir yanından bağışlanan yaklaşık yüz bin ağaçla bilinçli olarak dikildi ve bugün Tokyo'nun ortasında yaşayan bir ormana dönüştü. Tapınak 1945'te yandı, 1958'de yeniden yapıldı. Yılbaşında Japonya'nın en kalabalık tapınağıdır.",
+  "foto": {
+   "dosya": "foto/meiji-jingu.jpg",
+   "commons": "File:Meiji Jingu 2023-3.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Meiji_Jingu_2023-3.jpg",
+   "yazar": "Akonnchiroll",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "kasuga",
+  "ad": "Kasuga Taisha",
+  "ja": "春日大社",
+  "yer": "Nara",
+  "yil": "768",
+  "metin": "Güçlü Fujiwara ailesi 768'de bu Şinto tapınağını kurdu. Efsaneye göre tapınağın kamisi Nara'ya beyaz bir geyiğin sırtında geldi; şehirdeki geyiklerin kutsal sayılması buna dayanır. Yolları ve avluları bağışlanmış yaklaşık üç bin taş ve bronz fenerle doludur. Şubat ve ağustostaki fener şenliklerinde bu fenerlerin hepsi birden yakılır.",
+  "foto": {
+   "dosya": "foto/kasuga.jpg",
+   "commons": "File:Kasuga-taisha11bs3200.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Kasuga-taisha11bs3200.jpg",
+   "yazar": "663highland",
+   "lisans": "CC BY 2.5"
+  }
+ },
+ {
+  "id": "akashi",
+  "ad": "Akashi Kaikyo Köprüsü",
+  "ja": "明石海峡大橋",
+  "yer": "Kobe – Awaji",
+  "yil": "1998",
+  "metin": "Kobe'yi Awaji Adası'na bağlayan asma köprü 1998'de açıldı. 1.991 metrelik orta açıklığıyla yıllarca dünyanın en uzun asma köprüsüydü; bu unvanı 2022'de 2.023 metrelik orta açıklığıyla Çanakkale 1915 Köprüsü aldı. Yapım sürerken 1995 Kobe depremi kulelerin arasını yaklaşık bir metre açtı ve tasarım buna göre güncellendi.",
+  "foto": {
+   "dosya": "foto/akashi.jpg",
+   "commons": "File:明石海峡大橋 - panoramio (1) (cropped).jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E7%9F%B3%E6%B5%B7%E5%B3%A1%E5%A4%A7%E6%A9%8B_-_panoramio_(1)_(cropped).jpg",
+   "yazar": "clear_and_sunny",
+   "lisans": "CC BY 3.0"
+  }
+ },
+ {
+  "id": "kenrokuen",
+  "ad": "Kenrokuen Bahçesi",
+  "ja": "兼六園",
+  "yer": "Kanazawa, Ishikawa",
+  "yil": "17. yüzyıl",
+  "metin": "Kanazawa'yı yöneten Maeda ailesi bu bahçeyi 17. yüzyıldan itibaren nesiller boyu geliştirdi. Adı \"altı niteliği birleştiren bahçe\" demektir: genişlik, dinginlik, emek, eskilik, akan su ve geniş manzara. Japonya'nın üç büyük bahçesinden biri sayılır. Kışın çam dallarını kar ağırlığından korumak için gerilen şemsiye biçimli yukitsuri ipleri ünlüdür.",
+  "foto": {
+   "dosya": "foto/kenrokuen.jpg",
+   "commons": "File:Stone lantern Kenrokuen.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Stone_lantern_Kenrokuen.jpg",
+   "yazar": "Japanexperterna.se",
+   "lisans": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "tokyo-kulesi",
+  "ad": "Tokyo Kulesi",
+  "ja": "東京タワー",
+  "yer": "Tokyo, Minato",
+  "yil": "1958",
+  "metin": "Eyfel Kulesi'nden esinlenen 333 metrelik yayın kulesi 1958'de tamamlandı ve savaş sonrası Japonya'nın yeniden kalkınmasının simgesi oldu. Turuncu ve beyaz rengi, hava trafiği güvenliği kurallarından gelir. Uzun yıllar Japonya'nın en yüksek yapısıydı; 2012'de Skytree açılınca yayın görevinin büyük bölümünü ona devretti.",
+  "foto": {
+   "dosya": "foto/tokyo-kulesi.jpg",
+   "commons": "File:Tokyo Tower 2023.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_2023.jpg",
+   "yazar": "Akonnchiroll",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "byodoin",
+  "ad": "Byodoin",
+  "ja": "平等院",
+  "yer": "Uji, Kyoto",
+  "yil": "1052",
+  "metin": "Fujiwara no Yorimichi, babasından kalan köşkü 1052'de tapınağa dönüştürdü. Ertesi yıl tamamlanan Anka Salonu, kanatlarını açmış bir kuşa benzeyen biçimiyle Amida Buda'nın Saf Diyar cennetini yeryüzünde canlandırmak için yapıldı ve göletine yansır. Heian döneminden ayakta kalan nadir yapılardandır. Salonun resmi 10 yen madeni paralarının üzerindedir.",
+  "foto": {
+   "dosya": "foto/byodoin.jpg",
+   "commons": "File:Phoenix Hall, Byodo-in, November 2016 -01.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Phoenix_Hall,_Byodo-in,_November_2016_-01.jpg",
+   "yazar": "Martin Falbisoner",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "nagoya-kalesi",
+  "ad": "Nagoya Kalesi",
+  "ja": "名古屋城",
+  "yer": "Nagoya, Aichi",
+  "yil": "1612",
+  "metin": "Tokugawa Ieyasu bu kaleyi oğlu Yoshinao için yaptırdı; iç kale 1612'de tamamlandı. Çatısının iki ucundaki altın kaplı kaplan başlı balık heykelleri, shachihoko, kalenin simgesidir. İç kale 1945 bombardımanında yandı ve 1959'da betonarme olarak yeniden yapıldı. Yanındaki Honmaru Sarayı eski çizim ve fotoğraflara dayanılarak yeniden inşa edildi ve 2018'de tamamen açıldı.",
+  "foto": {
+   "dosya": "foto/nagoya-kalesi.jpg",
+   "commons": "File:Burg Nagoya Mai 2026.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Burg_Nagoya_Mai_2026.jpg",
+   "yazar": "Fckmarcsaar",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "ryoanji",
+  "ad": "Ryoanji Taş Bahçesi",
+  "ja": "龍安寺",
+  "yer": "Kyoto",
+  "yil": "15. yüzyıl sonu",
+  "metin": "1450'de kurulan Zen tapınağının ünlü kuru bahçesi, tırmıkla dalgalandırılmış beyaz çakılın üzerinde beş grup hâlinde dizilmiş on beş taştan oluşur. Verandanın hangi noktasından bakılırsa bakılsın taşlardan biri hep diğerlerinin arkasında kalır. Bahçenin 15. yüzyılın sonunda yapıldığı düşünülür; tasarımcısı ve anlamı kesin bilinmez, bu da onu yorumlara açık bırakır.",
+  "foto": {
+   "dosya": "foto/ryoanji.jpg",
+   "commons": "File:Kare-sansui zen garden, Ryōan-ji, Kyoto 20190416 1.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Kare-sansui_zen_garden,_Ry%C5%8Dan-ji,_Kyoto_20190416_1.jpg",
+   "yazar": "DXR",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "izumo",
+  "ad": "Izumo Taisha",
+  "ja": "出雲大社",
+  "yer": "Izumo, Shimane",
+  "yil": "Ana salon 1744",
+  "metin": "Japonya'nın en eski Şinto tapınaklarından biridir ve evlilik ile bağlar kamisi Okuninushi'ye adanmıştır. Bugünkü ana salon 1744'te yapıldı ve 24 metre yüksekliğiyle en yüksek tapınak salonlarındandır. Geleneğe göre her yıl ekim ayında ülkenin bütün kamileri burada toplanır; bu yüzden Izumo'da ekime \"kamilerin bulunduğu ay\" denir. Kagura salonundaki dev hasır ip ünlüdür.",
+  "foto": {
+   "dosya": "foto/izumo.jpg",
+   "commons": "File:Izumo-taisha14bs4592.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Izumo-taisha14bs4592.jpg",
+   "yazar": "663highland",
+   "lisans": "CC BY 2.5"
+  }
+ },
+ {
+  "id": "sanjusangendo",
+  "ad": "Sanjusangendo",
+  "ja": "三十三間堂",
+  "yer": "Kyoto",
+  "yil": "1266",
+  "metin": "Tapınak 1164'te kuruldu, yangından sonra 1266'da yeniden yapıldı. Yaklaşık 120 metre uzunluğundaki salon, Japonya'nın en uzun ahşap yapılarından biridir; adı sütunlar arasındaki 33 açıklıktan gelir. İçinde, ortadaki büyük heykelle birlikte bin bir Kannon heykeli sıra sıra dizilir. Edo döneminde salonun verandası boyunca ok atma yarışmaları yapılırdı.",
+  "foto": {
+   "dosya": "foto/sanjusangendo.jpg",
+   "commons": "File:Sanjusangendo 2022.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Sanjusangendo_2022.jpg",
+   "yazar": "Akonnchiroll",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "nachi",
+  "ad": "Nachi Şelalesi",
+  "ja": "那智の滝",
+  "yer": "Nachikatsuura, Wakayama",
+  "yil": "UNESCO 2004",
+  "metin": "Yaklaşık 133 metreden tek seferde dökülen Nachi, Japonya'nın en yüksek kesintisiz şelalesidir. Şelalenin kendisi kutsal sayılır ve Kumano Nachi Taisha tapınağıyla birlikte tapınılır. Önündeki kırmızı üç katlı pagodalı Seigantoji tapınağıyla birlikte verdiği görüntü, Japonya'nın en tanınmış manzaralarındandır. Kumano hac yolları içinde 2004'te UNESCO listesine girdi.",
+  "foto": {
+   "dosya": "foto/nachi.jpg",
+   "commons": "File:Kumano Kodo World heritage Nachi-no-taki 熊野古道 那智大滝10.JPG",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Kumano_Kodo_World_heritage_Nachi-no-taki_%E7%86%8A%E9%87%8E%E5%8F%A4%E9%81%93_%E9%82%A3%E6%99%BA%E5%A4%A7%E6%BB%9D10.JPG",
+   "yazar": "Nekosuki",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "nihonbashi",
+  "ad": "Nihonbashi Köprüsü",
+  "ja": "日本橋",
+  "yer": "Tokyo, Chuo",
+  "yil": "1911",
+  "metin": "İlk ahşap köprü 1603'te kuruldu ve Edo'dan çıkan beş büyük yolun başlangıç noktası oldu; Japonya'daki uzaklıklar hâlâ buradaki sıfır kilometre işaretinden ölçülür. Bugünkü taş kemerli köprü 1911'de yapıldı ve aslan ile ejderha heykelleriyle süslüdür. 1963'ten beri köprünün hemen üstünden bir otoyol geçer.",
+  "foto": {
+   "dosya": "foto/nihonbashi.jpg",
+   "commons": "File:Nihonbashi 12.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Nihonbashi_12.jpg",
+   "yazar": "Aimaimyi",
+   "lisans": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "kumamoto",
+  "ad": "Kumamoto Kalesi",
+  "ja": "熊本城",
+  "yer": "Kumamoto",
+  "yil": "1607",
+  "metin": "Usta kale yapımcısı Kato Kiyomasa'nın 1607'de tamamladığı kale, yukarı doğru dikleşen ve tırmanmayı imkânsız kılan mushagaeshi taş duvarlarıyla ünlüdür. 1877 Satsuma İsyanı'nda kuşatmaya dayandı ama iç kale yandı; 1960'ta yeniden yapıldı. 2016 depreminde duvarları ve kuleleri ağır hasar gördü; onarımı uzun yıllara yayılan bir çalışmayla sürdürülüyor.",
+  "foto": {
+   "dosya": "foto/kumamoto.jpg",
+   "commons": "File:Kumamoto Castle Keep Tower 20221022-3.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_Keep_Tower_20221022-3.jpg",
+   "yazar": "Suicasmo",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "tsurugaoka",
+  "ad": "Tsurugaoka Hachimangu",
+  "ja": "鶴岡八幡宮",
+  "yer": "Kamakura, Kanagawa",
+  "yil": "1180",
+  "metin": "Minamoto ailesinin koruyucusu Hachiman'a adanan tapınak 1063'te kuruldu. Minamoto no Yoritomo 1180'de onu bugünkü yerine taşıdı ve Kamakura şehrini onun çevresinde planladı; Japonya'nın ilk şogunluğu da burada doğdu. Denizden tapınağa uzanan Wakamiya Oji yolu bu planın eksenidir. Bugünkü ana salon 1828'den kalmadır.",
+  "foto": {
+   "dosya": "foto/tsurugaoka.jpg",
+   "commons": "File:TsurugaokaHachiman-M8867.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:TsurugaokaHachiman-M8867.jpg",
+   "yazar": "Fg2",
+   "lisans": "Public domain"
+  }
+ },
+ {
+  "id": "koyasan",
+  "ad": "Koyasan",
+  "ja": "高野山",
+  "yer": "Koya, Wakayama",
+  "yil": "816",
+  "metin": "Shingon Budizminin kurucusu Kukai, 816'da bu dağın tepesindeki düzlüğü bir manastır merkezi olarak seçti. Bugün dağda yüzden fazla tapınak vardır ve birçoğu ziyaretçileri konuk eder. Okunoin mezarlığında uzun bir orman yolu boyunca iki yüz binden fazla mezar ve anıt sıralanır; inanışa göre Kukai yolun sonunda sonsuz meditasyondadır.",
+  "foto": {
+   "dosya": "foto/koyasan.jpg",
+   "commons": "File:Danjogaran Koyasan12n3200.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Danjogaran_Koyasan12n3200.jpg",
+   "yazar": "663highland",
+   "lisans": "CC BY 2.5"
+  }
+ },
+ {
+  "id": "chureito",
+  "ad": "Chureito Pagodası",
+  "ja": "忠霊塔",
+  "yer": "Fujiyoshida, Yamanashi",
+  "yil": "1963",
+  "metin": "Arakura Fuji Sengen tapınağına ait beş katlı pagoda, 1963'te savaşlarda ölenler için bir barış anıtı olarak yapıldı. Yamaçtaki yaklaşık dört yüz basamaklı merdivenle çıkılır. Arkasında yükselen Fuji Dağı ile birlikte verdiği görüntü, özellikle kiraz çiçeği mevsiminde Japonya'nın en çok fotoğraflanan manzaralarından biri hâline geldi.",
+  "foto": {
+   "dosya": "foto/chureito.jpg",
+   "commons": "File:Chureito Pagoda and Mount Fuji 2023-03-07.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Chureito_Pagoda_and_Mount_Fuji_2023-03-07.jpg",
+   "yazar": "Stjepko Krehula",
+   "lisans": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "toji",
+  "ad": "Toji Pagodası",
+  "ja": "東寺",
+  "yer": "Kyoto",
+  "yil": "1644",
+  "metin": "Toji, Kyoto'nun 794'te başkent olmasından kısa süre sonra, 796'da kentin güney kapısının yanında kuruldu ve 823'te keşiş Kukai'ye verildi. Beş katlı pagodası yaklaşık 55 metreyle Japonya'nın en yüksek ahşap pagodasıdır. Defalarca yanan pagodanın bugünkü hâli 1644'te Tokugawa Iemitsu'nun desteğiyle yapıldı ve trenle Kyoto'ya gelenlerin ilk gördüğü yapılardandır.",
+  "foto": {
+   "dosya": "foto/toji.jpg",
+   "commons": "File:Toji 2015.JPG",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Toji_2015.JPG",
+   "yazar": "Kakidai",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "korakuen",
+  "ad": "Korakuen Bahçesi",
+  "ja": "後楽園",
+  "yer": "Okayama",
+  "yil": "1700",
+  "metin": "Okayama beyi Ikeda Tsunamasa'nın emriyle yapılan bahçe 1700'de tamamlandı. Kenrokuen ve Mito'daki Kairakuen ile birlikte Japonya'nın üç büyük bahçesinden biri sayılır. Geniş çimenleri, göletleri, çay köşkleri ve küçük pirinç tarlası vardır. Nehrin karşısındaki siyah Okayama Kalesi, bahçe manzarasının bir parçası olarak düşünülmüştür.",
+  "foto": {
+   "dosya": "foto/korakuen.jpg",
+   "commons": "File:250505 Korakuen Okayama Japan06s3.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:250505_Korakuen_Okayama_Japan06s3.jpg",
+   "yazar": "663highland",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "heian-jingu",
+  "ad": "Heian Jingu",
+  "ja": "平安神宮",
+  "yer": "Kyoto",
+  "yil": "1895",
+  "metin": "Kyoto'nun 794'te Heian-kyo adıyla başkent oluşunun 1100. yılı için 1895'te yapıldı. Ana salonu, eski imparatorluk sarayının tören salonunun küçültülmüş bir kopyasıdır ve parlak kırmızı rengiyle dikkat çeker. Tapınağa giden yoldaki yaklaşık 24 metrelik dev beton torii 1929'da dikildi. Arkasındaki geniş bahçe göletleri ve basamak taşlarıyla bilinir.",
+  "foto": {
+   "dosya": "foto/heian-jingu.jpg",
+   "commons": "File:Heian-jingū daigokuden.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Heian-jing%C5%AB_daigokuden.jpg",
+   "yazar": "KENPEI",
+   "lisans": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "oura",
+  "ad": "Oura Kilisesi",
+  "ja": "大浦天主堂",
+  "yer": "Nagasaki",
+  "yil": "1864",
+  "metin": "Fransız misyonerlerin 1864'te yaptırdığı kilise, Japonya'da ayakta kalan en eski kilisedir ve 1597'de idam edilen 26 şehide adanmıştır. 1865'te bir grup köylü kiliseye gelip yüzyıllardır yasak altında gizlice Hristiyanlığı sürdürdüklerini açıkladı; bu olay \"gizli Hristiyanların keşfi\" olarak anılır. Ulusal Hazine'dir ve 2018'de UNESCO listesine girdi.",
+  "foto": {
+   "dosya": "foto/oura.jpg",
+   "commons": "File:Oura Cathedral 20180623.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Oura_Cathedral_20180623.jpg",
+   "yazar": "Houjyou-Minori",
+   "lisans": "CC0"
+  }
+ },
+ {
+  "id": "hakone-jinja",
+  "ad": "Hakone Tapınağı",
+  "ja": "箱根神社",
+  "yer": "Hakone, Kanagawa",
+  "yil": "757",
+  "metin": "Geleneğe göre 757'de kurulan tapınak, Ashi Gölü kıyısında ulu sedir ağaçlarının arasındadır. Samuraylar ve şogunlar yüzyıllar boyunca burada zafer için dua etti. Gölün içindeki kırmızı Barış Torii'si 1952'de dikildi; havası açık günlerde arkasında Fuji Dağı görünür. Göl üzerinde dolaşan korsan gemisi biçimli turist tekneleri de bu manzaranın bir parçasıdır.",
+  "foto": {
+   "dosya": "foto/hakone-jinja.jpg",
+   "commons": "File:Hakonejinja -01.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Hakonejinja_-01.jpg",
+   "yazar": "Aimaimyi",
+   "lisans": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "chusonji",
+  "ad": "Chusonji Konjikido",
+  "ja": "中尊寺金色堂",
+  "yer": "Hiraizumi, Iwate",
+  "yil": "1124",
+  "metin": "Kuzey Japonya'yı yöneten Fujiwara ailesinden Kiyohira, 1124'te bu küçük salonu yaptırdı. İçi ve dışı altın varakla, sütunları sedef kakmayla kaplıdır. Salonda ailenin dört kuşağının mumyalanmış naaşları yatar. Koruma için büyük bir binanın içine alınmıştır. Hiraizumi'nin tapınak ve bahçeleri 2011'de UNESCO listesine girdi.",
+  "foto": {
+   "dosya": "foto/chusonji.jpg",
+   "commons": "File:230728 Chusonji Hiraizumi Iwate pref Japan01s3.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:230728_Chusonji_Hiraizumi_Iwate_pref_Japan01s3.jpg",
+   "yazar": "663highland",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "tsutenkaku",
+  "ad": "Tsutenkaku",
+  "ja": "通天閣",
+  "yer": "Osaka, Shinsekai",
+  "yil": "1956",
+  "metin": "İlk Tsutenkaku 1912'de Eyfel Kulesi ve Paris'teki Zafer Takı'ndan esinlenerek yapıldı; 1943'te savaş için demiri sökülerek kaldırıldı. Bugünkü kule 1956'da halkın isteğiyle yeniden yapıldı ve yaklaşık 100 metre yüksekliktedir. Çevresindeki Shinsekai mahallesi eski Osaka atmosferiyle bilinir. Kuledeki şans tanrısı Billiken heykelinin ayaklarına dokunmanın uğur getirdiğine inanılır.",
+  "foto": {
+   "dosya": "foto/tsutenkaku.jpg",
+   "commons": "File:New Tsutenkaku, Osaka.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:New_Tsutenkaku,_Osaka.jpg",
+   "yazar": "Sakai Yayoi",
+   "lisans": "CC0"
+  }
+ },
+ {
+  "id": "shuri",
+  "ad": "Shuri Kalesi",
+  "ja": "首里城",
+  "yer": "Naha, Okinawa",
+  "yil": "Ryukyu Krallığı",
+  "metin": "Okinawa'daki Ryukyu Krallığı'nın sarayıydı; krallık 1879'da Japonya'ya katılana kadar yaklaşık beş yüz yıl buradan yönetildi. Mimarisi Çin ve Japon etkilerini Ryukyu üslubuyla birleştirir. 1945 Okinawa Muharebesi'nde yıkıldı, 1992'de yeniden yapıldı. Ana salon 2019'daki yangında yeniden yandı ve yeniden inşası başlatıldı. Kale kalıntıları 2000'de UNESCO listesine girdi.",
+  "foto": {
+   "dosya": "foto/shuri.jpg",
+   "commons": "File:Naha Okinawa Japan Shuri-Castle-01.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Naha_Okinawa_Japan_Shuri-Castle-01.jpg",
+   "yazar": "CEphoto, Uwe Aranas",
+   "lisans": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "kintaikyo",
+  "ad": "Kintaikyo Köprüsü",
+  "ja": "錦帯橋",
+  "yer": "Iwakuni, Yamaguchi",
+  "yil": "1673",
+  "metin": "Iwakuni beyi Kikkawa Hiroyoshi, sel sularına dayanacak bir köprü için 1673'te bu beş kemerli ahşap köprüyü yaptırdı. Kemerler tek bir çivi kullanmadan birbirine geçen kirişlerle kurulmuştur. Köprü 1950'de bir tayfunda yıkıldı ve 1953'te eski tekniklerle yeniden yapıldı. Ahşap parçaları belirli aralıklarla yenilenerek bu ustalık canlı tutulur.",
+  "foto": {
+   "dosya": "foto/kintaikyo.jpg",
+   "commons": "File:Kintaikyox2.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Kintaikyox2.jpg",
+   "yazar": "Japanexperterna.se",
+   "lisans": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "kofukuji",
+  "ad": "Kofukuji Pagodası",
+  "ja": "興福寺",
+  "yer": "Nara",
+  "yil": "1426",
+  "metin": "Fujiwara ailesinin tapınağı Kofukuji, başkent 710'da Nara'ya taşınınca buraya kuruldu. Beş katlı pagodası yaklaşık 50 metre yüksekliğiyle Toji'nin pagodasından sonra Japonya'nın en yüksek ahşap pagodasıdır. Pagoda beş kez yandı; bugünkü yapı 1426'da yeniden inşa edildi. Sarugasawa göletine yansıyan görüntüsü Nara'nın simgelerindendir.",
+  "foto": {
+   "dosya": "foto/kofukuji.jpg",
+   "commons": "File:Kofukuji12st5s3200.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Kofukuji12st5s3200.jpg",
+   "yazar": "663highland",
+   "lisans": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "kazamidori",
+  "ad": "Kazamidori Evi (Rüzgârgülü Evi)",
+  "ja": "風見鶏の館",
+  "yer": "Kobe, Kitano",
+  "yil": "1909",
+  "metin": "Kobe limanı 1868'de dış ticarete açılınca yabancı tüccarlar Kitano tepesine Batı tarzı evler yaptırdı; bu evlere ijinkan denir. Alman tüccar Gottfried Thomas için 1909'da yapılan kırmızı tuğlalı ev, çatısındaki horozlu rüzgârgülü yüzünden Kazamidori no Yakata diye anılır. Mahallenin simgesi olan ev, Önemli Kültür Varlığı olarak korunur.",
+  "foto": {
+   "dosya": "foto/kazamidori.jpg",
+   "commons": "File:Kobe kitano thomas house07 2816.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Kobe_kitano_thomas_house07_2816.jpg",
+   "yazar": "663highland",
+   "lisans": "CC BY 2.5"
+  }
+ },
+ {
+  "id": "imparatorluk-sarayi",
+  "ad": "İmparatorluk Sarayı ve Nijubashi",
+  "ja": "皇居・二重橋",
+  "yer": "Tokyo, Chiyoda",
+  "yil": "1868'den beri saray",
+  "metin": "Saray, 1457'de kurulan ve Tokugawa şogunlarının merkezi olan Edo Kalesi'nin yerindedir. 1868'de iktidar imparatora geçince İmparator Meiji Kyoto'dan buraya taşındı ve kentin adı Tokyo, yani \"Doğu Başkenti\" oldu. Sarayın önündeki taş kemerli köprü ile arkasındaki köprü birlikte Nijubashi diye anılır ve Tokyo'nun en tanınmış manzaralarındandır.",
+  "foto": {
+   "dosya": "foto/imparatorluk-sarayi.jpg",
+   "commons": "File:Imperial Palace Tokyo Nijubashi Bridge.JPG",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Imperial_Palace_Tokyo_Nijubashi_Bridge.JPG",
+   "yazar": "Chris 73",
+   "lisans": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "tenryuji",
+  "ad": "Tenryuji",
+  "ja": "天龍寺",
+  "yer": "Kyoto, Arashiyama",
+  "yil": "1339",
+  "metin": "Şogun Ashikaga Takauji, 1339'da rakibi İmparator Go-Daigo'nun ruhu için bu Zen tapınağını kurdurdu. Kyoto'nun beş büyük Zen tapınağının ilk sırasındadır. Usta keşiş Muso Soseki'nin tasarladığı bahçesi, arkadaki Arashiyama tepelerini manzaraya katan ilk örneklerdendir. Tapınağın kuzey kapısı, ünlü bambu ormanı yoluna açılır.",
+  "foto": {
+   "dosya": "foto/tenryuji.jpg",
+   "commons": "File:Tenryuji Kyoto.jpg",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Tenryuji_Kyoto.jpg",
+   "yazar": "osakaosaka",
+   "lisans": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "goryokaku",
+  "ad": "Goryokaku",
+  "ja": "五稜郭",
+  "yer": "Hakodate, Hokkaido",
+  "yil": "1866",
+  "metin": "Hakodate limanı yabancı gemilere açılınca, şogunluk Avrupa kalelerinden örnek alınan bu beş köşeli yıldız biçimli kaleyi yaptırdı; yapım 1866'da tamamlandı. 1869'da Boshin Savaşı'nın son çatışmaları burada yaşandı ve şogunluğa bağlı son direniş burada sona erdi. Bugün bir park olan kalenin yıldız biçimi en iyi yandaki seyir kulesinden görülür; ilkbaharda kiraz ağaçlarıyla dolar.",
+  "foto": {
+   "dosya": "foto/goryokaku.jpg",
+   "commons": "File:Hakodate Goryokaku Panorama 1.JPG",
+   "sayfa": "https://commons.wikimedia.org/wiki/File:Hakodate_Goryokaku_Panorama_1.JPG",
+   "yazar": "Keihin nike",
+   "lisans": "CC BY-SA 3.0"
+  }
+ }
+]
