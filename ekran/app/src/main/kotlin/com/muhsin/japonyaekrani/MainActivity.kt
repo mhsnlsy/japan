@@ -59,6 +59,8 @@ class MainActivity : Activity() {
     private var pos = 0
     private var startedAt = 0L
     private var photoIdx = 0
+    /** Bilgi metni seçilen yazı boyutunda sığmazsa sayfalara bölünür; sayfa fotoğrafla birlikte değişir. */
+    private var bodyPages: List<String> = listOf("")
 
     private var weatherNow: Now? = null
     private var weatherDays: Map<String, DayRange> = emptyMap()
@@ -137,6 +139,8 @@ class MainActivity : Activity() {
             prefs.edit().remove("intervalMin").putInt("ayarSurumu", 2).apply()
         }
         nightAllowed = intent?.getBooleanExtra("gece", true) ?: true
+        // Deneme için: "yazi" ekstrası (100–200) yazı boyutunu ayarlar.
+        intent?.getIntExtra("yazi", 0)?.takeIf { it in 100..200 }?.let { prefs.edit().putInt("textScale", it).apply() }
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         if (Build.VERSION.SDK_INT >= 27) setShowWhenLocked(true)
         if (Build.VERSION.SDK_INT >= 28) {
@@ -228,7 +232,7 @@ class MainActivity : Activity() {
         if (catchUp()) { showPlace(animate = true); return }
         val p = current() ?: return
         val i = Schedule.photoIndex(startedAt, System.currentTimeMillis(), intervalMs(), p.photos.size)
-        if (i != photoIdx) { photoIdx = i; renderCredit(); loadPhoto(currentPhoto(), animate = true) }
+        if (i != photoIdx) { photoIdx = i; renderCredit(); renderBody(); loadPhoto(currentPhoto(), animate = true) }
     }
 
     private fun go(delta: Int) {
@@ -381,11 +385,12 @@ class MainActivity : Activity() {
 
         clock.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (big) 84f else if (land) 58f else 62f)
         wxTemp.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (big) 56f else if (land) 40f else 44f)
-        title.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (big) 48f else if (land) 32f else 34f)
-        meta.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (big) 20f else 16f)
+        title.setTextSize(TypedValue.COMPLEX_UNIT_SP, (if (big) 48f else if (land) 32f else 34f) * (1f + (textScale() - 1f) * 0.5f))
+        meta.setTextSize(TypedValue.COMPLEX_UNIT_SP, (if (big) 20f else 16f) * textScale())
+        kicker.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13f * (1f + (textScale() - 1f) * 0.6f))
 
         val cardLp = card.layoutParams as FrameLayout.LayoutParams
-        cardLp.width = if (land) (dm.widthPixels * 0.58f).toInt().coerceAtMost(dp(820f)) else ViewGroup.LayoutParams.MATCH_PARENT
+        cardLp.width = if (land) (dm.widthPixels * min(0.9f, 0.58f * (1f + (textScale() - 1f) * 0.8f))).toInt().coerceAtMost(dp(820f * textScale())) else ViewGroup.LayoutParams.MATCH_PARENT
         cardLp.bottomMargin = dp(22f)
         card.layoutParams = cardLp
         val creditLp = credit.layoutParams as FrameLayout.LayoutParams
@@ -400,21 +405,47 @@ class MainActivity : Activity() {
         }
     }
 
-    /** Uzun metin kartı saatin üstüne taşırmasın: sığana kadar gövde yazısını küçült. */
+    private fun textScale(): Float = prefs.getInt("textScale", DEFAULT_TEXT_SCALE) / 100f
+
+    /**
+     * Bilgi metni seçilen yazı boyutunda gösterilir. Kart saatin üstüne taşacaksa önce yazı biraz
+     * küçülür (en çok %10), yine sığmazsa metin cümle sınırlarından sayfalara bölünür ve her
+     * fotoğraf değişiminde bir sonraki sayfa gelir.
+     */
     private fun fitBody() {
+        val p = current() ?: return
         val dm = resources.displayMetrics
         val big = min(dm.widthPixels, dm.heightPixels) / dm.density >= 600
-        var sp = if (big) 24f else if (isLandscape()) 17f else 18f
+        val base = (if (big) 24f else if (isLandscape()) 17f else 18f) * textScale()
         val cardWidth = if (isLandscape()) (card.layoutParams.width) else (pad.width - pad.paddingLeft - pad.paddingRight)
         if (cardWidth <= 0 || pad.height <= 0) return
         val topBlock = max(clock.height + dateLine.height + tokyoLine.height, if (wxBox.visibility == View.VISIBLE) wxBox.height else 0)
         val available = pad.height - pad.paddingTop - pad.paddingBottom - topBlock - dp(28f) - (card.layoutParams as FrameLayout.LayoutParams).bottomMargin
-        while (true) {
+        fun fits(t: String, sp: Float): Boolean {
             body.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp)
+            body.text = t
             card.measure(View.MeasureSpec.makeMeasureSpec(cardWidth, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED))
-            if (card.measuredHeight <= available || sp <= 12f) break
-            sp -= 0.5f
+            return card.measuredHeight <= available
         }
+        var sp = base
+        var pages: List<String>? = null
+        while (pages == null) {
+            if (fits(p.text, sp)) { pages = listOf(p.text); break }
+            if (sp > base * 0.9f) { sp = max(base * 0.9f, sp - 0.5f); continue }
+            val split = Schedule.paginate(Schedule.sentences(p.text)) { fits(it + "  (9/9)", sp) }
+            // Her sayfa bir fotoğrafla gelir: sayfa sayısı fotoğraf sayısını geçerse bazı sayfalar hiç görünmez.
+            if ((split != null && split.size <= max(1, p.photos.size)) || sp <= 12f) { pages = split ?: listOf(p.text); break }
+            sp -= 1f // tek cümle bile sığmıyor: biraz daha küçült
+        }
+        body.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp)
+        bodyPages = pages ?: listOf(p.text)
+        renderBody()
+    }
+
+    private fun renderBody() {
+        val n = bodyPages.size
+        val i = if (n > 1) photoIdx % n else 0
+        body.text = if (n > 1) bodyPages[i] + "  (${i + 1}/$n)" else bodyPages[0]
     }
 
     private fun showPlace(animate: Boolean) {
@@ -426,8 +457,8 @@ class MainActivity : Activity() {
         kicker.text = "Japonya · ${p.where}"
         title.text = p.name
         meta.text = listOf(p.nameJa, p.year).filter { it.isNotBlank() }.joinToString("  ·  ")
-        body.text = p.text
         photoIdx = Schedule.photoIndex(startedAt, System.currentTimeMillis(), intervalMs(), p.photos.size)
+        bodyPages = listOf(p.text); renderBody()
         renderCredit()
         counter.text = "${pos + 1}/${order.size}"
         loadPhoto(currentPhoto(), animate)
@@ -601,8 +632,13 @@ class MainActivity : Activity() {
         val interval = prefs.getInt("intervalMin", 5)
         val orient = prefs.getString("orientation", "auto")
         val orientLabel = mapOf("auto" to "Otomatik", "land" to "Yatay", "port" to "Dikey")[orient] ?: "Otomatik"
+        val scales = intArrayOf(100, 125, 150, 175, 200)
+        val scaleNames = arrayOf("Küçük", "Orta", "Büyük", "Çok büyük", "En büyük")
+        val scale = prefs.getInt("textScale", DEFAULT_TEXT_SCALE)
+        val scaleName = scaleNames.getOrElse(scales.indexOf(scale)) { "Büyük" }
         val items = arrayOf(
             "Yer değişimi: $interval dakika (fotoğraflar arada döner)",
+            "Yazı boyutu: $scaleName",
             "Sıra: " + if (prefs.getBoolean("shuffled", false)) "Karışık" else "Listedeki sırayla",
             "Gece karartması (23:00–07:00): " + if (prefs.getBoolean("nightDim", true)) "Açık" else "Kapalı",
             "Hava durumu: " + if (prefs.getBoolean("weather", true)) "Açık" else "Kapalı",
@@ -620,24 +656,30 @@ class MainActivity : Activity() {
                             startedAt = System.currentTimeMillis(); save(); d.dismiss()
                             showPlace(animate = false); ui.removeCallbacks(photoTick); ui.post(photoTick)
                         }.show()
-                    1 -> {
+                    1 -> AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                        .setTitle("Yazı boyutu")
+                        .setSingleChoiceItems(scaleNames, scales.indexOf(scale).coerceAtLeast(0)) { d, i ->
+                            prefs.edit().putInt("textScale", scales[i]).apply()
+                            d.dismiss(); layoutForOrientation()
+                        }.show()
+                    2 -> {
                         val cur = order.getOrNull(pos)
                         prefs.edit().putBoolean("shuffled", !prefs.getBoolean("shuffled", false)).apply()
                         rebuildOrder()
                         pos = cur?.let { order.indexOf(it) }?.coerceAtLeast(0) ?: 0
                         save(); showPlace(animate = false)
                     }
-                    2 -> {
+                    3 -> {
                         prefs.edit().putBoolean("nightDim", !prefs.getBoolean("nightDim", true)).apply()
                         night = prefs.getBoolean("nightDim", true) && Schedule.isNight(Calendar.getInstance().get(Calendar.HOUR_OF_DAY))
                         applyNight()
                     }
-                    3 -> {
+                    4 -> {
                         prefs.edit().putBoolean("weather", !prefs.getBoolean("weather", true)).apply()
                         nowFetchedAt = 0; daysFetchedAt = 0
                         renderWeather(); onTick()
                     }
-                    4 -> {
+                    5 -> {
                         val keys = arrayOf("auto", "land", "port")
                         AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
                             .setTitle("Ekran yönü")
@@ -646,7 +688,7 @@ class MainActivity : Activity() {
                                 applyOrientationSetting(); d.dismiss()
                             }.show()
                     }
-                    5 -> currentPhoto()?.page?.takeIf { it.startsWith("https://commons.wikimedia.org/") }?.let {
+                    6 -> currentPhoto()?.page?.takeIf { it.startsWith("https://commons.wikimedia.org/") }?.let {
                         runCatching { startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(it))) }
                     }
                 }
@@ -680,4 +722,9 @@ class MainActivity : Activity() {
     }
 
     private fun dp(v: Float): Int = TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, v, resources.displayMetrics).toInt()
+
+    companion object {
+        /** Yazı boyutu yüzde olarak; ilk sürümdeki boyut 100'dü, küçük bulunduğu için varsayılan 150. */
+        const val DEFAULT_TEXT_SCALE = 150
+    }
 }
