@@ -433,6 +433,14 @@ class MainActivity : Activity() {
         amoledStack.addView(amoledDate, LinearLayout.LayoutParams(-1, -2).apply {
             bottomMargin = dp(24f)
         })
+        val contentRow = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER
+        }
+        val clockColumn = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            gravity = Gravity.CENTER
+        }
         amoledTimeRow = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER
@@ -440,47 +448,44 @@ class MainActivity : Activity() {
         fun digitTile(): TextView = TextView(this).apply {
             gravity = Gravity.CENTER
             includeFontPadding = false
-            setTextColor(0xFFB9C9BE.toInt())
-            typeface = Typeface.create("sans-serif-condensed", Typeface.NORMAL)
-            setTextSize(TypedValue.COMPLEX_UNIT_SP, 108f)
+            setTextColor(0xFFD1DED5.toInt())
+            typeface = Typeface.create("sans-serif", Typeface.NORMAL)
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 112f)
             setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
             background = GradientDrawable().apply {
                 setColor(0xFF080B09.toInt())
-                cornerRadius = dp(13f).toFloat()
-                setStroke(dp(1f), 0xFF1A211C.toInt())
+                cornerRadius = dp(16f).toFloat()
+                setStroke(dp(1f), 0xFF202A23.toInt())
             }
             setPadding(dp(8f), dp(7f), dp(8f), dp(11f))
         }
         amoledHour = digitTile()
         amoledMinute = digitTile()
-        amoledTimeRow.addView(amoledHour, LinearLayout.LayoutParams(dp(158f), dp(138f)).apply {
-            marginEnd = dp(7f)
+        amoledTimeRow.addView(amoledHour, LinearLayout.LayoutParams(dp(170f), dp(154f)).apply {
+            marginEnd = dp(5f)
         })
-        val colon = text(42f, 0xFF3F4B43.toInt(), bold = false).apply {
+        val colon = text(46f, 0xFF718078.toInt(), bold = false).apply {
             text = ":"
             gravity = Gravity.CENTER
             includeFontPadding = false
+            typeface = Typeface.create("sans-serif-light", Typeface.NORMAL)
             setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
         }
-        amoledTimeRow.addView(colon, LinearLayout.LayoutParams(dp(28f), dp(138f)))
-        amoledTimeRow.addView(amoledMinute, LinearLayout.LayoutParams(dp(158f), dp(138f)).apply {
-            marginStart = dp(7f)
+        amoledTimeRow.addView(colon, LinearLayout.LayoutParams(dp(25f), dp(154f)))
+        amoledTimeRow.addView(amoledMinute, LinearLayout.LayoutParams(dp(170f), dp(154f)).apply {
+            marginStart = dp(5f)
         })
-        amoledStack.addView(amoledTimeRow, LinearLayout.LayoutParams(-2, -2).apply {
-            gravity = Gravity.CENTER
-        })
-        amoledTokyo = text(15f, 0xFF65766B.toInt()).apply {
+        clockColumn.addView(amoledTimeRow, LinearLayout.LayoutParams(-2, -2))
+        amoledTokyo = text(15f, 0xFF829087.toInt()).apply {
             gravity = Gravity.CENTER
             letterSpacing = 0.08f
             setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
         }
-        amoledStack.addView(amoledTokyo, LinearLayout.LayoutParams(-1, -2).apply {
-            topMargin = dp(17f)
+        clockColumn.addView(amoledTokyo, LinearLayout.LayoutParams(-1, -2).apply {
+            topMargin = dp(18f)
         })
-        val divider = View(this).apply { setBackgroundColor(0xFF151B17.toInt()) }
-        amoledStack.addView(divider, LinearLayout.LayoutParams(dp(184f), dp(1f)).apply {
-            topMargin = dp(34f)
-            bottomMargin = dp(27f)
+        contentRow.addView(clockColumn, LinearLayout.LayoutParams(0, -2, 1.25f).apply {
+            marginEnd = dp(26f)
         })
         amoledWeatherBlock = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
@@ -517,21 +522,8 @@ class MainActivity : Activity() {
         amoledWeatherBlock.addView(amoledForecast, LinearLayout.LayoutParams(-1, -2).apply {
             topMargin = dp(13f)
         })
-        amoledStack.addView(amoledWeatherBlock, LinearLayout.LayoutParams(-1, -2))
-        val hint = text(12f, 0xFF65766B.toInt()).apply {
-            text = "FOTOĞRAF ALBÜMÜNE DÖN"
-            gravity = Gravity.CENTER
-            letterSpacing = 0.08f
-            isClickable = true
-            isFocusable = true
-            setPadding(dp(18f), dp(12f), dp(18f), dp(12f))
-            setBackgroundColor(0xFF080B09.toInt())
-            setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
-            setOnClickListener { exitAmoledMode() }
-        }
-        amoledStack.addView(hint, LinearLayout.LayoutParams(-1, -2).apply {
-            topMargin = dp(48f)
-        })
+        contentRow.addView(amoledWeatherBlock, LinearLayout.LayoutParams(0, -2, 0.9f))
+        amoledStack.addView(contentRow, LinearLayout.LayoutParams(-1, -2))
         amoledLayer.addView(amoledStack, FrameLayout.LayoutParams(-1, -1, Gravity.CENTER))
         root.addView(amoledLayer, FrameLayout.LayoutParams(-1, -1))
         layoutAmoled()
@@ -540,33 +532,42 @@ class MainActivity : Activity() {
     private fun layoutAmoled() {
         if (!::amoledStack.isInitialized) return
         val land = isLandscape()
-        amoledStack.setPadding(dp(if (land) 30f else 24f), dp(if (land) 8f else 18f),
-            dp(if (land) 30f else 24f), dp(if (land) 8f else 18f))
-        (amoledDate.layoutParams as LinearLayout.LayoutParams).bottomMargin = dp(if (land) 8f else 24f)
-        (amoledTokyo.layoutParams as LinearLayout.LayoutParams).topMargin = dp(if (land) 8f else 17f)
-        (amoledStack.getChildAt(3).layoutParams as LinearLayout.LayoutParams).apply {
-            topMargin = dp(if (land) 12f else 34f)
-            bottomMargin = dp(if (land) 10f else 27f)
+        val contentRow = amoledStack.getChildAt(1) as LinearLayout
+        val clockColumn = contentRow.getChildAt(0) as LinearLayout
+        amoledStack.setPadding(dp(if (land) 42f else 18f), dp(if (land) 20f else 18f),
+            dp(if (land) 42f else 18f), dp(if (land) 20f else 18f))
+        (amoledDate.layoutParams as LinearLayout.LayoutParams).bottomMargin = dp(if (land) 44f else 22f)
+        contentRow.orientation = if (land) LinearLayout.HORIZONTAL else LinearLayout.VERTICAL
+        clockColumn.layoutParams = if (land) {
+            LinearLayout.LayoutParams(0, -2, 1.25f).apply { marginEnd = dp(26f) }
+        } else {
+            LinearLayout.LayoutParams(-1, -2).apply { bottomMargin = dp(34f) }
         }
-        (amoledWeatherBlock.getChildAt(0).layoutParams as LinearLayout.LayoutParams).bottomMargin = dp(if (land) 4f else 8f)
-        (amoledWeatherBlock.getChildAt(2).layoutParams as LinearLayout.LayoutParams).topMargin = dp(if (land) 4f else 8f)
-        (amoledWeatherBlock.getChildAt(3).layoutParams as LinearLayout.LayoutParams).topMargin = dp(if (land) 6f else 13f)
-        (amoledStack.getChildAt(5).layoutParams as LinearLayout.LayoutParams).topMargin = dp(if (land) 12f else 48f)
-        val digits = if (land) 118f else 108f
-        amoledHour.setTextSize(TypedValue.COMPLEX_UNIT_SP, digits)
-        amoledMinute.setTextSize(TypedValue.COMPLEX_UNIT_SP, digits)
-        val tileWidth = dp(if (land) 255f else 158f)
-        val tileHeight = dp(if (land) 142f else 138f)
+        amoledWeatherBlock.layoutParams = if (land) {
+            LinearLayout.LayoutParams(0, -2, 0.9f)
+        } else {
+            LinearLayout.LayoutParams(-1, -2)
+        }
+        amoledTimeRow.gravity = Gravity.CENTER
+        val digitSize = if (land) 132f else 88f
+        val tileWidth = dp(if (land) 190f else 132f)
+        val tileHeight = dp(if (land) 174f else 120f)
+        amoledHour.setTextSize(TypedValue.COMPLEX_UNIT_SP, digitSize)
+        amoledMinute.setTextSize(TypedValue.COMPLEX_UNIT_SP, digitSize)
         for (i in listOf(0, 2)) {
-            val child = amoledTimeRow.getChildAt(i)
-            child.layoutParams = LinearLayout.LayoutParams(tileWidth, tileHeight).apply {
-                if (i == 0) marginEnd = dp(7f) else marginStart = dp(7f)
+            amoledTimeRow.getChildAt(i).layoutParams = LinearLayout.LayoutParams(tileWidth, tileHeight).apply {
+                if (i == 0) marginEnd = dp(5f) else marginStart = dp(5f)
             }
         }
-        amoledTimeRow.getChildAt(1).layoutParams = LinearLayout.LayoutParams(dp(28f), tileHeight)
-        amoledTemp.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (land) 42f else 52f)
-        amoledDetails.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (land) 12f else 14f)
-        amoledForecast.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (land) 11f else 13f)
+        amoledTimeRow.getChildAt(1).layoutParams = LinearLayout.LayoutParams(dp(25f), tileHeight)
+        amoledTemp.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (land) 64f else 52f)
+        amoledDetails.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (land) 17f else 14f)
+        amoledForecast.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (land) 15f else 13f)
+        (amoledWeatherBlock.getChildAt(0).layoutParams as LinearLayout.LayoutParams).bottomMargin = dp(12f)
+        (amoledWeatherBlock.getChildAt(2).layoutParams as LinearLayout.LayoutParams).topMargin = dp(12f)
+        (amoledWeatherBlock.getChildAt(3).layoutParams as LinearLayout.LayoutParams).topMargin = dp(18f)
+        amoledTokyo.textSize = if (land) 17f else 15f
+        amoledTokyo.setPadding(0, dp(4f), 0, 0)
         amoledStack.requestLayout()
     }
 
