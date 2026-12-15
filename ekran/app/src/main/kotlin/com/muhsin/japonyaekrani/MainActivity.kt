@@ -71,6 +71,9 @@ class MainActivity : Activity() {
     /** Deneme için: "gece" adlı false değerli bir intent ekstrası gece karartmasını bu açılışta kapatır. */
     private var nightAllowed = true
     private var photoOnly = false
+    /** AMOLED saat ekranı: otomatik döngü sonu veya kullanıcı isteğiyle açılır. */
+    private var amoledMode = false
+    private var pendingAmoledMode = false
     private var safeLeft = 0
     private var safeTop = 0
     private var safeRight = 0
@@ -100,6 +103,19 @@ class MainActivity : Activity() {
     private lateinit var controls: LinearLayout
     private lateinit var counter: TextView
 
+    // AMOLED bekleme ekranı
+    private lateinit var amoledLayer: FrameLayout
+    private lateinit var amoledStack: LinearLayout
+    private lateinit var amoledTimeRow: LinearLayout
+    private lateinit var amoledHour: TextView
+    private lateinit var amoledMinute: TextView
+    private lateinit var amoledDate: TextView
+    private lateinit var amoledTokyo: TextView
+    private lateinit var amoledWeatherBlock: LinearLayout
+    private lateinit var amoledTemp: TextView
+    private lateinit var amoledDetails: TextView
+    private lateinit var amoledForecast: TextView
+
     private val tick = object : Runnable {
         override fun run() {
             onTick()
@@ -113,6 +129,12 @@ class MainActivity : Activity() {
             val r = dp(6f)
             pad.translationX = Random.nextInt(-r, r + 1).toFloat()
             pad.translationY = Random.nextInt(-r, r + 1).toFloat()
+            // AMOLED içerikleri de birkaç dakikada bir az miktarda kaydırılır.
+            if (::amoledStack.isInitialized && amoledMode) {
+                val shift = max(1, r / 2)
+                amoledStack.translationX = Random.nextInt(-shift, shift + 1).toFloat()
+                amoledStack.translationY = Random.nextInt(-shift, shift + 1).toFloat()
+            }
             ui.postDelayed(this, 4 * 60_000L)
         }
     }
@@ -120,6 +142,7 @@ class MainActivity : Activity() {
     private val photoTick = object : Runnable {
         override fun run() {
             onPhotoTick()
+            if (amoledMode) return
             val now = System.currentTimeMillis()
             val n = current()?.photos?.size ?: 1
             val next = Schedule.nextPhotoAt(startedAt, now, intervalMs(), n)
@@ -139,6 +162,7 @@ class MainActivity : Activity() {
             prefs.edit().remove("intervalMin").putInt("ayarSurumu", 2).apply()
         }
         nightAllowed = intent?.getBooleanExtra("gece", true) ?: true
+        amoledMode = prefs.getBoolean("amoledMode", false)
         // Deneme için: "yazi" ekstrası (100–200) yazı boyutunu ayarlar.
         intent?.getIntExtra("yazi", 0)?.takeIf { it in 100..200 }?.let { prefs.edit().putInt("textScale", it).apply() }
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
@@ -157,16 +181,23 @@ class MainActivity : Activity() {
         startedAt = prefs.getLong("startedAt", System.currentTimeMillis())
         catchUp()
         showPlace(animate = false)
+        if (amoledMode || pendingAmoledMode) enterAmoledMode()
     }
 
     override fun onResume() {
         super.onResume()
         hideSystemBars()
-        catchUp()
-        showPlace(animate = false)
+        if (!amoledMode) {
+            catchUp()
+            if (pendingAmoledMode) enterAmoledMode() else showPlace(animate = false)
+        } else {
+            renderClock()
+            renderAmoledWeather()
+        }
         ui.removeCallbacks(tick); ui.post(tick)
         ui.removeCallbacks(shift); ui.postDelayed(shift, 4 * 60_000L)
-        ui.removeCallbacks(photoTick); ui.post(photoTick)
+        ui.removeCallbacks(photoTick)
+        if (!amoledMode) ui.post(photoTick)
     }
 
     override fun onPause() {
@@ -190,6 +221,12 @@ class MainActivity : Activity() {
 
     override fun onConfigurationChanged(newConfig: Configuration) {
         super.onConfigurationChanged(newConfig)
+        if (amoledMode) {
+            layoutAmoled()
+            renderClock()
+            renderAmoledWeather()
+            return
+        }
         layoutForOrientation()
         loadPhoto(currentPhoto(), animate = false)
         renderWeather()
@@ -207,7 +244,15 @@ class MainActivity : Activity() {
 
     /** Uygulama kapalıyken ya da ekran arkadayken geçen süreyi telafi eder. */
     private fun catchUp(): Boolean {
-        val (p, s) = Schedule.advance(pos, startedAt, System.currentTimeMillis(), intervalMs(), order.size)
+        if (amoledMode) return false
+        val now = System.currentTimeMillis()
+        val interval = intervalMs()
+        val elapsedSteps = if (now >= startedAt && interval > 0L) (now - startedAt) / interval else 0L
+        if (prefs.getBoolean("amoledOnFinish", true) && order.isNotEmpty() &&
+            elapsedSteps > 0L && pos.toLong() + elapsedSteps >= order.size.toLong()) {
+            pendingAmoledMode = true
+        }
+        val (p, s) = Schedule.advance(pos, startedAt, now, interval, order.size)
         val changed = p != pos
         pos = p; startedAt = s
         if (changed) save()
@@ -229,7 +274,10 @@ class MainActivity : Activity() {
 
     /** Sınırda: süre dolduysa yeni yere geç, değilse aynı yerin sıradaki fotoğrafına. */
     private fun onPhotoTick() {
-        if (catchUp()) { showPlace(animate = true); return }
+        if (amoledMode) return
+        val changed = catchUp()
+        if (pendingAmoledMode) { enterAmoledMode(); return }
+        if (changed) { showPlace(animate = true); return }
         val p = current() ?: return
         val i = Schedule.photoIndex(startedAt, System.currentTimeMillis(), intervalMs(), p.photos.size)
         if (i != photoIdx) { photoIdx = i; renderCredit(); renderBody(); loadPhoto(currentPhoto(), animate = true) }
@@ -314,8 +362,11 @@ class MainActivity : Activity() {
         controls.addView(button("‹ Önceki") { go(-1); pokeControls() })
         controls.addView(counter)
         controls.addView(button("Sonraki ›") { go(1); pokeControls() })
+        controls.addView(button("Saat") { enterAmoledMode() })
         controls.addView(button("Ayarlar") { openSettings() })
         pad.addView(controls, FrameLayout.LayoutParams(-2, -2, Gravity.TOP or Gravity.CENTER_HORIZONTAL))
+
+        buildAmoledViews()
 
         val detector = GestureDetector(this, object : GestureDetector.SimpleOnGestureListener() {
             override fun onDown(e: MotionEvent) = true
@@ -326,6 +377,10 @@ class MainActivity : Activity() {
         // Kaydırma: hız ne olursa olsun parmak kalkınca yatay mesafeye bakılır (yavaş kaydırma ve ağır karelerde de çalışsın)
         var downX = 0f; var downY = 0f
         root.setOnTouchListener { _, ev ->
+            if (amoledMode) {
+                if (ev.actionMasked == MotionEvent.ACTION_UP) exitAmoledMode()
+                return@setOnTouchListener true
+            }
             when (ev.actionMasked) {
                 MotionEvent.ACTION_DOWN -> { downX = ev.x; downY = ev.y }
                 MotionEvent.ACTION_UP -> {
@@ -349,6 +404,175 @@ class MainActivity : Activity() {
             insets
         }
         layoutForOrientation()
+    }
+
+    /** Tam siyah zeminli, düşük parlaklıklı flip-clock bekleme ekranı. */
+    private fun buildAmoledViews() {
+        amoledLayer = FrameLayout(this).apply {
+            setBackgroundColor(Color.BLACK)
+            visibility = View.GONE
+            isClickable = true
+        }
+        amoledStack = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            gravity = Gravity.CENTER
+            setPadding(dp(28f), dp(24f), dp(28f), dp(24f))
+        }
+        amoledDate = text(17f, 0xFF65766B.toInt(), bold = true).apply {
+            gravity = Gravity.CENTER
+            letterSpacing = 0.12f
+            setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
+        }
+        amoledStack.addView(amoledDate, LinearLayout.LayoutParams(-1, -2).apply {
+            bottomMargin = dp(24f)
+        })
+        amoledTimeRow = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER
+        }
+        fun digitTile(): TextView = TextView(this).apply {
+            gravity = Gravity.CENTER
+            includeFontPadding = false
+            setTextColor(0xFFB9C9BE.toInt())
+            typeface = Typeface.create("sans-serif-condensed", Typeface.NORMAL)
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 82f)
+            setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
+            background = GradientDrawable().apply {
+                setColor(0xFF080B09.toInt())
+                cornerRadius = dp(13f).toFloat()
+                setStroke(dp(1f), 0xFF1A211C.toInt())
+            }
+            setPadding(dp(8f), dp(7f), dp(8f), dp(11f))
+        }
+        amoledHour = digitTile()
+        amoledMinute = digitTile()
+        amoledTimeRow.addView(amoledHour, LinearLayout.LayoutParams(0, dp(112f), 1f).apply {
+            marginEnd = dp(7f)
+        })
+        val colon = text(42f, 0xFF3F4B43.toInt(), bold = false).apply {
+            text = ":"
+            gravity = Gravity.CENTER
+            includeFontPadding = false
+            setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
+        }
+        amoledTimeRow.addView(colon, LinearLayout.LayoutParams(dp(34f), dp(112f)))
+        amoledTimeRow.addView(amoledMinute, LinearLayout.LayoutParams(0, dp(112f), 1f).apply {
+            marginStart = dp(7f)
+        })
+        amoledStack.addView(amoledTimeRow, LinearLayout.LayoutParams(-1, -2))
+        amoledTokyo = text(15f, 0xFF65766B.toInt()).apply {
+            gravity = Gravity.CENTER
+            letterSpacing = 0.08f
+            setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
+        }
+        amoledStack.addView(amoledTokyo, LinearLayout.LayoutParams(-1, -2).apply {
+            topMargin = dp(17f)
+        })
+        val divider = View(this).apply { setBackgroundColor(0xFF151B17.toInt()) }
+        amoledStack.addView(divider, LinearLayout.LayoutParams(dp(184f), dp(1f)).apply {
+            topMargin = dp(34f)
+            bottomMargin = dp(27f)
+        })
+        amoledWeatherBlock = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            gravity = Gravity.CENTER
+        }
+        val weatherLabel = text(12f, 0xFF5D7063.toInt(), bold = true).apply {
+            text = "İSTANBUL  ·  GÜNCEL HAVA"
+            gravity = Gravity.CENTER
+            letterSpacing = 0.13f
+            setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
+        }
+        amoledWeatherBlock.addView(weatherLabel, LinearLayout.LayoutParams(-1, -2).apply {
+            bottomMargin = dp(8f)
+        })
+        amoledTemp = text(52f, 0xFFB8C9BD.toInt()).apply {
+            gravity = Gravity.CENTER
+            typeface = Typeface.create("sans-serif-light", Typeface.NORMAL)
+            includeFontPadding = false
+            setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
+        }
+        amoledWeatherBlock.addView(amoledTemp)
+        amoledDetails = text(14f, 0xFF718076.toInt()).apply {
+            gravity = Gravity.CENTER
+            setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
+        }
+        amoledWeatherBlock.addView(amoledDetails, LinearLayout.LayoutParams(-1, -2).apply {
+            topMargin = dp(8f)
+        })
+        amoledForecast = text(13f, 0xFF58665D.toInt()).apply {
+            gravity = Gravity.CENTER
+            letterSpacing = 0.025f
+            setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
+        }
+        amoledWeatherBlock.addView(amoledForecast, LinearLayout.LayoutParams(-1, -2).apply {
+            topMargin = dp(13f)
+        })
+        amoledStack.addView(amoledWeatherBlock, LinearLayout.LayoutParams(-1, -2))
+        val hint = text(10f, 0xFF303B34.toInt()).apply {
+            text = "FOTOĞRAF ÇERÇEVESİNE DÖNMEK İÇİN DOKUN"
+            gravity = Gravity.CENTER
+            letterSpacing = 0.08f
+            setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
+        }
+        amoledStack.addView(hint, LinearLayout.LayoutParams(-1, -2).apply {
+            topMargin = dp(48f)
+        })
+        amoledLayer.addView(amoledStack, FrameLayout.LayoutParams(-1, -1, Gravity.CENTER))
+        root.addView(amoledLayer, FrameLayout.LayoutParams(-1, -1))
+        layoutAmoled()
+    }
+
+    private fun layoutAmoled() {
+        if (!::amoledStack.isInitialized) return
+        val land = isLandscape()
+        amoledStack.setPadding(dp(if (land) 44f else 24f), dp(18f), dp(if (land) 44f else 24f), dp(18f))
+        val digits = if (land) 66f else 82f
+        amoledHour.setTextSize(TypedValue.COMPLEX_UNIT_SP, digits)
+        amoledMinute.setTextSize(TypedValue.COMPLEX_UNIT_SP, digits)
+        val tileHeight = dp(if (land) 94f else 112f)
+        for (i in 0 until amoledTimeRow.childCount) {
+            val child = amoledTimeRow.getChildAt(i)
+            val lp = child.layoutParams
+            lp.height = tileHeight
+            child.layoutParams = lp
+        }
+        amoledTemp.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (land) 42f else 52f)
+        amoledDetails.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (land) 12f else 14f)
+        amoledForecast.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (land) 11f else 13f)
+        amoledStack.requestLayout()
+    }
+
+    private fun enterAmoledMode() {
+        pendingAmoledMode = false
+        amoledMode = true
+        prefs.edit().putBoolean("amoledMode", true).apply()
+        ui.removeCallbacks(photoTick)
+        zoom?.cancel()
+        photoFront.animate().cancel()
+        photoBack.setImageDrawable(null)
+        controls.visibility = View.GONE
+        amoledLayer.visibility = View.VISIBLE
+        renderClock()
+        renderAmoledWeather()
+        layoutAmoled()
+        window.attributes = window.attributes.apply { screenBrightness = 0.045f }
+        hideSystemBars()
+    }
+
+    private fun exitAmoledMode() {
+        if (!amoledMode) return
+        amoledMode = false
+        prefs.edit().putBoolean("amoledMode", false).apply()
+        amoledLayer.visibility = View.GONE
+        startedAt = System.currentTimeMillis()
+        save()
+        showPlace(animate = false)
+        applyNight()
+        amoledStack.translationX = 0f
+        amoledStack.translationY = 0f
+        ui.removeCallbacks(photoTick)
+        ui.post(photoTick)
     }
 
     private fun photoView() = ImageView(this).apply {
@@ -543,6 +767,16 @@ class MainActivity : Activity() {
         clock.text = SimpleDateFormat("HH:mm", tr).format(now)
         dateLine.text = SimpleDateFormat("d MMMM EEEE", tr).format(now)
         tokyoLine.text = "Tokyo " + SimpleDateFormat("HH:mm", tr).apply { timeZone = TimeZone.getTimeZone("Asia/Tokyo") }.format(now)
+        if (::amoledHour.isInitialized) {
+            val hm = SimpleDateFormat("HH:mm", tr).format(now)
+            amoledHour.text = hm.substring(0, 2)
+            amoledMinute.text = hm.substring(3, 5)
+            amoledDate.text = SimpleDateFormat("EEEE, d MMMM", tr).format(now).uppercase(tr)
+            val tokyo = SimpleDateFormat("HH:mm", tr).apply {
+                timeZone = TimeZone.getTimeZone("Asia/Tokyo")
+            }.format(now)
+            amoledTokyo.text = "TOKYO  $tokyo"
+        }
     }
 
     // ---------------------------------------------------------------- hava
@@ -574,6 +808,7 @@ class MainActivity : Activity() {
         val n = weatherNow
         if (!prefs.getBoolean("weather", true) || (n == null && weatherDays.isEmpty())) {
             wxBox.visibility = View.GONE
+            renderAmoledWeather()
             return
         }
         wxBox.visibility = View.VISIBLE
@@ -592,12 +827,41 @@ class MainActivity : Activity() {
         )
         wxDays.text = days.joinToString(" · ")
         wxDays.visibility = if (days.isEmpty()) View.GONE else View.VISIBLE
-        root.post { fitBody() }
+        renderAmoledWeather()
+        root.post { if (!amoledMode) fitBody() }
+    }
+
+    /** AMOLED panelinde yalnızca mevcut API'nin gerçekten sağladığı veriler gösterilir. */
+    private fun renderAmoledWeather() {
+        if (!::amoledWeatherBlock.isInitialized) return
+        if (!prefs.getBoolean("weather", true)) {
+            amoledWeatherBlock.visibility = View.GONE
+            return
+        }
+        amoledWeatherBlock.visibility = View.VISIBLE
+        val n = weatherNow
+        amoledTemp.text = n?.let { Weather.deg(it.temp) } ?: "—"
+        val details = mutableListOf<String>()
+        n?.feels?.let { details += "Hissedilen ${Weather.deg(it)}" }
+        n?.humidity?.let { details += "Nem %${Math.round(it)}" }
+        if (n != null && !n.live) details += "Eski veri"
+        amoledDetails.text = if (details.isEmpty()) "Güncel gözlem bekleniyor" else details.joinToString("   ·   ")
+        val keys = dayKeys()
+        val forecast = listOfNotNull(
+            weatherDays[keys[0]]?.let { "BUGÜN  ${Weather.deg(it.min)} / ${Weather.deg(it.max)}" },
+            weatherDays[keys[1]]?.let { "YARIN  ${Weather.deg(it.min)} / ${Weather.deg(it.max)}" },
+        )
+        amoledForecast.text = forecast.joinToString("     ")
+        amoledForecast.visibility = if (forecast.isEmpty()) View.GONE else View.VISIBLE
     }
 
     // ---------------------------------------------------------------- gece, düğmeler, ayarlar
 
     private fun applyNight() {
+        if (amoledMode) {
+            window.attributes = window.attributes.apply { screenBrightness = 0.045f }
+            return
+        }
         val hideText = night || photoOnly
         card.animate().alpha(if (hideText) 0f else 1f).setDuration(600).start()
         credit.animate().alpha(if (hideText) 0f else 1f).setDuration(600).start()
@@ -644,6 +908,8 @@ class MainActivity : Activity() {
             "Hava durumu: " + if (prefs.getBoolean("weather", true)) "Açık" else "Kapalı",
             "Ekran yönü: $orientLabel",
             "Fotoğrafın Commons sayfası",
+            "AMOLED saat ekranını şimdi aç",
+            "Döngü sonunda AMOLED: " + if (prefs.getBoolean("amoledOnFinish", true)) "Açık" else "Kapalı",
         )
         AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
             .setTitle("Japonya Ekranı · sürüm " + packageManager.getPackageInfo(packageName, 0).versionName)
@@ -691,6 +957,8 @@ class MainActivity : Activity() {
                     6 -> currentPhoto()?.page?.takeIf { it.startsWith("https://commons.wikimedia.org/") }?.let {
                         runCatching { startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(it))) }
                     }
+                    7 -> enterAmoledMode()
+                    8 -> prefs.edit().putBoolean("amoledOnFinish", !prefs.getBoolean("amoledOnFinish", true)).apply()
                 }
             }
             .setNegativeButton("Kapat", null)
