@@ -400,10 +400,10 @@ class MainActivity : Activity() {
             val cut = if (Build.VERSION.SDK_INT >= 28) insets.displayCutout else null
             safeLeft = cut?.safeInsetLeft ?: 0; safeTop = cut?.safeInsetTop ?: 0
             safeRight = cut?.safeInsetRight ?: 0; safeBottom = cut?.safeInsetBottom ?: 0
-            layoutForOrientation()
+            if (amoledMode) layoutAmoled() else layoutForOrientation()
             insets
         }
-        layoutForOrientation()
+        if (amoledMode) layoutAmoled() else layoutForOrientation()
     }
 
     /** Tam siyah zeminli, düşük parlaklıklı flip-clock bekleme ekranı. */
@@ -526,7 +526,18 @@ class MainActivity : Activity() {
     private fun layoutAmoled() {
         if (!::amoledStack.isInitialized) return
         val land = isLandscape()
-        amoledStack.setPadding(dp(if (land) 44f else 24f), dp(18f), dp(if (land) 44f else 24f), dp(18f))
+        amoledStack.setPadding(dp(if (land) 30f else 24f), dp(if (land) 8f else 18f),
+            dp(if (land) 30f else 24f), dp(if (land) 8f else 18f))
+        (amoledDate.layoutParams as LinearLayout.LayoutParams).bottomMargin = dp(if (land) 8f else 24f)
+        (amoledTokyo.layoutParams as LinearLayout.LayoutParams).topMargin = dp(if (land) 8f else 17f)
+        (amoledStack.getChildAt(3).layoutParams as LinearLayout.LayoutParams).apply {
+            topMargin = dp(if (land) 12f else 34f)
+            bottomMargin = dp(if (land) 10f else 27f)
+        }
+        (amoledWeatherBlock.getChildAt(0).layoutParams as LinearLayout.LayoutParams).bottomMargin = dp(if (land) 4f else 8f)
+        (amoledWeatherBlock.getChildAt(2).layoutParams as LinearLayout.LayoutParams).topMargin = dp(if (land) 4f else 8f)
+        (amoledWeatherBlock.getChildAt(3).layoutParams as LinearLayout.LayoutParams).topMargin = dp(if (land) 6f else 13f)
+        (amoledStack.getChildAt(5).layoutParams as LinearLayout.LayoutParams).topMargin = dp(if (land) 12f else 48f)
         val digits = if (land) 66f else 82f
         amoledHour.setTextSize(TypedValue.COMPLEX_UNIT_SP, digits)
         amoledMinute.setTextSize(TypedValue.COMPLEX_UNIT_SP, digits)
