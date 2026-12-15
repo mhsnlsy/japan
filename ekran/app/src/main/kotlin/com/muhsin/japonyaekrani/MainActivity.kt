@@ -1023,7 +1023,7 @@ class MainActivity : Activity() {
             .create()
         seek.setOnSeekBarChangeListener(object : android.widget.SeekBar.OnSeekBarChangeListener {
             override fun onProgressChanged(bar: android.widget.SeekBar?, progress: Int, fromUser: Boolean) {
-                value.text = "%\u0024{progress + 5}"
+                value.text = "%" + (progress + 5)
             }
             override fun onStartTrackingTouch(bar: android.widget.SeekBar?) {}
             override fun onStopTrackingTouch(bar: android.widget.SeekBar?) {}
