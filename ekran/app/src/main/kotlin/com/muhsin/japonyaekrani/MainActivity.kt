@@ -588,7 +588,7 @@ class MainActivity : Activity() {
     }
 
     private fun applyAmoledBrightness() {
-        val level = prefs.getInt("amoledBrightness", 15).coerceIn(5, 100)
+        val level = prefs.getInt("amoledBrightness", 30).coerceIn(5, 100)
         window.attributes = window.attributes.apply { screenBrightness = level / 100f }
     }
 
@@ -941,7 +941,7 @@ class MainActivity : Activity() {
             "Ekran yönü: $orientLabel",
             "Fotoğrafın Commons sayfası",
             "Döngü sonunda AMOLED: " + if (prefs.getBoolean("amoledOnFinish", true)) "Açık" else "Kapalı",
-            "AMOLED parlaklığı: %" + prefs.getInt("amoledBrightness", 15),
+            "AMOLED parlaklığı: %" + prefs.getInt("amoledBrightness", 30),
         )
         AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
             .setTitle("Japonya Ekranı · sürüm " + packageManager.getPackageInfo(packageName, 0).versionName)
@@ -999,7 +999,7 @@ class MainActivity : Activity() {
     }
 
     private fun showAmoledBrightnessDialog() {
-        val current = prefs.getInt("amoledBrightness", 15).coerceIn(5, 100)
+        val current = prefs.getInt("amoledBrightness", 30).coerceIn(5, 100)
         val wrap = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(24f), dp(12f), dp(24f), dp(8f))
