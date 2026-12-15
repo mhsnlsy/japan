@@ -102,6 +102,7 @@ class MainActivity : Activity() {
     private lateinit var credit: TextView
     private lateinit var controls: LinearLayout
     private lateinit var counter: TextView
+    private lateinit var amoledQuickButton: TextView
 
     // AMOLED bekleme ekranı
     private lateinit var amoledLayer: FrameLayout
@@ -362,9 +363,28 @@ class MainActivity : Activity() {
         controls.addView(button("‹ Önceki") { go(-1); pokeControls() })
         controls.addView(counter)
         controls.addView(button("Sonraki ›") { go(1); pokeControls() })
-        controls.addView(button("Saat") { enterAmoledMode() })
         controls.addView(button("Ayarlar") { openSettings() })
         pad.addView(controls, FrameLayout.LayoutParams(-2, -2, Gravity.TOP or Gravity.CENTER_HORIZONTAL))
+
+        // Saat moduna tek dokunuşla geçiş için uygulama ekranında sürekli görünen kısayol.
+        amoledQuickButton = TextView(this).apply {
+            text = "◷  Saat"
+            gravity = Gravity.CENTER
+            includeFontPadding = false
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 13f)
+            setTextColor(0xFFB9C9BE.toInt())
+            setPadding(dp(15f), dp(10f), dp(15f), dp(10f))
+            background = GradientDrawable().apply {
+                setColor(0xD9090D0B.toInt())
+                cornerRadius = dp(20f).toFloat()
+                setStroke(dp(1f), 0x66485A4D)
+            }
+            setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
+            contentDescription = "AMOLED saat modunu aç"
+            elevation = dp(5f).toFloat()
+            setOnClickListener { enterAmoledMode() }
+        }
+        pad.addView(amoledQuickButton, FrameLayout.LayoutParams(-2, -2, Gravity.END or Gravity.CENTER_VERTICAL))
 
         buildAmoledViews()
 
