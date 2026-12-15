@@ -418,6 +418,7 @@ class MainActivity : Activity() {
             setBackgroundColor(Color.BLACK)
             visibility = View.GONE
             isClickable = true
+            setOnClickListener { exitAmoledMode() }
         }
         amoledStack = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
@@ -441,7 +442,7 @@ class MainActivity : Activity() {
             includeFontPadding = false
             setTextColor(0xFFB9C9BE.toInt())
             typeface = Typeface.create("sans-serif-condensed", Typeface.NORMAL)
-            setTextSize(TypedValue.COMPLEX_UNIT_SP, 82f)
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 108f)
             setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
             background = GradientDrawable().apply {
                 setColor(0xFF080B09.toInt())
@@ -452,7 +453,7 @@ class MainActivity : Activity() {
         }
         amoledHour = digitTile()
         amoledMinute = digitTile()
-        amoledTimeRow.addView(amoledHour, LinearLayout.LayoutParams(0, dp(112f), 1f).apply {
+        amoledTimeRow.addView(amoledHour, LinearLayout.LayoutParams(dp(158f), dp(138f)).apply {
             marginEnd = dp(7f)
         })
         val colon = text(42f, 0xFF3F4B43.toInt(), bold = false).apply {
@@ -461,11 +462,13 @@ class MainActivity : Activity() {
             includeFontPadding = false
             setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
         }
-        amoledTimeRow.addView(colon, LinearLayout.LayoutParams(dp(34f), dp(112f)))
-        amoledTimeRow.addView(amoledMinute, LinearLayout.LayoutParams(0, dp(112f), 1f).apply {
+        amoledTimeRow.addView(colon, LinearLayout.LayoutParams(dp(28f), dp(138f)))
+        amoledTimeRow.addView(amoledMinute, LinearLayout.LayoutParams(dp(158f), dp(138f)).apply {
             marginStart = dp(7f)
         })
-        amoledStack.addView(amoledTimeRow, LinearLayout.LayoutParams(-1, -2))
+        amoledStack.addView(amoledTimeRow, LinearLayout.LayoutParams(-2, -2).apply {
+            gravity = Gravity.CENTER
+        })
         amoledTokyo = text(15f, 0xFF65766B.toInt()).apply {
             gravity = Gravity.CENTER
             letterSpacing = 0.08f
@@ -515,11 +518,16 @@ class MainActivity : Activity() {
             topMargin = dp(13f)
         })
         amoledStack.addView(amoledWeatherBlock, LinearLayout.LayoutParams(-1, -2))
-        val hint = text(10f, 0xFF303B34.toInt()).apply {
-            text = "FOTOĞRAF ÇERÇEVESİNE DÖNMEK İÇİN DOKUN"
+        val hint = text(12f, 0xFF65766B.toInt()).apply {
+            text = "FOTOĞRAF ALBÜMÜNE DÖN"
             gravity = Gravity.CENTER
             letterSpacing = 0.08f
+            isClickable = true
+            isFocusable = true
+            setPadding(dp(18f), dp(12f), dp(18f), dp(12f))
+            setBackgroundColor(0xFF080B09.toInt())
             setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
+            setOnClickListener { exitAmoledMode() }
         }
         amoledStack.addView(hint, LinearLayout.LayoutParams(-1, -2).apply {
             topMargin = dp(48f)
@@ -544,16 +552,18 @@ class MainActivity : Activity() {
         (amoledWeatherBlock.getChildAt(2).layoutParams as LinearLayout.LayoutParams).topMargin = dp(if (land) 4f else 8f)
         (amoledWeatherBlock.getChildAt(3).layoutParams as LinearLayout.LayoutParams).topMargin = dp(if (land) 6f else 13f)
         (amoledStack.getChildAt(5).layoutParams as LinearLayout.LayoutParams).topMargin = dp(if (land) 12f else 48f)
-        val digits = if (land) 66f else 82f
+        val digits = if (land) 118f else 108f
         amoledHour.setTextSize(TypedValue.COMPLEX_UNIT_SP, digits)
         amoledMinute.setTextSize(TypedValue.COMPLEX_UNIT_SP, digits)
-        val tileHeight = dp(if (land) 94f else 112f)
-        for (i in 0 until amoledTimeRow.childCount) {
+        val tileWidth = dp(if (land) 255f else 158f)
+        val tileHeight = dp(if (land) 142f else 138f)
+        for (i in listOf(0, 2)) {
             val child = amoledTimeRow.getChildAt(i)
-            val lp = child.layoutParams
-            lp.height = tileHeight
-            child.layoutParams = lp
+            child.layoutParams = LinearLayout.LayoutParams(tileWidth, tileHeight).apply {
+                if (i == 0) marginEnd = dp(7f) else marginStart = dp(7f)
+            }
         }
+        amoledTimeRow.getChildAt(1).layoutParams = LinearLayout.LayoutParams(dp(28f), tileHeight)
         amoledTemp.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (land) 42f else 52f)
         amoledDetails.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (land) 12f else 14f)
         amoledForecast.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (land) 11f else 13f)
@@ -573,8 +583,13 @@ class MainActivity : Activity() {
         renderClock()
         renderAmoledWeather()
         layoutAmoled()
-        window.attributes = window.attributes.apply { screenBrightness = 0.045f }
+        applyAmoledBrightness()
         hideSystemBars()
+    }
+
+    private fun applyAmoledBrightness() {
+        val level = prefs.getInt("amoledBrightness", 15).coerceIn(5, 100)
+        window.attributes = window.attributes.apply { screenBrightness = level / 100f }
     }
 
     private fun exitAmoledMode() {
@@ -876,7 +891,7 @@ class MainActivity : Activity() {
 
     private fun applyNight() {
         if (amoledMode) {
-            window.attributes = window.attributes.apply { screenBrightness = 0.045f }
+            applyAmoledBrightness()
             return
         }
         val hideText = night || photoOnly
@@ -926,6 +941,7 @@ class MainActivity : Activity() {
             "Ekran yönü: $orientLabel",
             "Fotoğrafın Commons sayfası",
             "Döngü sonunda AMOLED: " + if (prefs.getBoolean("amoledOnFinish", true)) "Açık" else "Kapalı",
+            "AMOLED parlaklığı: %" + prefs.getInt("amoledBrightness", 15),
         )
         AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
             .setTitle("Japonya Ekranı · sürüm " + packageManager.getPackageInfo(packageName, 0).versionName)
@@ -973,12 +989,56 @@ class MainActivity : Activity() {
                     6 -> currentPhoto()?.page?.takeIf { it.startsWith("https://commons.wikimedia.org/") }?.let {
                         runCatching { startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(it))) }
                     }
-                    7 -> prefs.edit().putBoolean("amoledOnFinish", !prefs.getBoolean("amoledOnFinish", true)).apply()
+                    7 -> showAmoledBrightnessDialog()
+                    8 -> prefs.edit().putBoolean("amoledOnFinish", !prefs.getBoolean("amoledOnFinish", true)).apply()
                 }
             }
             .setNegativeButton("Kapat", null)
             .setOnDismissListener { hideSystemBars() }
             .show()
+    }
+
+    private fun showAmoledBrightnessDialog() {
+        val current = prefs.getInt("amoledBrightness", 15).coerceIn(5, 100)
+        val wrap = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(24f), dp(12f), dp(24f), dp(8f))
+        }
+        val value = TextView(this).apply {
+            text = "%$current"
+            textSize = 18f
+            gravity = Gravity.CENTER
+        }
+        val seek = android.widget.SeekBar(this).apply {
+            max = 95
+            progress = current - 5
+        }
+        wrap.addView(value, LinearLayout.LayoutParams(-1, -2))
+        wrap.addView(seek, LinearLayout.LayoutParams(-1, -2))
+        val dialog = AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+            .setTitle("AMOLED ekran parlaklığı")
+            .setView(wrap)
+            .setNegativeButton("Kapat", null)
+            .setPositiveButton("Kaydet", null)
+            .create()
+        seek.setOnSeekBarChangeListener(object : android.widget.SeekBar.OnSeekBarChangeListener {
+            override fun onProgressChanged(bar: android.widget.SeekBar?, progress: Int, fromUser: Boolean) {
+                value.text = "%\u0024{progress + 5}"
+            }
+            override fun onStartTrackingTouch(bar: android.widget.SeekBar?) {}
+            override fun onStopTrackingTouch(bar: android.widget.SeekBar?) {}
+        })
+        dialog.setOnShowListener {
+            dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
+                val level = seek.progress + 5
+                prefs.edit().putInt("amoledBrightness", level).apply()
+                if (amoledMode) applyAmoledBrightness()
+                dialog.dismiss()
+            }
+            hideSystemBars()
+        }
+        dialog.setOnDismissListener { hideSystemBars() }
+        dialog.show()
     }
 
     private fun applyOrientationSetting() {
