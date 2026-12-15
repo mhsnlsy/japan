@@ -102,7 +102,6 @@ class MainActivity : Activity() {
     private lateinit var credit: TextView
     private lateinit var controls: LinearLayout
     private lateinit var counter: TextView
-    private lateinit var amoledQuickButton: TextView
 
     // AMOLED bekleme ekranı
     private lateinit var amoledLayer: FrameLayout
@@ -320,7 +319,14 @@ class MainActivity : Activity() {
 
         // Sol üst: saat
         val clockBox = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        clock = text(64f, Color.WHITE, bold = false).apply { typeface = Typeface.create("sans-serif-light", Typeface.NORMAL); includeFontPadding = false }
+        clock = text(64f, Color.WHITE, bold = false).apply {
+            typeface = Typeface.create("sans-serif-light", Typeface.NORMAL)
+            includeFontPadding = false
+            isClickable = true
+            isFocusable = true
+            contentDescription = "AMOLED saat modunu aç"
+            setOnClickListener { enterAmoledMode() }
+        }
         dateLine = text(17f, 0xE6FFFFFF.toInt())
         tokyoLine = text(15f, 0xB3FFFFFF.toInt())
         clockBox.addView(clock); clockBox.addView(dateLine); clockBox.addView(tokyoLine)
@@ -365,26 +371,6 @@ class MainActivity : Activity() {
         controls.addView(button("Sonraki ›") { go(1); pokeControls() })
         controls.addView(button("Ayarlar") { openSettings() })
         pad.addView(controls, FrameLayout.LayoutParams(-2, -2, Gravity.TOP or Gravity.CENTER_HORIZONTAL))
-
-        // Saat moduna tek dokunuşla geçiş için uygulama ekranında sürekli görünen kısayol.
-        amoledQuickButton = TextView(this).apply {
-            text = "◷  Saat"
-            gravity = Gravity.CENTER
-            includeFontPadding = false
-            setTextSize(TypedValue.COMPLEX_UNIT_SP, 13f)
-            setTextColor(0xFFB9C9BE.toInt())
-            setPadding(dp(15f), dp(10f), dp(15f), dp(10f))
-            background = GradientDrawable().apply {
-                setColor(0xD9090D0B.toInt())
-                cornerRadius = dp(20f).toFloat()
-                setStroke(dp(1f), 0x66485A4D)
-            }
-            setShadowLayer(0f, 0f, 0f, Color.TRANSPARENT)
-            contentDescription = "AMOLED saat modunu aç"
-            elevation = dp(5f).toFloat()
-            setOnClickListener { enterAmoledMode() }
-        }
-        pad.addView(amoledQuickButton, FrameLayout.LayoutParams(-2, -2, Gravity.END or Gravity.CENTER_VERTICAL))
 
         buildAmoledViews()
 
@@ -939,7 +925,6 @@ class MainActivity : Activity() {
             "Hava durumu: " + if (prefs.getBoolean("weather", true)) "Açık" else "Kapalı",
             "Ekran yönü: $orientLabel",
             "Fotoğrafın Commons sayfası",
-            "AMOLED saat ekranını şimdi aç",
             "Döngü sonunda AMOLED: " + if (prefs.getBoolean("amoledOnFinish", true)) "Açık" else "Kapalı",
         )
         AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
@@ -988,8 +973,7 @@ class MainActivity : Activity() {
                     6 -> currentPhoto()?.page?.takeIf { it.startsWith("https://commons.wikimedia.org/") }?.let {
                         runCatching { startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(it))) }
                     }
-                    7 -> enterAmoledMode()
-                    8 -> prefs.edit().putBoolean("amoledOnFinish", !prefs.getBoolean("amoledOnFinish", true)).apply()
+                    7 -> prefs.edit().putBoolean("amoledOnFinish", !prefs.getBoolean("amoledOnFinish", true)).apply()
                 }
             }
             .setNegativeButton("Kapat", null)
