@@ -419,6 +419,8 @@ class MainActivity : Activity() {
             visibility = View.GONE
             isClickable = true
             setOnClickListener { exitAmoledMode() }
+            // Uzun basınca saat ekranından çıkmadan parlaklık ayarı açılır.
+            setOnLongClickListener { showAmoledBrightnessDialog(); true }
         }
         amoledStack = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
@@ -990,8 +992,8 @@ class MainActivity : Activity() {
                     6 -> currentPhoto()?.page?.takeIf { it.startsWith("https://commons.wikimedia.org/") }?.let {
                         runCatching { startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(it))) }
                     }
-                    7 -> showAmoledBrightnessDialog()
-                    8 -> prefs.edit().putBoolean("amoledOnFinish", !prefs.getBoolean("amoledOnFinish", true)).apply()
+                    7 -> prefs.edit().putBoolean("amoledOnFinish", !prefs.getBoolean("amoledOnFinish", true)).apply()
+                    8 -> showAmoledBrightnessDialog()
                 }
             }
             .setNegativeButton("Kapat", null)
@@ -1025,6 +1027,8 @@ class MainActivity : Activity() {
         seek.setOnSeekBarChangeListener(object : android.widget.SeekBar.OnSeekBarChangeListener {
             override fun onProgressChanged(bar: android.widget.SeekBar?, progress: Int, fromUser: Boolean) {
                 value.text = "%" + (progress + 5)
+                // Kaydırırken yeni parlaklık hemen görünsün; kaydedilmezse eskisine dönülür.
+                window.attributes = window.attributes.apply { screenBrightness = (progress + 5) / 100f }
             }
             override fun onStartTrackingTouch(bar: android.widget.SeekBar?) {}
             override fun onStopTrackingTouch(bar: android.widget.SeekBar?) {}
@@ -1038,8 +1042,16 @@ class MainActivity : Activity() {
             }
             hideSystemBars()
         }
-        dialog.setOnDismissListener { hideSystemBars() }
+        dialog.setOnDismissListener { restoreBrightness(); hideSystemBars() }
         dialog.show()
+    }
+
+    /** Pencere parlaklığını içinde bulunulan ekranın kayıtlı değerine döndürür. */
+    private fun restoreBrightness() {
+        if (amoledMode) { applyAmoledBrightness(); return }
+        window.attributes = window.attributes.apply {
+            screenBrightness = if (night) 0.02f else WindowManager.LayoutParams.BRIGHTNESS_OVERRIDE_NONE
+        }
     }
 
     private fun applyOrientationSetting() {
