@@ -34,3 +34,13 @@ ekran/
 3. Dal `main`e birleşince "Japonya Ekranı APK" iş akışı yeni APK'yı derler ve yukarıdaki indirme bağlantısını günceller. Yeni sürüm eskisinin üstüne kurulur, ayarlar korunur.
 
 Fotoğraflar Wikimedia Commons'tan, özgür lisanslıdır; çeken kişi ve lisans ekranın sağ altında yazar.
+
+
+## AMOLED saat ekranı
+
+- Tüm yerler ve fotoğraflar bir tam tur tamamlandığında, ayar açık ise siyah AMOLED bekleme ekranı açılır.
+- Saat ekranı kontrol çubuğundaki **Saat** düğmesinden veya **Ayarlar → AMOLED saat ekranını şimdi aç** seçeneğinden istenen anda açılabilir.
+- Saat ekranında İstanbul tarihi ve saati, Tokyo saati, mevcut istasyon sıcaklığı, hissedilen sıcaklık, nem ve mevcut günlük ECMWF minimum/maksimum özeti gösterilir.
+- Ekrana dokunulduğunda fotoğraf çerçevesine dönülür. Döngü sonundaki otomatik geçiş **Ayarlar → Döngü sonunda AMOLED** seçeneğinden kapatılabilir.
+- Tam siyah arka plan, düşük parlaklıklı rakamlar ve periyodik piksel kaydırma AMOLED ekranlar için tasarlanmıştır.
+- Saat ekranının parlaklığı (varsayılan %30) **Ayarlar → AMOLED parlaklığı** seçeneğinden ya da saat ekranında ekrana **uzun basarak** %5–%100 arasında ayarlanır. Kaydırırken yeni parlaklık hemen görünür, **Kaydet** ile kalıcı olur.
